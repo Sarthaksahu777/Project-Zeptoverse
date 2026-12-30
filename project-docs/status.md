@@ -1,4 +1,4 @@
-﻿# Validation and handover · 30 December 2026
+# Validation and handover · 30 December 2026
 
 Recovered main at a6c789f with an untracked replay driver, no configured remote, curated inputs and unpopulated publication directories. Preserved that history and the original research workspaces. The configured origin is the requested GitHub repository. It was already public and advertised no refs on inspection. No push, visibility change, submission or public release was made. Use `git rev-parse HEAD` to identify the checked-out snapshot.
 
@@ -26,4 +26,4 @@ All three papers are unsigned drafts. Author review, contributor attribution, li
 
 ## Material changes
 
-The original reports remain untouched. Standalone papers use scoped titles, explicit equations, figure captions and selected references. Plotting now accepts retained products without the raw experimental workspaces. The score check omits an unrelated archive-key print. The kaon parser uses a matrix digest in place of a second private CSV. The initial failed scan, prior unit diagnostics and superseded kaon logs are retained for auditing only. See the [replay guide](reproduction.md) for environment boundaries.
+The original reports remain untouched. Visual review identified a cropped peak in the kaon count plot. Its vertical range now follows the maximum predictive probability. Both kaon figures were checked again using replayed data. Standalone papers use scoped titles, explicit equations, figure captions and selected references. Plotting now accepts retained products without the raw experimental workspaces. The score check omits an unrelated archive-key print. The kaon parser uses a matrix digest in place of a second private CSV. The initial failed scan, prior unit diagnostics and superseded kaon logs are retained for auditing only. See the [replay guide](reproduction.md) for environment boundaries.
