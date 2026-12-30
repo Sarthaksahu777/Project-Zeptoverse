@@ -1,0 +1,76 @@
+tex_line,section,original_Report.md_line,validation_logs,numeric_tokens_including_identifiers
+20,1,9,scores.log summary.log domain.log support.log,10.1103 4 10.5281 20509926
+22,1,11,scores.log summary.log domain.log support.log,2.1 0.02 4.5 5 6
+24,1,13,scores.log summary.log domain.log support.log,37 30 000 20 1 000 0.00097 0.00222
+26,1,15,scores.log summary.log domain.log support.log,10
+30,2,19,scores.log diagnostics.log independent.log,2 36550 7.1 74 0 3 0 44 52 953 02 5 264345 96
+33,2,19,scores.log diagnostics.log independent.log,2 2 2 1 2 2
+38,2,21,scores.log diagnostics.log independent.log,0.1 0.5
+39,2,23,scores.log diagnostics.log independent.log,44.64460 12.77175
+40,2,24,scores.log diagnostics.log independent.log,7.51627 7.55408
+41,2,25,scores.log diagnostics.log independent.log,1 2 1 6.06262 2.18504
+42,2,26,scores.log diagnostics.log independent.log,5 1 0.83422 3.76128
+43,2,27,scores.log diagnostics.log independent.log,99.924 99.273
+44,2,28,scores.log diagnostics.log independent.log,99.924 99.108
+45,2,29,scores.log diagnostics.log independent.log,15.797 4.014
+47,2,31,scores.log diagnostics.log independent.log,5 5
+49,2,33,scores.log diagnostics.log independent.log,166082 10 400 000
+53,3,37,comparison.log scores.log quadrature.log,2309.17005 95 01 37 613974 8962 9 0 510 126 728
+55,3,39,comparison.log scores.log quadrature.log,0 4 4 4 4 5 0.8944 0.8951 0.8933
+61,3,45,comparison.log scores.log quadrature.log,0 180 0.250036 0.249969 0.08675 0.08665 0.000114 0.000107 0.138 0.295
+63,3,47,comparison.log scores.log quadrature.log,0 3 4 5 6 24 64 128 0.0003
+67,3,51,comparison.log scores.log quadrature.log,8.522 11.714
+68,3,52,comparison.log scores.log quadrature.log,8.647 0.023 11.943 0.049
+69,3,53,comparison.log scores.log quadrature.log,8.694 0.039 12.019 0.074
+70,3,54,comparison.log scores.log quadrature.log,95 3.630 14.522 5.142 21.711
+71,3,55,comparison.log scores.log quadrature.log,95 3.644 14.539 5.056 21.992
+72,3,56,comparison.log scores.log quadrature.log,2.2374 0.0016 2.3481 0.0021
+73,3,57,comparison.log scores.log quadrature.log,2.2423 0.0026 2.3518 0.0032
+74,3,58,comparison.log scores.log quadrature.log,1.0045 1.0063
+76,3,60,comparison.log scores.log quadrature.log,1.03 0.86 1.61 0.95 24 68 000 4 000 19 01 05
+78,3,62,comparison.log scores.log quadrature.log,4 0.00019 0.000008 0.00971 0.00178 0.133 0.0137
+84,4,68,support.log independent.log,146803 1 170 000 49.9 8.2 10 50
+86,4,70,support.log independent.log,18 20 25 0.07856 0.00067571 0.0003095 4.76 5.00 20 22 0.004388
+88,4,72,support.log independent.log,25 1 1 1 4
+90,4,74,support.log independent.log,2311.14647 16 16.01 16 0.55 0.56 0.00036
+94,4,78,support.log independent.log,1 5.80 2335.47 7.15 207.82
+97,4,80,support.log independent.log,95
+98,4,82,support.log independent.log,2.1 13.53883 13.54095 13.58079
+99,4,83,support.log independent.log,2.1 15.63559 15.63589 15.64013
+100,4,84,support.log independent.log,4.5 511.20 515.77 528.34
+101,4,85,support.log independent.log,4.5 593.33 593.50 595.79
+103,4,87,support.log independent.log,0.00036 20 2.1 0.55 0.19 6.1 4.5
+109,5,93,summary.log domain.log recovery.log refine01.log refine05.log,10 0.0014 30 52 180 3
+111,5,95,summary.log domain.log recovery.log refine01.log refine05.log,2 3 0 0 0 20 50 0.1 4.78 2.11 2.22
+113,5,97,summary.log domain.log recovery.log refine01.log refine05.log,0.01 70 0.001 5 204 21 290 0.003 6 10 24
+115,5,99,summary.log domain.log recovery.log refine01.log refine05.log,3.5 3.5 3 500 1 2
+119,5,103,summary.log domain.log recovery.log refine01.log refine05.log,13.1412 0.000966 0.000128
+120,5,104,summary.log domain.log recovery.log refine01.log refine05.log,1.5 3.0 13.1412 0.000907 0.000127
+121,5,105,summary.log domain.log recovery.log refine01.log refine05.log,13.1646 0.000724 0.000123
+122,5,106,summary.log domain.log recovery.log refine01.log refine05.log,1.5 3.2 13.1646 0.000696 0.000123
+124,5,108,summary.log domain.log recovery.log refine01.log refine05.log,1.040 0.036 56 34 11.6 15.4
+126,5,110,summary.log domain.log recovery.log refine01.log refine05.log,30 000 13 50 878 6.5 13 30 37 30 000 0.00123 95 0.00087 0.00170 1.5 3 36
+128,5,112,summary.log domain.log recovery.log refine01.log refine05.log,11 13.3 0.000981 0.000724
+130,5,114,summary.log domain.log recovery.log refine01.log refine05.log,0 20 35 32
+132,5,116,summary.log domain.log recovery.log refine01.log refine05.log,1 000 13.1412 13.1646
+135,5,118,summary.log domain.log recovery.log refine01.log refine05.log,1 000 1 000
+136,5,120,summary.log domain.log recovery.log refine01.log refine05.log,3.0 0.00101 0.00082
+137,5,121,summary.log domain.log recovery.log refine01.log refine05.log,3.5 0.00130 0.00113
+138,5,122,summary.log domain.log recovery.log refine01.log refine05.log,4.0 0.00179 0.00153
+139,5,123,summary.log domain.log recovery.log refine01.log refine05.log,4.78 0.00222 0.00022 0.00241 0.00040
+140,5,124,summary.log domain.log recovery.log refine01.log refine05.log,20 4.78 0.00125 0.00018 0.00168 0.00038
+144,5,128,summary.log domain.log recovery.log refine01.log refine05.log,0.1
+148,6,132,summary.log,9 11 2.1 500 4.5 3.84146 2.70554 5
+153,6,136,summary.log,95
+154,6,138,summary.log,2.1 4.90 4.25 5.62 5.10
+155,6,139,summary.log,2.1 4.94 4.25 5.71 4.63
+156,6,140,summary.log,2.1 5.46 4.73 6.26 5.54
+157,6,141,summary.log,2.1 5.33 4.65 6.07 5.05
+158,6,142,summary.log,2.1 5.57 4.83 6.38 5.43
+159,6,143,summary.log,2.1 5.37 4.65 6.17 5.63
+160,6,144,summary.log,4.5 5.11 4.41 5.90 5.63
+161,6,145,summary.log,4.5 5.63 4.89 6.44 5.71
+162,6,146,summary.log,4.5 5.31 4.59 6.11 5.31
+166,6,150,summary.log,2.1 4 000 6 26 3 500 4.5 15 20 49.45 0 1 000 4.4 5.7 5
+176,7,160,scores.log domain.log summary.log,7 19 21
+180,7,added reference,scores.log domain.log summary.log,2402.08417 2507.12393 1309.1287 2401.10542

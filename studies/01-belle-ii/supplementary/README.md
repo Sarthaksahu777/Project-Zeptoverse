@@ -16,3 +16,5 @@
 Original random streams include 58427 for posterior sampling, 71235 plus 100 times width for the tilted scan, 250823 through 250828 for direct batches and 74606 plus ten times scenario index plus response index for stress tests. Full toy production used Python 3.12, NumPy 2.4.5, SciPy 1.17.1 and Numba 0.65.1. It also requires the original intermediate arrays and sibling audit directory. The curated replay does not regenerate those campaigns.
 
 Figure captions are in [main.tex](../manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
+
+The [numerical index](numerical-index.csv) links manuscript lines to the original Report.md and relevant logs by section. Numeric tokens include citation identifiers and equation indices. The index tracks transcription. See the replay guide for the scope of numerical testing.

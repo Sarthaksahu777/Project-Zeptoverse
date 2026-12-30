@@ -16,3 +16,5 @@
 H, T and B in skin.csv are fractional overlap shifts for Hf, Th and Ba. The grid is in fm. SD and crossover columns in both CSVs use U. The BaF design points are prospective. The demonstration is separate. prior-units records are historical diagnostics.
 
 Figure captions are in [main.tex](../manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
+
+The [numerical index](numerical-index.csv) links manuscript lines to the original Report.md and relevant logs by section. Numeric tokens include citation identifiers and equation indices. The index tracks transcription. See the replay guide for the scope of numerical testing.

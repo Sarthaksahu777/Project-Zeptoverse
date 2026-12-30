@@ -16,3 +16,5 @@
 Historical first.log and initial.txt document an earlier implementation. Use fit.log and the current source for inference. The category likelihood omits unavailable event and nuisance correlations.
 
 Figure captions are in [main.tex](../manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
+
+The [numerical index](numerical-index.csv) links manuscript lines to the original Report.md and relevant logs by section. Numeric tokens include citation identifiers and equation indices. The index tracks transcription. See the replay guide for the scope of numerical testing.
