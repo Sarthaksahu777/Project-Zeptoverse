@@ -1,0 +1,11 @@
+﻿*.aux
+*.blg
+*.out
+*.bbl
+**/manuscript/*.log
+**/supplementary/*.log
+__pycache__/
+.venv/
+releases/*.zip
+replay-*/
+*.synctex.gz

@@ -1,0 +1,33 @@
+file,origin,url,sha256
+history/kaon_fits.csv,historical/frontier/kaon_fits.csv,,3a21b65410c8819d6b6a6ed2e37f1cc946715355da4f3f90337d2dfcb49d4f70
+history/kaons.csv,historical/frontier/kaons.csv,,a6ee8fd31cc0e3a3eddf06f73d9a33f42737bd05ddab43932582f7cb3f48f925
+history/kaons.py,historical/frontier/kaons.py,,428dde7e4ffd52f995d364e6c1dbe88c3ebfe0ac53eee65246c8895a0b72fa51
+history/split.txt,historical/frontier/split.txt,,dbf1ab104b63520441827c6e38b076adc9f009cb4ebd0ad3f11dd1fa0a1a753f
+original/branches.csv,historical/investigation/kaon/branches.csv,,a08e4f18c8bd8fe51f2faecdcc8c5f43dc33b230fd46f7698cf033bbea493692
+original/branches.png,historical/investigation/kaon/branches.png,,603da867154190035acea248c1615476b77079e0fbb9d1c5a3d547298d866029
+original/branches.py,historical/investigation/kaon/branches.py,,ee5b312d82c8f9d524aba90e15c60868121d139b243f4797b2a3a1faba83894e
+original/kaons.csv,historical/investigation/kaon/kaons.csv,,a6ee8fd31cc0e3a3eddf06f73d9a33f42737bd05ddab43932582f7cb3f48f925
+original/README.md,historical/investigation/kaon/README.md,,51b0917b2ea26a3125a7e4af5841650ca591af23e73ddc8b2e0483855a5066bf
+project-index.md,historical/investigation/README.md,,e008145a592163ed8b9f321797b9690c5a2f1769539cc194865ddfb2da0e66d9
+refs/2105.02868.pdf,download,https://arxiv.org/pdf/2105.02868,394522be4dd46f74dcab99962b6b6323f79cb3bf3d05628337820c53cdca5fcc
+refs/2105.02868.txt,pypdf extraction,https://arxiv.org/pdf/2105.02868,f1933cba39538c19d471de5fefeafebda4970c1f8f87b0c35f7f08050d7a53c0
+refs/2410.21444.pdf,historical/sources/2410.21444.pdf,https://arxiv.org/pdf/2410.21444,7919f749c3abad9592d07611644e4d3176059fb77c01cb8e29760d4f778bd690
+refs/2410.21444.txt,historical/sources/2410.21444.txt,https://arxiv.org/pdf/2410.21444,5a3cf82c20d926648a8b9dd272ff432e8ac7654bee76f0e052af99e5eff07d2c
+refs/2411.11237.pdf,historical/sources/2411.11237.pdf,https://arxiv.org/pdf/2411.11237,3c467cb19b5c7e6aaa3778e4128448a35850525451e0f392ba9f681431c1b235
+refs/2411.11237.txt,historical/sources/2411.11237.txt,https://arxiv.org/pdf/2411.11237,c7c40c3c63e6a1ed430f85fcfc2423a3f61597a844f7f72c8e24ac6e8b3d5748
+refs/2412.12015.pdf,historical/sources/2412.12015.pdf,https://arxiv.org/pdf/2412.12015,ca9cb30c1454870efa17cae6c19a3ca9454f2f9e63a9e85496954fe8849c8ef1
+refs/2412.12015.txt,historical/sources/2412.12015.txt,https://arxiv.org/pdf/2412.12015,eb9f8717ad9e4eb5c14e9e4e605ed954d687a3bf267992c6ef41519c3eb03f72
+refs/2501.14827.pdf,download,https://arxiv.org/pdf/2501.14827,3af6d9c952d07d4598b32a2b39103b685aeacac42d06a5879323a1dc1a70101e
+refs/2501.14827.txt,pypdf extraction,https://arxiv.org/pdf/2501.14827,aef3ea311a82e8c747aa639d27bc1c9df2579a14aa978e997d1fe0edbf998cbf
+refs/2505.02568.pdf,download,https://arxiv.org/pdf/2505.02568,e5390ccbe882d805491d1fded87b2ac783d593056de947173f75c929ecbbc65f
+refs/2505.02568.txt,pypdf extraction,https://arxiv.org/pdf/2505.02568,9a877457bb468fbc55e5f6bfdd7b23e588049151f5345b36a95a0901147af834
+refs/2607.16413.pdf,historical/sources/2607.16413.pdf,https://arxiv.org/pdf/2607.16413,5e3993b2e0d3103ac63cc86e2465773d047d4d692cc352ac3900eb6b7d5abf8f
+refs/2607.16413.txt,historical/sources/2607.16413.txt,https://arxiv.org/pdf/2607.16413,787aae15f4a8ac5fe64c52fdbcaff578c8cd34caff0f32632c846fe79c6a2bee
+refs/2607.19055.pdf,download,https://arxiv.org/pdf/2607.19055,f47b7f0cc927e7234d88c047386ddb7b4955f21ef6077ba6d8f4d30c66b2c0a9
+refs/2607.19055.txt,pypdf extraction,https://arxiv.org/pdf/2607.19055,cf817b6695405f7c61f58f2310acb52ab28522e205468a335b4de972a25afa60
+refs/2608.14474.pdf,download,https://arxiv.org/pdf/2608.14474,2a5ac949b6740946739343cdd2f4e8984d06cc88165c82df1649ab8bd5b6b6d5
+refs/2608.14474.txt,pypdf extraction,https://arxiv.org/pdf/2608.14474,3363eefc1103eaa41e09808c2ce58471f90136ab927e3cd133122857f3712d54
+refs/hep-ph_0104238.pdf,download,https://arxiv.org/pdf/hep-ph/0104238,d86b4bc52a97b390f3b4c3a44ac4c140b58e07ae49e99592acf55ad3e8d7d434
+refs/hep-ph_0104238.txt,pypdf extraction,https://arxiv.org/pdf/hep-ph/0104238,36d7e6cb23a36c145e39e358e6acb282bf6f82cff4a463eddc28bca990d30f91
+refs/hep-ph_9701313.pdf,download,https://arxiv.org/pdf/hep-ph/9701313,db8f8573793e38eb662d015399d52632377d0cdbd837593da965e3c1d353a7aa
+refs/hep-ph_9701313.txt,pypdf extraction,https://arxiv.org/pdf/hep-ph/9701313,402461d9d977a3cdbfdd91d3cd8a4cbf6d09cef160674124441b6be35063dce7
