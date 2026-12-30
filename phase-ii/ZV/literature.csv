@@ -1,0 +1,765 @@
+seed,direction,id,doi,title
+2411.11237,seed,2411.11237,10.1103/PhysRevLett.134.081802,Search for the KL→π0νν¯ Decay at the J-PARC KOTO Experiment
+2411.11237,cited by seed,,10.1103/PhysRevD.39.3322,
+2411.11237,cited by seed,,10.1103/RevModPhys.84.399,
+2411.11237,cited by seed,,10.22323/1.391.0056,
+2411.11237,cited by seed,,10.1007/JHEP09(2022)148,
+2411.11237,cited by seed,,10.1140/epjc/s10052-023-11222-6,
+2411.11237,cited by seed,,10.1007/JHEP04(2020)057,
+2411.11237,cited by seed,,10.1007/JHEP12(2020)097,
+2411.11237,cited by seed,,10.1103/PhysRevLett.122.021802,
+2411.11237,cited by seed,,10.1093/ptep/pts057,
+2411.11237,cited by seed,,10.1093/ptep/pts025,
+2411.11237,cited by seed,,10.1016/S0370-2693(97)00210-4,
+2411.11237,cited by seed,,10.1007/JHEP06(2021)093,
+2411.11237,cited by seed,,10.1103/PhysRevLett.126.121801,
+2411.11237,cited by seed,,10.1103/PhysRevLett.114.171802,
+2411.11237,cited by seed,,10.1103/PhysRevD.93.054021,
+2411.11237,cited by seed,,10.1103/PhysRevLett.124.071801,
+2411.11237,cited by seed,,10.1103/PhysRevLett.124.191801,
+2411.11237,cited by seed,,10.1103/PhysRevAccelBeams.25.063001,
+2411.11237,cited by seed,,10.1016/j.nima.2010.03.078,
+2411.11237,cited by seed,,10.1016/j.nima.2017.12.019,
+2411.11237,cited by seed,,10.1016/j.nima.2020.164527,
+2411.11237,cited by seed,,10.1093/ptep/ptv191,
+2411.11237,cited by seed,,10.1016/j.nima.2019.163255,
+2411.11237,cited by seed,,10.1016/j.nima.2008.04.080,
+2411.11237,cited by seed,,10.1016/j.nima.2015.05.036,
+2411.11237,cited by seed,,10.1093/ptep/ptv074,
+2411.11237,cited by seed,,10.1088/1748-0221/15/05/C05067,
+2411.11237,cited by seed,,10.1088/1742-6596/1526/1/012032,
+2411.11237,cited by seed,,10.1088/1742-6596/2446/1/012051,
+2411.11237,cited by seed,,10.1088/1742-6596/1526/1/012034,
+2411.11237,cited by seed,,10.1016/j.nima.2023.169010,
+2411.11237,cited by seed,,10.1109/TNS.2006.869826,
+2411.11237,cited by seed,,10.1016/S0168-9002(03)01368-8,
+2411.11237,cited by seed,,10.1016/j.nima.2016.06.125,
+2411.11237,cited by seed,,10.1093/ptep/ptac097,
+2411.11237,cited by seed,,10.1016/0168-9002(92)90794-5,
+2411.11237,cites seed,2612.12731,,Axions and ALPs beyond the QCD axion
+2411.11237,cites seed,2612.09769,10.22323/1.496.0052,Kaon physics at a next-generation XFEL facility
+2411.11237,cites seed,2611.34856,,Probing the CKM Origin of CP Violation with Paramagnetic EDMs and Rare Kaon Decays
+2411.11237,cites seed,,10.1051/epjconf/202639401033,A new measurement of $K^+\to\pi^+\nu\bar{\nu}$ branching ratio at NA62
+2411.11237,cites seed,2610.36720,10.1016/j.nima.2026.172334,Development of a real-time FPGA-based CNN trigger operating on full-granularity calorimeter images
+2411.11237,cites seed,2610.34880,,Light top-flavoured dark matter in dark SMEFT: one-loop matching and phenomenology
+2411.11237,cites seed,2611.08514,,The Koto II experiment
+2411.11237,cites seed,2609.28382,,"Flavorful Lepton-Number-Violating SMEFT: Loop Mixing, $0νββ$ and Rare Meson Decays"
+2411.11237,cites seed,2609.09120,,"Complex Scalar Dark Matter with a Vector-Like Quark and Lepton: Precision, Flavor, and HL-LHC"
+2411.11237,cites seed,2608.29178,,Probing strange-sector flavor-changing neutral currents at DUNE-like facilities
+2411.11237,cites seed,2608.27558,,KOFFEE: Kaon Observables at Future Fermilab Experimental Extensions
+2411.11237,cites seed,2608.21951,,Axion-like particle production from kaon decays within U(3) chiral theory
+2411.11237,cites seed,2608.14474,,Improving lepton flavour universality tests with $K_L$ decays
+2411.11237,cites seed,,10.1142/s0217751x26300115,Review of Particle Physics
+2411.11237,cites seed,2608.00348,10.1140/epjc/s10052-026-16624-w,Physics-constrained generative inference of sub-crystal electromagnetic shower structure in a segmented calorimeter
+2411.11237,cites seed,2608.00166,,The flavour of $SU(15)$ composite quarks and leptons
+2411.11237,cites seed,2607.24494,10.1140/epjc/s10052-026-16313-8,Implications of $K\rightarrow \pi \nu \bar{\nu }$ for new physics in B decays
+2411.11237,cites seed,2607.19055,10.1140/epjc/s10052-026-16418-0,"Prospects for ${K_L \rightarrow \pi ^0\nu \bar{\nu }}$, $K_S\rightarrow \mu ^+\mu ^-$, $K_L\rightarrow \pi ^0 \ell ^+\ell ^-$ and $\varepsilon '/\varepsilon $ after the new ${K^+ \rightarrow \pi ^+\nu \bar{\nu }}$ result from NA62"
+2411.11237,cites seed,,10.22323/1.525.0024,Theory Overview of Rare Decays within the Standard Model
+2411.11237,cites seed,2607.16413,10.1007/JHEP11(2026)143,Measurement of the branching ratio of the $ {K}^{+}\to {\pi}^{+}\nu \overline{\nu} $ decay
+2411.11237,cites seed,2607.13142,10.1007/JHEP11(2026)095,Connecting B → K$^{(∗)}$νν and K → πνν decays with neutrino physics
+2411.11237,cites seed,2605.27521,10.1007/JHEP12(2026)158,From WIMP to FIMP during reheating: collider vs non-collider probes for p-wave annihilation
+2411.11237,cites seed,2605.24713,10.1103/gd5l-gjrz,Axionlike particles and sterile neutrinos solve the B→Kνν¯ and B→πK puzzles
+2411.11237,cites seed,2605.23759,,Correlated $b \to s$ and $s \to d$ Rare Semileptonic Transitions in the Standard Model Effective Field Theory
+2411.11237,cites seed,2605.05947,10.1007/JHEP09(2026)266,Kaon portal to freeze-in dark matter
+2411.11237,cites seed,,10.1088/1748-0221/21/04/C04071,Ultra-fast Small Angle Calorimeter for photon detection at KOTO II
+2411.11237,cites seed,2604.12649,,New measurement of $K^+\toπ^+ν\barν$ branching ratio at the NA62 experiment
+2411.11237,cites seed,2603.20960,10.1103/pt2h-99by,Search for KL→π0π0γγ and KL→π0π0X Where X→γγ at the KOTO Experiment
+2411.11237,cites seed,2603.04394,10.1007/JHEP06(2026)182,A framework for missing-energy searches with anomalous light vectors
+2411.11237,cites seed,2602.24253,10.1007/JHEP09(2026)235,Fermion mass hierarchy and a high quality axion from gauged U (1) flavor symmetry
+2411.11237,cites seed,,10.22323/1.485.0340,BSM Sensitivity of Rare Kaon Decays
+2411.11237,cites seed,,10.22323/1.485.0299,New measurement of $K^+\to\pi^+\nu\bar{\nu}$ branching ratio at the NA62 experiment
+2411.11237,cites seed,2601.16422,10.1007/JHEP06(2026)132,Feasibility study of lepton number violation in rare B and K meson decays
+2411.11237,cites seed,,10.22323/1.516.0066,Status and future prospects for rare kaon decay measurements at KOTO and KOTO II
+2411.11237,cites seed,2601.08907,10.1103/7dlz-bwlz,Dark matter emission at Belle II and NA62 in the minimal flavor violation framework
+2411.11237,cites seed,,10.7566/JPSCP.45.011107,Development of a Calorimeter Toward the KOTO II Experiment
+2411.11237,cites seed,,10.7566/JPSCP.45.011079,Flavor Physics through Kaon and Muon Experiments
+2411.11237,cites seed,,10.7566/JPSCP.45.011059,SiPM Applications in the KOTO Detector
+2411.11237,cites seed,,10.7566/JPSCP.45.011114,KOTO II to Measure the Branching Ratio of 𝐾𝐿→𝜋0⁢𝜈⁢¯𝜈
+2411.11237,cites seed,,10.7566/JPSCP.45.011200,In-Beam Charged Particle Detector Using 0.2-mm-Thick Plastic Scintillator Film for KOTO
+2411.11237,cites seed,,10.7566/JPSCP.45.011210,A Method for Measuring Photon Detection Inefficiency Due to Photo-nuclear Reaction for a Photon Detector
+2411.11237,cites seed,,10.3938/NPSM.75.928,KOTO experiment: Searching for KL → π0ν ν̅ decay
+2411.11237,cites seed,,10.22323/1.499.0062,Recent NA62 results
+2411.11237,cites seed,2512.21445,10.1140/epjp/s13360-026-07733-2,"Fundamental physics in 2025: status, decisive targets, and path forward"
+2411.11237,cites seed,2512.20825,,Irreducible Constraints on Hadronically Interacting Sub-GeV Dark Matter
+2411.11237,cites seed,,10.22323/1.500.0186,"J-PARC Hadron Experimental Facility, present and future"
+2411.11237,cites seed,2512.17338,10.22323/1.496.0017,Kaon physics in the SMEFT
+2411.11237,cites seed,,10.22323/1.512.0067,New measurement of $K^+\to\pi^+\nu\bar{\nu}$ branching ratio at the NA62 experiment
+2411.11237,cites seed,,10.22323/1.489.0020,Status and prospects of rare decay searches at NA62
+2411.11237,cites seed,2511.20600,10.22323/1.516.0068,Long-distance contributions to Kaon decays on the lattice
+2411.11237,cites seed,2511.08110,10.1103/zyx1-y1bj,Search for Dark Particles in KL0→γX at the KOTO Experiment
+2411.11237,cites seed,2511.03883,10.23731/CYRM-2025-008,Physics Briefing Book: Input for the 2026 update of the European Strategy for Particle Physics
+2411.11237,cites seed,,10.22323/1.483.0017,Physics overview of J-PARC
+2411.11237,cites seed,2510.05257,,Feebly-Interacting Particles: FIPs at LHCb — Workshop Report 2025 Edition
+2411.11237,cites seed,2508.08402,10.1103/hpzj-v6dl,Probing axionlike particles near the neutral pion mass with KOTO data
+2411.11237,cites seed,2508.03950,10.1016/B978-0-443-26598-3.00064-X,Flavour Physics Beyond the Standard Model
+2411.11237,cites seed,,,"Kaon Identification Upgrade and Search for the Dark Photon Production in the $\pi^0 \to \gamma A'$ Decay, at NA62"
+2411.11237,cites seed,2507.13445,10.1007/JHEP09(2025)190,CP violation in K → μ$^{+}$μ$^{−}$ with and without time dependence through a tagged analysis
+2411.11237,cites seed,2507.01947,10.1007/JHEP02(2026)011,Probing CP and flavor violation in neutral kaon decays with ALPs
+2411.11237,cites seed,2506.21854,10.22323/1.500.0180,Evidence for and implications of a dark photon
+2411.11237,cites seed,2505.05552,10.1103/4dpx-h5vm,Discriminating tauphilic leptoquark explanations of the B anomalies via K→πνν¯ and B→Kνν¯
+2411.11237,cites seed,2505.03241,10.1103/cv86-8nx3,Relaxing constraints on a broad dark photon
+2411.11237,cites seed,2505.02568,,Experimental Study of Rare Kaon Decays at J-PARC with KOTO and KOTO II
+2411.11237,cites seed,2505.02031,10.1103/qppt-g39h,Light dark-matter window constrained by \(K^{+}\rightarrow\pi^{+} +\) Ɇ
+2411.11237,cites seed,2505.01195,10.1007/s00601-026-02072-5,Probing Kaons as Light-Strange Tetraquarks Through Spectral and Decay Dynamics
+2411.11237,cites seed,2503.22256,10.1088/1361-6471/ae05b4,Kaon physics: a cornerstone for future discoveries
+2411.11237,cites seed,2502.03537,10.1103/ndfg-42w7,Probing New Hadronic Forces with Heavy Exotic Atoms
+2411.11237,cites seed,2501.16477,10.1007/JHEP10(2025)222,Light scalar beyond the Higgs mixing limit
+2411.11237,cites seed,2501.14827,,Proposal of the KOTO II experiment
+2411.11237,cites seed,2412.12015,10.1007/JHEP02(2025)191,Observation of the $ {K}^{+}\to {\pi}^{+}\nu \overline{\nu} $ decay and measurement of its branching ratio
+2411.11237,cites seed,,,Observation of the $K^+\to\pi^+\nu\bar\nu$ decay and measurement of its branching ratio with the NA62 experiment
+2411.11237,cites seed,2409.06545,10.1103/PhysRevD.111.L011701,Theoretical implications for a new measurement of $K_L\to \pi^0 \ell\ell$
+2510.14933,seed,2510.14933,10.1103/5rpp-f6h4,Nucleon Electric Dipole Moments in Paramagnetic Molecules through Effective Field Theory
+2510.14933,cited by seed,,10.1016/j.aop.2005.04.002,
+2510.14933,cited by seed,,10.1016/j.ppnp.2013.03.003,
+2510.14933,cited by seed,,10.1038/nature10104,
+2510.14933,cited by seed,,10.1126/science.1248213,
+2510.14933,cited by seed,,10.1103/PhysRevLett.119.153001,
+2510.14933,cited by seed,,10.1038/s41586-018-0599-8,
+2510.14933,cited by seed,,10.1126/science.adg4084,
+2510.14933,cited by seed,,10.1140/epjd/e2018-90192-9,
+2510.14933,cited by seed,,10.1103/PhysRevA.98.032513,
+2510.14933,cited by seed,,10.1103/PhysRevResearch.5.043233,
+2510.14933,cited by seed,2203.08103,,
+2510.14933,cited by seed,,10.1088/1361-6633/ad1e39,
+2510.14933,cited by seed,2505.22281,,
+2510.14933,cited by seed,,10.1103/PhysRevLett.124.081803,
+2510.14933,cited by seed,,10.1103/PhysRevD.102.035001,
+2510.14933,cited by seed,,10.1007/JHEP10(2020)077,
+2510.14933,cited by seed,,10.1007/JHEP07(2025)232,
+2510.14933,cited by seed,,10.1103/PhysRev.132.2194,
+2510.14933,cited by seed,,10.1103/PhysRevC.72.045503,
+2510.14933,cited by seed,,10.1103/PhysRevLett.129.231801,
+2510.14933,cited by seed,,10.1016/j.aop.2013.05.022,
+2510.14933,cited by seed,,10.1007/JHEP05(2013)149,
+2510.14933,cited by seed,,10.1140/epjc/s10052-022-10861-5,
+2510.14933,cited by seed,,10.1007/JHEP09(2024)028,
+2510.14933,cited by seed,,10.1103/PhysRevLett.63.2333,
+2510.14933,cited by seed,,10.1016/0370-2693(79)90128-X,
+2510.14933,cited by seed,,10.1016/0370-2693(80)91025-4,
+2510.14933,cited by seed,,10.1016/j.physletb.2010.03.005,
+2510.14933,cited by seed,,10.1016/j.physletb.2010.12.018,
+2510.14933,cited by seed,,10.1103/PhysRevC.110.055502,
+2510.14933,cited by seed,,10.1103/RevModPhys.95.025002,
+2510.14933,cited by seed,,10.1103/PhysRevLett.133.211801,
+2510.14933,cited by seed,,10.1088/1361-6471/aca03e,
+2510.14933,cited by seed,,10.1007/s10052-002-0985-z,
+2510.14933,cited by seed,,10.1016/0375-9474(88)90371-5,
+2510.14933,cited by seed,,10.1016/S0375-9474(97)00054-7,
+2510.14933,cited by seed,,10.1016/0375-9474(90)90300-B,
+2510.14933,cited by seed,,10.1016/0375-9474(90)90440-W,
+2510.14933,cited by seed,,10.1016/0370-2693(91)90532-U,
+2510.14933,cited by seed,,10.1103/PhysRevC.78.064302,
+2510.14933,cited by seed,,10.1016/S0375-9474(01)00967-8,
+2510.14933,cited by seed,,10.1103/PhysRevC.97.034315,
+2510.14933,cited by seed,,10.1007/JHEP06(2025)082,
+2510.14933,cited by seed,,10.1016/j.physletb.2022.136965,
+2510.14933,cited by seed,,10.1007/JHEP09(2024)201,
+2510.14933,cited by seed,,10.1016/j.physletb.2024.139181,
+2510.14933,cited by seed,,10.1016/j.physletb.2012.03.076,
+2510.14933,cited by seed,,10.1103/RevModPhys.77.427,
+2510.14933,cited by seed,1310.5431,,
+2510.14933,cited by seed,,10.1103/PhysRevC.82.064304,
+2510.14933,cited by seed,,10.1103/PhysRevC.86.044323,
+2510.14933,cited by seed,,10.1103/PhysRevC.71.044317,
+2510.14933,cited by seed,,10.1103/PhysRevLett.116.161601,
+2510.14933,cited by seed,,10.1103/PhysRevC.91.035502,
+2510.14933,cited by seed,,10.1007/JHEP07(2018)012,
+2510.14933,cited by seed,,10.1103/PhysRevLett.107.091804,
+2510.14933,cited by seed,,10.1140/epja/i2013-13031-x,
+2510.14933,cited by seed,,10.1103/PhysRevC.92.045201,
+2510.14933,cited by seed,,10.1103/1jb4-tqpn,
+2510.14933,cited by seed,,10.1103/PhysRevC.103.015202,
+2510.14933,cited by seed,,10.1103/PhysRevD.108.094512,
+2510.14933,cited by seed,,10.1103/PhysRevD.89.056006,
+2510.14933,cited by seed,,10.1063/5.0047344,
+2510.14933,cited by seed,,10.1016/S0370-2693(02)01263-7,
+2510.14933,cited by seed,,10.1007/JHEP01(2019)069,
+2510.14933,cited by seed,,10.1103/fhm8-flsg,
+2510.14933,cites seed,2610.28742,,Radiative corrections to double-$β$ decay and their impact on experimental analyses
+2510.14933,cites seed,2609.00620,,Status of the strong $CP$ problem
+2510.14933,cites seed,2607.01443,,The theory of electric dipole moments: the view from below
+2510.14933,cites seed,2604.25516,10.1007/JHEP11(2026)103,The EDM inverse problem: identifying the sources of CP violation and PQ breaking with electric dipole moments
+2510.14933,cites seed,2603.23592,10.1103/gbjc-wsdn,Radiative Corrections to Two-Neutrino Double-Beta Decay
+2510.14933,cites seed,2403.02052,10.21468/scipostphys.20.6.151,A global view of the EDM landscape
+2601.21781,seed,2601.21781,10.1140/epjd/s10053-026-01175-2,Statistics and systematics of electron EDM searches with BaF
+2601.21781,cited by seed,2506.19069,,
+2601.21781,cited by seed,2506.19069,,
+2601.21781,cited by seed,,10.1103/PhysRevA.110.L010801,Spin-precession method for sensitive electric dipole moment searches
+2601.21781,cited by seed,,10.1016/j.aop.2005.04.002,Electric dipole moments as probes of new physics
+2601.21781,cited by seed,,10.1002/andp.201300071,Searching for electric dipole moments
+2601.21781,cited by seed,,10.1016/j.ppnp.2013.03.003,"Electric dipole moments of nucleons, nuclei, and atoms: the standard model and beyond"
+2601.21781,cited by seed,,10.1016/0370-2693(82)91121-2,What is the value of the neutron electric dipole moment in the Kobayashi-Maskawa model?
+2601.21781,cited by seed,,10.1016/0550-3213(90)90182-D,The standard model prediction for the electric dipole moment of the electron
+2601.21781,cited by seed,,10.1103/PhysRevLett.129.231801,Standard model prediction for paramagnetic electric dipole moments
+2601.21781,cited by seed,,10.1103/PhysRevD.14.3432,Computation of the quantum effects due to a four-dimensional pseudoparticle
+2601.21781,cited by seed,,10.1103/PhysRevLett.124.081803,Measurement of the permanent electric dipole moment of the neutron
+2601.21781,cited by seed,,10.1103/PhysRevLett.116.161601,Reduced limit on the permanent electric dipole moment of $^{199}\rm Hg $
+2601.21781,cited by seed,,10.1016/S0370-2693(97)00062-2,CPT violation and baryogenesis
+2601.21781,cited by seed,,10.1038/s41586-018-0599-8,Improved limit on the electric dipole moment of the electron
+2601.21781,cited by seed,,10.1126/science.adg4084,An improved bound on the electron's electric dipole moment
+2601.21781,cited by seed,,10.1038/nature10104,Improved measurement of the shape of the electron
+2601.21781,cited by seed,,10.1103/PhysRevD.102.035001,Sensitivity of EDM experiments in paramagnetic atoms and molecules to hadronic CP violation
+2601.21781,cited by seed,,10.1007/JHEP07(2025)232,Probing the QCD $ \overline{\theta } $ term with paramagnetic molecules
+2601.21781,cited by seed,,10.1140/epjd/e2018-90192-9,Measuring the electric dipole moment of the electron in BaF
+2601.21781,cited by seed,,10.1051/epjconf/202328201019,Perspectives on electric dipole moments of atoms and molecules
+2601.21781,cited by seed,,10.1103/PhysRevLett.88.071805,New limit on the electron electric dipole moment
+2601.21781,cited by seed,,10.1103/PhysRevLett.114.233002,First measurement of the atomic electric dipole moment of $^{225}\rm Ra $
+2601.21781,cited by seed,,10.1103/PhysRevLett.129.083001,Measurement of the electric dipole moment of $^{171}\rm Yb $ atoms in an optical dipole trap
+2601.21781,cited by seed,,10.1016/0031-9163(65)90583-4,The electric dipole moment of an atom
+2601.21781,cited by seed,,10.1103/PhysRevLett.19.1396,Measurability of the proton electric dipole moment
+2601.21781,cited by seed,,10.1063/5.0047344,"Systematic study and uncertainty evaluation of P, T-odd relativistic enhancement factors in BaF"
+2601.21781,cited by seed,,10.1142/S021830131230010X,Parity violation and electric dipole moments in atoms and molecules
+2601.21781,cited by seed,,10.1063/5.0035568,A supersonic laser ablation beam source with narrow velocity spreads
+2601.21781,cited by seed,,10.1021/cr200362u,"The buffer gas beam: an intense, cold, and slow source for atoms and molecules"
+2601.21781,cited by seed,,10.1080/09500340.2017.1384516,"A buffer gas beam source for short, intense and slow molecular pulses"
+2601.21781,cited by seed,,10.1088/1367-2630/ad4207,"NL eEDM collaboration, Influence of source parameters on the longitudinal phase-space distribution of a pulsed cryogenic beam of barium fluoride molecules"
+2601.21781,cited by seed,,10.1021/cr200349r,Manipulation and control of molecular beams
+2601.21781,cited by seed,,10.1103/PhysRevA.81.051401,Deceleration of neutral molecules in macroscopic traveling traps
+2601.21781,cited by seed,,10.1103/PhysRevA.86.021404,Traveling-wave deceleration of heavy polar molecules in low-field-seeking states
+2601.21781,cited by seed,,10.1016/j.jms.2014.03.018,Preparation of an ultra-cold sample of ammonia molecules for precision measurements
+2601.21781,cited by seed,,10.1016/j.jms.2014.02.004,Traveling-wave deceleration of SrF molecules
+2601.21781,cited by seed,,10.1038/nature09443,Laser cooling of a diatomic molecule
+2601.21781,cited by seed,,10.1063/1.2717178,"Bright, guided molecular beam with hydrodynamic enhancement"
+2601.21781,cited by seed,,10.1103/PhysRevLett.117.253201,Molecular fountain
+2601.21781,cited by seed,,10.1103/8ltl-7wsb,Prospects for measuring the electron's electric dipole moment with polyatomic molecules in an optical lattice
+2601.21781,cited by seed,,10.1103/PhysRevLett.120.123201,Laser cooled YbF molecules for measuring the electron's electric dipole moment
+2601.21781,cites seed,2607.01443,,The theory of electric dipole moments: the view from below
+2602.09666,seed,2602.09666,10.1103/ggtk-gkx4,Constraints on invisible B+→K+X decays from the Belle II B+→K+νν¯ measurement
+2602.09666,cited by seed,,10.1103/PhysRevD.109.112006,
+2602.09666,cited by seed,,10.1103/PhysRevD.109.075008,
+2602.09666,cited by seed,,10.1103/PhysRevD.109.115006,
+2602.09666,cited by seed,,10.1016/j.physletb.2017.02.058,
+2602.09666,cited by seed,,10.1016/j.physletb.2017.09.072,
+2602.09666,cited by seed,,10.1140/epjc/s10052-017-5282-y,
+2602.09666,cited by seed,,10.1103/PhysRevD.96.095009,
+2602.09666,cited by seed,,10.1103/PhysRevD.97.115038,
+2602.09666,cited by seed,,10.1007/JHEP03(2018)188,
+2602.09666,cited by seed,,10.1103/PhysRevD.110.055001,
+2602.09666,cited by seed,,10.1103/9rrv-ft75,
+2602.09666,cited by seed,,10.1103/PhysRevD.111.075035,
+2602.09666,cited by seed,,10.1140/epjp/s13360-026-07673-x,
+2602.09666,cited by seed,,10.1103/nw6q-6nhz,
+2602.09666,cited by seed,,10.1103/pr66-sd36,
+2602.09666,cited by seed,,10.17182/hepdata.166082,
+2602.09666,cited by seed,,10.1103/PhysRevD.111.075029,
+2602.09666,cited by seed,,10.1103/r2gw-rwzw,
+2602.09666,cited by seed,,10.1140/epjc/s10052-025-14290-y,
+2602.09666,cited by seed,,10.1103/5j2t-2kdf,
+2602.09666,cited by seed,,10.1103/PhysRevLett.48.11,
+2602.09666,cited by seed,,10.1103/PhysRevLett.49.1549,
+2602.09666,cited by seed,,10.1103/PhysRevD.102.015023,
+2602.09666,cited by seed,,10.1140/epjc/s10052-023-11975-0,
+2602.09666,cited by seed,,10.1103/PhysRevD.109.075006,
+2602.09666,cited by seed,,10.1103/PhysRevD.111.055029,
+2602.09666,cited by seed,,10.1103/5ygk-bswh,
+2602.09666,cited by seed,,10.1103/PhysRevLett.115.161802,
+2602.09666,cited by seed,,10.1103/PhysRevD.95.071101,
+2602.09666,cited by seed,,10.1103/PhysRevD.108.L111104,
+2602.09666,cited by seed,,10.1103/PhysRevD.110.055013,
+2602.09666,cited by seed,,10.1209/0295-5075/ad1d03,
+2602.09666,cited by seed,,10.1103/PhysRevD.109.L031701,
+2602.09666,cited by seed,,10.1103/PhysRevD.110.075014,
+2602.09666,cited by seed,,10.1103/7zhp-g199,
+2602.09666,cited by seed,,10.1103/68gt-2nlf,
+2602.09666,cited by seed,,10.1007/JHEP08(2024)111,
+2602.09666,cited by seed,,10.1016/j.physletb.2023.137963,
+2602.09666,cited by seed,,10.1103/PhysRevD.85.115019,
+2602.09666,cited by seed,,10.1016/S0370-1573(05)00511-9,
+2602.09666,cited by seed,,10.1016/j.physletb.2020.135319,
+2602.09666,cited by seed,,10.1103/PhysRevD.107.014511,
+2602.09666,cited by seed,,10.1103/PhysRevD.107.119903,
+2602.09666,cited by seed,,10.21105/joss.02823,
+2602.09666,cited by seed,,10.1103/PhysRevD.107.014510,
+2602.09666,cited by seed,,10.1140/epjc/s10052-024-13038-4,
+2602.09666,cited by seed,,10.1007/JHEP04(2023)131,
+2602.09666,cited by seed,,10.1051/epjconf/202429506004,
+2602.09666,cited by seed,,10.7717/peerj-cs.1516,
+2602.09666,cited by seed,,10.1088/0954-3899/28/10/313,
+2602.09666,cited by seed,1503.07622,,
+2602.09666,cited by seed,,10.1140/epjc/s10052-010-1470-8,
+2602.09666,cited by seed,,10.5281/zenodo.20509926,
+2602.09666,cited by seed,,10.5281/zenodo.20528556,
+2602.09666,cites seed,2611.10218,,$B\to$ invisible decays as probes of light new physics
+2602.09666,cites seed,2610.24701,,Probing dark-matter scenarios of Belle II excess in $B^+\to K^+M_X$ with $K^+\to π^+ M_X$ decays
+2602.09666,cites seed,2610.04309,,Angular Observables in the $Λ_{b}\to Λν\barν$ Decay
+2602.09666,cites seed,2610.00460,,ALP-Mediated Dark Matter at Low Reheating Temperature and the Belle II Excess
+2602.09666,cites seed,2609.37146,,Measurements of electroweak penguin $B$ decays with missing energy at Belle and Belle II
+2602.09666,cites seed,2609.13069,,$B_{(s)}\to V M_X$ decays as probes of dark-matter scenarios of Belle II enhancement in $B\to KM_X$ decays
+2602.09666,cites seed,2607.18382,,Towards the Swampland of Flavour Symmetries
+2602.09666,cites seed,2607.12726,10.3390/universe12080238,Physically Consistent Parameter Inference: Transparent Machine-Learning Emulation in High Energy Physics and Cosmology
+2602.09666,cites seed,2606.20525,,The $B^+ \to K^+ ν\bar ν$ decay as a QCD axion search: comparing reinterpretation approaches
+2602.09666,cites seed,2603.04394,10.1007/JHEP06(2026)182,A framework for missing-energy searches with anomalous light vectors
+2602.09666,cites seed,2506.20113,,Mono-Higgs signature in a singlet fermionic dark matter model
+2607.16413,seed,2607.16413,10.1007/JHEP11(2026)143,Measurement of the branching ratio of the $ {K}^{+}\to {\pi}^{+}\nu \overline{\nu} $ decay
+2607.16413,cited by seed,,10.1140/epjc/s10052-022-10583-8,The exclusive vision of rare K and B decays and of the quark mixing in the standard model
+2607.16413,cited by seed,,10.1140/epjc/s10052-024-12565-4,Workshop summary: Kaons@CERN 2023
+2607.16413,cited by seed,2410.21444,,
+2607.16413,cited by seed,1009.0947,,
+2607.16413,cited by seed,1507.08672,,
+2607.16413,cited by seed,1705.10729,,
+2607.16413,cited by seed,,10.1007/JHEP02(2018)101,Leptoquarks meet ε′/ε and rare kaon processes
+2607.16413,cited by seed,2006.01138,,
+2607.16413,cited by seed,,10.1007/JHEP12(2020)186,Constraining lepton number violating interactions in rare kaon decays
+2607.16413,cited by seed,2005.03734,,
+2607.16413,cited by seed,,10.1140/epjc/s10052-022-10271-7,From B-meson anomalies to kaon physics with scalar leptoquarks
+2607.16413,cited by seed,2207.00018,,
+2607.16413,cited by seed,2312.06494,,
+2607.16413,cited by seed,2405.06742,,
+2607.16413,cited by seed,2411.11237,,
+2607.16413,cited by seed,2412.12015,,
+2607.16413,cited by seed,1703.08501,,
+2607.16413,cited by seed,2312.17188,,
+2607.16413,cited by seed,,10.1088/1742-6596/664/8/082050,
+2607.16413,cited by seed,,10.1016/j.nima.2019.03.012,The integrated low-level trigger and readout system of the CERN NA62 experiment
+2607.16413,cited by seed,2208.00897,,
+2607.16413,cited by seed,1706.03762,,
+2607.16413,cited by seed,1708.02002,,
+2607.16413,cited by seed,2304.10580,,
+2607.16413,cited by seed,1512.03385,,
+2607.16413,cited by seed,1908.08681,,
+2607.16413,cited by seed,1711.05101,,
+2607.16413,cited by seed,2211.11838,,
+2607.16413,cited by seed,physics/0308063,,
+2607.16413,cited by seed,,10.1103/PhysRevD.110.030001,
+2607.16413,cited by seed,1503.02693,,
+2607.16413,cited by seed,2007.08218,,
+2607.16413,cited by seed,0903.0030,,
+2607.16413,cited by seed,2103.15389,,
+2607.16413,cited by seed,hep-ph/9701313,,
+2607.16413,cites seed,2612.08210,,How broad is the top?
+2607.16413,cites seed,2611.39980,,Resolving complex flavor-amplitude degeneracies in rare B decays: Z' and S3 mediators
+2607.16413,cites seed,2611.34856,,Probing the CKM Origin of CP Violation with Paramagnetic EDMs and Rare Kaon Decays
+2607.16413,cites seed,2611.22421,,Top-Quark Physics after Evidence for Toponium
+2607.16413,cites seed,2611.16530,,New measurement of BR$(K^+\rightarrowπ^+ν\barν)$ at the NA62 experiment
+2607.16413,cites seed,,10.1051/epjconf/202639401033,A new measurement of $K^+\to\pi^+\nu\bar{\nu}$ branching ratio at NA62
+2607.16413,cites seed,2611.05464,,Flavour Chains at the TeV Edge
+2607.16413,cites seed,2610.24701,,Probing dark-matter scenarios of Belle II excess in $B^+\to K^+M_X$ with $K^+\to π^+ M_X$ decays
+2607.16413,cites seed,2610.08911,,Sensitivity targets for dark photon searches in charged kaon decays
+2607.16413,cites seed,2609.02691,,Entanglement entropy minimization and global symmetry violation in scatterings
+2607.16413,cites seed,2608.29178,,Probing strange-sector flavor-changing neutral currents at DUNE-like facilities
+2607.16413,cites seed,2607.24494,10.1140/epjc/s10052-026-16313-8,Implications of $K\rightarrow \pi \nu \bar{\nu }$ for new physics in B decays
+2607.16413,cites seed,2607.19055,10.1140/epjc/s10052-026-16418-0,"Prospects for ${K_L \rightarrow \pi ^0\nu \bar{\nu }}$, $K_S\rightarrow \mu ^+\mu ^-$, $K_L\rightarrow \pi ^0 \ell ^+\ell ^-$ and $\varepsilon '/\varepsilon $ after the new ${K^+ \rightarrow \pi ^+\nu \bar{\nu }}$ result from NA62"
+2607.16413,cites seed,2605.24713,10.1103/gd5l-gjrz,Axionlike particles and sterile neutrinos solve the B→Kνν¯ and B→πK puzzles
+2607.16413,cites seed,2512.22756,10.1103/vbbz-98kg,Lepton number violation at the LHC in radiative neutrino mass models with leptoquarks
+2607.16413,cites seed,2503.05865,10.1103/r2rg-mc5s,Vectorial axion-down-strange coupling from K+→π+νν¯ data
+2607.19055,seed,2607.19055,10.1140/epjc/s10052-026-16418-0,"Prospects for ${K_L \rightarrow \pi ^0\nu \bar{\nu }}$, $K_S\rightarrow \mu ^+\mu ^-$, $K_L\rightarrow \pi ^0 \ell ^+\ell ^-$ and $\varepsilon '/\varepsilon $ after the new ${K^+ \rightarrow \pi ^+\nu \bar{\nu }}$ result from NA62"
+2607.19055,cited by seed,2203.09524,,
+2607.19055,cited by seed,2503.22256,,
+2607.19055,cited by seed,2605.27525,,
+2607.19055,cited by seed,2607.16413,,
+2607.19055,cited by seed,,10.1007/JHEP11(2015)033,$ {K}^{+}\rightarrow {\pi }^{+}\nu \overline{\nu } $ and $ {K}_L\rightarrow {\pi }^0\nu \overline{\nu } $ in the Standard Model: status and perspectives
+2607.19055,cited by seed,2411.11237,,
+2607.19055,cited by seed,2505.02568,,
+2607.19055,cited by seed,2501.14827,,
+2607.19055,cited by seed,hep-ph/0311084,,
+2607.19055,cited by seed,2001.10354,,
+2607.19055,cited by seed,1707.06999,,
+2607.19055,cited by seed,1808.03477,,
+2607.19055,cited by seed,hep-ex/0309072,,
+2607.19055,cited by seed,hep-ex/0001006,,
+2607.19055,cited by seed,2109.11032,,
+2607.19055,cited by seed,2203.11960,,
+2607.19055,cited by seed,hep-ex/0208009,,
+2607.19055,cited by seed,hep-ex/0208007,,
+2607.19055,cited by seed,1011.0127,,
+2607.19055,cited by seed,2004.09440,,
+2607.19055,cited by seed,1912.04736,,
+2607.19055,cited by seed,2012.09483,,
+2607.19055,cited by seed,2101.00020,,
+2607.19055,cited by seed,2601.03722,,
+2607.19055,cited by seed,2302.00013,,
+2607.19055,cited by seed,,10.1007/JHEP11(2015)166,$K\rightarrow \pi \nu \bar{\nu }$ and $\epsilon ^{\prime }/\epsilon $ in simplified new physics models
+2607.19055,cited by seed,hep-ph/9701313,,
+2607.19055,cited by seed,hep-ph/0610298,,
+2607.19055,cited by seed,,10.1103/PhysRevD.75.115007,Flavor changing neutral current effects and CP violation in the minimal 3-3-1 model
+2607.19055,cited by seed,0904.2528,,
+2607.19055,cited by seed,hep-ph/0007085,,
+2607.19055,cited by seed,hep-ph/0310208,,
+2607.19055,cited by seed,hep-ph/0604057,,
+2607.19055,cited by seed,,10.1017/9781139524100,Gauge Theory of Weak Decays
+2607.19055,cited by seed,,10.1103/PhysRevD.54.6782,$K \rightarrow \pi \nu \bar{\nu }$ and high precision determinations of the CKM matrix
+2607.19055,cited by seed,,10.1103/RevModPhys.68.1125,Weak decays beyond leading logarithms
+2607.19055,cited by seed,,10.1016/S0550-3213(99)00149-2,"The rare decays $K\rightarrow \pi \nu \bar{\nu }$, $B\rightarrow X \nu \bar{\nu }$ and $B\rightarrow \ell ^+\ell ^-$: An Update"
+2607.19055,cited by seed,,10.1103/PhysRevD.76.034017,Improved estimates of rare K decay matrix-elements from $K_{\ell 3}$ decays
+2607.19055,cited by seed,,10.1016/0550-3213(93)90405-E,QCD corrections to rare $K$ and $B$ decays for arbitrary top quark mass
+2607.19055,cited by seed,,10.1016/S0370-2693(99)00150-1,QCD corrections to FCNC decays mediated by Z penguins and W boxes
+2607.19055,cited by seed,,10.1103/PhysRevD.83.034030,Two-loop electroweak corrections for the $K \rightarrow \pi \nu \bar{\nu }$ decays
+2607.19055,cited by seed,,10.1016/0550-3213(94)90496-0,The rare decays $K^+ \rightarrow \pi ^+\nu \bar{\nu }$ and $K_L\rightarrow \mu ^+ \mu ^-$ beyond leading logarithms
+2607.19055,cited by seed,,10.1103/PhysRevLett.95.261805,The rare decay $K^+ \rightarrow \pi ^+ \nu \bar{\nu }$ at the next-to-next-to-leading order in QCD
+2607.19055,cited by seed,hep-ph/0603079,,
+2607.19055,cited by seed,,10.1103/PhysRevD.78.034006,Electroweak corrections to the charm quark contribution to $K^+ \rightarrow \pi ^+ \nu \bar{\nu }$
+2607.19055,cited by seed,hep-ph/0503107,,
+2607.19055,cited by seed,2105.02868,,
+2607.19055,cited by seed,hep-ph/0402112,,
+2607.19055,cited by seed,hep-ph/9904408,,
+2607.19055,cited by seed,,10.1103/PhysRevLett.114.171802,Loophole in $K \rightarrow \pi \nu \bar{\nu }$ search and new weak leptonic forces
+2607.19055,cited by seed,,10.1103/PhysRevLett.112.101801,"$B_{s, d}\rightarrow \ell ^+ \ell ^-$ in the standard model with reduced theoretical uncertainty"
+2607.19055,cited by seed,,10.1103/PhysRevLett.97.122002,Charm quark contribution to $K_L \rightarrow \mu ^+ \mu ^-$ at next-to-next-to-leading order
+2607.19055,cited by seed,hep-ph/9610244,,
+2607.19055,cited by seed,,10.1016/j.nuclphysb.2005.09.040,Radiative kaon decays and the penguin contribution to the $\Delta I = 1/2$ rule
+2607.19055,cited by seed,hep-ph/9801298,,
+2607.19055,cited by seed,,10.1007/JHEP02(2019)049,On the amplitudes for the CP-conserving $K^\pm (K_S)\rightarrow \pi ^\pm (\pi ^0)\ell ^+\ell ^-$ rare decay modes
+2607.19055,cited by seed,,10.1007/JHEP07(2021)103,$K\rightarrow \mu ^+\mu ^-$ as a clean probe of short-distance physics
+2607.19055,cited by seed,,10.1007/JHEP03(2023)014,A precision relation between $\Gamma (K\rightarrow \mu ^+\mu ^-)(t)$ and and $ \cal{B} \left({K}_L\rightarrow {\mu }^{+}{\mu }^{-}\right)/\cal{B} \left({K}_L\rightarrow \gamma \gamma \right) $
+2607.19055,cited by seed,2507.13445,,
+2607.19055,cited by seed,,10.1016/0550-3213(91)90056-4,The longitudinal muon polarization in $K_L \rightarrow \mu ^+ \mu ^-$
+2607.19055,cited by seed,2112.05801,,
+2607.19055,cited by seed,,10.1007/JHEP02(2013)116,The anatomy of Z' and Z with flavour changing neutral currents in the flavour precision era
+2607.19055,cited by seed,1712.01295,,
+2607.19055,cited by seed,,10.1088/1126-6708/1998/08/004,The decays $K \rightarrow \pi \ell ^+ \ell ^-$ beyond leading order in the chiral expansion
+2607.19055,cited by seed,,10.1016/j.nuclphysb.2003.09.010,"Extracting short-distance physics from $K_{L, S} \rightarrow \pi ^0 e^+ e^-$ decays"
+2607.19055,cited by seed,hep-ph/0404127,,
+2607.19055,cited by seed,hep-ph/0404136,,
+2607.19055,cited by seed,hep-ph/0606081,,
+2607.19055,cited by seed,hep-ph/9402347,,
+2607.19055,cited by seed,0909.2555,,
+2607.19055,cited by seed,1603.05686,,
+2607.19055,cited by seed,,10.1140/epjc/s10052-014-2950-z,"$\Delta I=1/2$ rule, $\varepsilon ^{\prime }/\varepsilon $ and $K\rightarrow \pi \nu \bar{\nu }$ in $Z^{\prime } (Z)$ and $G^{\prime } $ models with FCNC quark couplings"
+2607.19055,cited by seed,,10.1007/JHEP11(2014)121,"Can we reach the Zeptouniverse with rare $K$ and $B_{s, d}$ decays?"
+2607.19055,cited by seed,1504.07928,,
+2607.19055,cited by seed,,10.1103/PhysRevD.78.033005,Correlations among new CP violating effects in $\Delta F = 2$ observables
+2607.19055,cited by seed,1002.3612,,
+2607.19055,cited by seed,,10.1016/S0550-3213(01)00207-3,Master formulae for $\Delta F=2$ NLO QCD factors in the standard model and beyond
+2607.19055,cited by seed,,10.1007/JHEP03(2012)052,Complete NLO QCD corrections for tree level $\Delta F = 2$ FCNC processes
+2607.19055,cited by seed,,10.1088/1126-6708/2009/03/108,Rare K and B decays in a warped extra dimension with custodial protection
+2607.19055,cited by seed,2006.01138,,
+2607.19055,cited by seed,1409.4657,,
+2607.19055,cited by seed,1302.3415,,
+2607.19055,cited by seed,,10.1088/0034-4885/77/8/086201,Towards the identification of new physics through quark flavour violating processes
+2607.19055,cited by seed,2607.24494,,
+2607.19055,cited by seed,2411.18639,,
+2607.19055,cites seed,2607.24494,10.1140/epjc/s10052-026-16313-8,Implications of $K\rightarrow \pi \nu \bar{\nu }$ for new physics in B decays
+2607.19055,cites seed,2605.23759,,Correlated $b \to s$ and $s \to d$ Rare Semileptonic Transitions in the Standard Model Effective Field Theory
+2611.16530,seed,2611.16530,,New measurement of BR$(K^+\rightarrowπ^+ν\barν)$ at the NA62 experiment
+2611.16530,cited by seed,2607.16413,,
+2612.07213,seed,2612.07213,10.22323/1.496.0053,Unleashing NA62's full physics potential: status and prospects
+2612.07213,cites seed,2612.19493,,"Lepton Flavor and Lepton Number Violating Pion, Kaon, and Tau Decays involving Neutrinos"
+2512.16903,seed,2512.16903,10.1016/j.physletb.2026.140693,Probing scalar and pseudoscalar new physics using rare kaon decays
+2512.16903,cited by seed,1107.6001,10.1103/RevModPhys.84.399,
+2512.16903,cited by seed,1808.03477,,
+2512.16903,cited by seed,1002.0900,,
+2512.16903,cited by seed,2311.04878,,
+2512.16903,cited by seed,0710.2067,,
+2512.16903,cited by seed,0808.3144,,
+2512.16903,cited by seed,2105.03428,,
+2512.16903,cited by seed,2404.03643,,
+2512.16903,cited by seed,hep-ph/9709356,,
+2512.16903,cited by seed,0910.1785,,
+2512.16903,cited by seed,1106.0034,,
+2512.16903,cited by seed,2002.04914,,
+2512.16903,cited by seed,hep-ph/9512380,,
+2512.16903,cited by seed,1712.01295,10.1007/JHEP02(2018)101,
+2512.16903,cited by seed,hep-ex/9907045,,
+2512.16903,cited by seed,hep-ph/0302207,,
+2512.16903,cited by seed,hep-ph/0311253,,
+2512.16903,cited by seed,,10.1103/PhysRevD.110.030001,
+2512.16903,cited by seed,,10.1093/ptep/ptaa104,
+2512.16903,cited by seed,,10.1016/0370-2693(86)90724-0,
+2512.16903,cited by seed,,10.1016/0550-3213(91)90056-4,
+2512.16903,cited by seed,hep-ph/9801298,10.1103/PhysRevLett.80.4633,
+2512.16903,cited by seed,hep-ph/9908283,10.1103/PhysRevLett.83.5230,
+2512.16903,cited by seed,hep-ph/0311084,10.1088/1126-6708/2004/01/009,
+2512.16903,cited by seed,1707.06999,10.1103/PhysRevLett.119.201802,
+2512.16903,cited by seed,hep-ph/0606081,10.1088/1126-6708/2006/08/088,
+2512.16903,cited by seed,,10.1103/PhysRevD.2.179,
+2512.16903,cited by seed,hep-ph/9207233,10.1016/0370-2693(92)91407-Z,
+2512.16903,cited by seed,hep-ph/9611284,10.1142/S0217751X98000020,
+2512.16903,cited by seed,hep-ph/9711377,10.1016/S0550-3213(98)00116-3,
+2512.16903,cited by seed,hep-ph/9708326,10.1016/S0370-2693(98)00146-4,
+2512.16903,cited by seed,1609.03574,10.1140/epjc/s10052-016-4449-2,
+2512.16903,cited by seed,2104.06427,10.1007/JHEP07(2021)103,
+2512.16903,cited by seed,2209.07445,10.1007/JHEP05(2023)155,
+2512.16903,cited by seed,,10.22323/1.396.0451,
+2512.16903,cited by seed,,10.22323/1.363.0128,
+2512.16903,cited by seed,1711.11030,10.1007/JHEP05(2018)024,
+2512.16903,cited by seed,hep-ph/0605203,10.1103/PhysRevLett.97.122002,
+2512.16903,cited by seed,2206.14748,10.1007/JHEP09(2022)148,
+2512.16903,cited by seed,1908.08554,10.1140/epjc/s10052-020-7655-x,
+2512.16903,cited by seed,hep-ph/0103292,10.1103/PhysRevD.64.055004,
+2512.16903,cited by seed,1407.7044,10.1103/PhysRevLett.113.241802,
+2512.16903,cited by seed,1505.05804,10.1103/PhysRevD.92.055018,
+2512.16903,cited by seed,1512.02830,10.1007/JHEP05(2016)037,
+2512.16903,cited by seed,,10.1016/S0370-2693(01)00804-8,
+2512.16903,cited by seed,hep-ex/0409011,,
+2512.16903,cited by seed,hep-ph/0308008,10.1016/j.nuclphysb.2003.09.010,
+2512.16903,cited by seed,hep-ph/0404127,10.1140/epjc/s2004-01879-0,
+2512.16903,cited by seed,,10.1016/0550-3213(87)90491-3,
+2512.16903,cited by seed,,10.1103/PhysRevD.35.2769,
+2512.16903,cited by seed,,10.1016/0550-3213(88)90425-7,
+2512.16903,cited by seed,,10.1016/0370-2693(87)91448-1,
+2512.16903,cited by seed,,10.1103/PhysRevD.38.808,
+2512.16903,cited by seed,,10.1016/0370-2693(89)91399-3,
+2512.16903,cited by seed,,10.1007/BF02735243,
+2512.16903,cited by seed,,10.1143/PTP.82.371,
+2512.16903,cited by seed,,10.1016/0370-2693(90)91211-S,
+2512.16903,cited by seed,,10.1016/0370-2693(93)91845-E,
+2512.16903,cited by seed,,10.1103/PhysRevD.47.4920,
+2512.16903,cited by seed,,10.1016/0370-2693(93)90307-4,
+2512.16903,cited by seed,hep-ph/9402347,10.1016/0550-3213(94)90138-4,
+2512.16903,cited by seed,hep-ph/9610244,10.1016/S0550-3213(97)00116-8,
+2512.16903,cited by seed,hep-ph/9702278,10.1103/PhysRevD.56.1605,
+2512.16903,cited by seed,hep-ex/9902029,,
+2512.16903,cited by seed,hep-ex/9907007,10.1016/S0370-2693(99)00939-9,
+2512.16903,cited by seed,hep-ex/0011093,,
+2512.16903,cited by seed,hep-ph/0112350,10.1103/PhysRevD.65.054020,
+2512.16903,cited by seed,hep-ph/0105006,10.1103/PhysRevD.64.094008,
+2512.16903,cited by seed,hep-ph/0207189,10.1103/PhysRevD.66.074006,
+2512.16903,cited by seed,hep-ex/0205010,10.1016/S0370-2693(02)01863-4,
+2512.16903,cited by seed,2409.06545,10.1103/PhysRevD.111.L011701,
+2512.16903,cited by seed,2503.22256,10.1088/1361-6471/ae05b4,
+2311.04878,seed,2311.04878,10.1007/JHEP02(2024)166,Beyond the Standard Model prospects for kaon physics at future experiments
+2311.04878,cited by seed,2211.16586,,
+2311.04878,cited by seed,2311.08231,,
+2311.04878,cited by seed,2110.04462,,
+2311.04878,cited by seed,1808.08865,,
+2311.04878,cited by seed,,10.1007/JHEP05(2019)048,Prospects for measurements with strange hadrons at LHCb
+2311.04878,cited by seed,2310.17726,,
+2311.04878,cited by seed,,10.1016/j.cpc.2007.12.006,SuperIso: a program for calculating the isospin asymmetry of B → K$^{∗}$γ in the MSSM
+2311.04878,cited by seed,0808.3144,10.1016/j.cpc.2009.02.017,
+2311.04878,cited by seed,,10.1016/j.cpc.2009.05.001,
+2311.04878,cited by seed,2105.03428,10.22323/1.392.0036,
+2311.04878,cited by seed,,10.1007/JHEP09(2022)148,Anatomy of kaon decays and prospects for lepton flavour universality violation
+2311.04878,cited by seed,2207.04956,10.22323/1.409.0010,
+2311.04878,cited by seed,,10.1007/JHEP02(2018)101,Leptoquarks meet ε$^{′}$/ε and rare kaon processes
+2311.04878,cited by seed,hep-ph/9512380,10.1103/RevModPhys.68.1125,
+2311.04878,cited by seed,hep-ph/9607447,10.1103/PhysRevD.54.6782,
+2311.04878,cited by seed,hep-ph/9901288,10.1016/S0550-3213(99)00149-2,
+2311.04878,cited by seed,hep-ph/0503107,10.1016/j.nuclphysb.2005.04.008,
+2311.04878,cited by seed,,10.1103/PhysRevD.76.034017,
+2311.04878,cited by seed,hep-ph/9901278,10.1016/S0370-2693(99)00150-1,
+2311.04878,cited by seed,1009.0947,10.1103/PhysRevD.83.034030,
+2311.04878,cited by seed,,10.5506/APhysPolB.53.6-A1,Searching for new physics in rare K and B decays without |V$_{cb}$| and |V$_{ub}$| uncertainties
+2311.04878,cited by seed,,10.1140/epjc/s10052-022-10583-8,The exclusive vision of rare K and B decays and of the quark mixing in the standard model
+2311.04878,cited by seed,,10.1140/epjc/s10052-023-11222-6,Standard model predictions for rare K and B decays without new physics infection
+2311.04878,cited by seed,2103.15389,10.1007/JHEP06(2021)093,
+2311.04878,cited by seed,1810.09655,10.1103/PhysRevLett.122.021802,
+2311.04878,cited by seed,2012.07571,10.1103/PhysRevLett.126.121801,
+2311.04878,cited by seed,hep-ph/9808289,10.1088/1126-6708/1998/08/004,
+2311.04878,cited by seed,,10.1103/PhysRevD.21.3150,
+2311.04878,cited by seed,,10.1016/0550-3213(88)90425-7,
+2311.04878,cited by seed,,10.1016/0550-3213(87)90491-3,
+2311.04878,cited by seed,hep-ph/9411439,,
+2311.04878,cited by seed,1207.0567,10.1088/0954-3899/39/9/095002,
+2311.04878,cited by seed,2202.08795,10.1103/PhysRevD.107.L011503,
+2311.04878,cited by seed,,10.1103/PhysRevD.93.074038,
+2311.04878,cited by seed,hep-ex/9907045,10.1103/PhysRevLett.83.4482,
+2311.04878,cited by seed,0903.3130,10.1016/j.physletb.2009.05.040,
+2311.04878,cited by seed,,10.1007/JHEP02(2019)049,On the amplitudes for the CP-conserving K$^{±}$(K$_{S}$) → π$^{±}$(π$^{0}$)ℓ$^{+}$ℓ$^{−}$rare decay modes
+2311.04878,cited by seed,2209.05076,10.1007/JHEP11(2022)011,
+2311.04878,cited by seed,hep-ph/0205341,10.1016/S0550-3213(02)00970-7,
+2311.04878,cited by seed,,10.1016/j.physletb.2022.137594,
+2311.04878,cited by seed,,10.1016/0370-2693(86)90724-0,
+2311.04878,cited by seed,,10.1016/0550-3213(91)90056-4,
+2311.04878,cited by seed,hep-ph/9801298,10.1103/PhysRevLett.80.4633,
+2311.04878,cited by seed,hep-ph/9908283,10.1103/PhysRevLett.83.5230,
+2311.04878,cited by seed,hep-ph/0311084,10.1088/1126-6708/2004/01/009,
+2311.04878,cited by seed,,10.1103/PhysRevLett.119.201802,
+2311.04878,cited by seed,hep-ph/0606081,10.1088/1126-6708/2006/08/088,
+2311.04878,cited by seed,,10.1103/PhysRevD.2.179,
+2311.04878,cited by seed,hep-ph/9207233,10.1016/0370-2693(92)91407-Z,
+2311.04878,cited by seed,hep-ph/9611284,10.1142/S0217751X98000020,
+2311.04878,cited by seed,hep-ph/9711377,10.1016/S0550-3213(98)00116-3,
+2311.04878,cited by seed,hep-ph/9708326,10.1016/S0370-2693(98)00146-4,
+2311.04878,cited by seed,,10.1103/RevModPhys.84.399,Kaon decays in the standard model
+2311.04878,cited by seed,,10.1140/epjc/s10052-016-4449-2,Dispersive treatment of K$_{S}$→ γγ and K$_{S}$→ γℓ$^{+}$ℓ$^{−}$
+2311.04878,cited by seed,,10.1007/JHEP07(2021)103,K → μ$^{+}$μ$^{−}$as a clean probe of short-distance physics
+2311.04878,cited by seed,,10.1007/JHEP05(2023)155,Impact of indirect CP violation on Br(K$_{S}$→ μ$^{+}$μ$^{−}$)$_{ℓ=0}$
+2311.04878,cited by seed,,10.22323/1.396.0451,
+2311.04878,cited by seed,,10.22323/1.363.0128,
+2311.04878,cited by seed,1711.11030,10.1007/JHEP05(2018)024,
+2311.04878,cited by seed,,10.1093/ptep/ptac097,
+2311.04878,cited by seed,,10.1103/PhysRevD.51.985,
+2311.04878,cited by seed,,10.1103/PhysRevD.51.2061,
+2311.04878,cited by seed,,10.1103/PhysRevLett.84.1389,
+2311.04878,cited by seed,2001.10354,10.1103/PhysRevLett.125.231801,
+2311.04878,cited by seed,hep-ph/0308008,10.1016/j.nuclphysb.2003.09.010,
+2311.04878,cited by seed,hep-ph/0404127,10.1140/epjc/s2004-01879-0,
+2311.04878,cited by seed,,10.1103/PhysRevD.35.2769,
+2311.04878,cited by seed,,10.1016/0370-2693(87)91448-1,
+2311.04878,cited by seed,,10.1103/PhysRevD.38.808,
+2311.04878,cited by seed,,10.1016/0370-2693(89)91399-3,
+2311.04878,cited by seed,,10.1007/BF02735243,
+2311.04878,cited by seed,,10.1143/PTP.82.371,
+2311.04878,cited by seed,,10.1016/0370-2693(90)91211-S,
+2311.04878,cited by seed,,10.1016/0370-2693(93)91845-E,
+2311.04878,cited by seed,,10.1103/PhysRevD.47.4920,
+2311.04878,cited by seed,,10.1016/0370-2693(93)90307-4,
+2311.04878,cited by seed,hep-ph/9402347,10.1016/0550-3213(94)90138-4,
+2311.04878,cited by seed,hep-ph/9610244,10.1016/S0550-3213(97)00116-8,
+2311.04878,cited by seed,hep-ph/9702278,10.1103/PhysRevD.56.1605,
+2311.04878,cited by seed,hep-ex/9902029,10.1103/PhysRevLett.83.917,
+2311.04878,cited by seed,hep-ex/9907007,10.1016/S0370-2693(99)00939-9,
+2311.04878,cited by seed,hep-ex/0011093,10.1103/PhysRevLett.87.021801,
+2311.04878,cited by seed,hep-ph/0112350,10.1103/PhysRevD.65.054020,
+2311.04878,cited by seed,hep-ph/0105006,10.1103/PhysRevD.64.094008,
+2311.04878,cited by seed,hep-ph/0207189,10.1103/PhysRevD.66.074006,
+2311.04878,cited by seed,hep-ex/0205010,10.1016/S0370-2693(02)01863-4,
+2311.04878,cited by seed,hep-lat/0506026,10.1016/j.physletb.2005.11.044,
+2311.04878,cited by seed,,10.1016/S0370-2693(01)00804-8,
+2311.04878,cited by seed,hep-ex/0409011,10.1016/j.physletb.2004.08.058,
+2311.04878,cited by seed,hep-ex/0309075,10.1016/j.physletb.2003.10.001,
+2311.04878,cited by seed,hep-ex/0309072,10.1103/PhysRevLett.93.021805,
+2311.04878,cited by seed,hep-ex/0001006,10.1103/PhysRevLett.84.5279,
+2311.04878,cited by seed,hep-ph/9908399,,
+2311.04878,cited by seed,2310.17689,,
+2311.04878,cited by seed,,10.1088/2058-9565/aac394,
+2502.06406,seed,2502.06406,10.1007/JHEP07(2025)232,Probing the QCD $ \overline{\theta} $ term with paramagnetic molecules
+2502.06406,cited by seed,,10.1070/PU1991v034n05ABEH002497,
+2502.06406,cited by seed,,10.1103/PhysRevLett.124.081803,Measurement of the Permanent Electric Dipole Moment of the Neutron
+2502.06406,cited by seed,hep-ph/9908508,,
+2502.06406,cited by seed,2301.04331,,
+2502.06406,cited by seed,hep-ph/0504231,,
+2502.06406,cited by seed,,10.1016/j.physrep.2020.06.002,The landscape of QCD axion models
+2502.06406,cited by seed,,10.1088/1367-2630/14/12/125003,Electroweak baryogenesis
+2502.06406,cited by seed,,10.1016/j.ppnp.2013.03.003,"Electric Dipole Moments of Nucleons, Nuclei, and Atoms: the Standard Model and Beyond"
+2502.06406,cited by seed,,10.1103/PhysRevLett.129.231801,Standard Model Prediction for Paramagnetic Electric Dipole Moments
+2502.06406,cited by seed,,10.1103/PhysRevD.94.034031,Constraining the top-Higgs sector of the Standard Model Effective Field Theory
+2502.06406,cited by seed,,10.1007/JHEP01(2018)089,Electroweak Baryogenesis and the Standard Model Effective Field Theory
+2502.06406,cited by seed,,10.1140/epjc/s10052-022-10861-5,Electric dipole moments at one-loop in the dimension-6 SMEFT
+2502.06406,cited by seed,,10.1007/JHEP09(2024)028,Electric dipole moments in 5+3 flavor weak effective theory
+2502.06406,cited by seed,,10.1038/nature10104,
+2502.06406,cited by seed,1310.7534,,
+2502.06406,cited by seed,,10.1103/PhysRevLett.119.153001,Precision Measurement of the Electron's Electric Dipole Moment Using Trapped Molecular Ions
+2502.06406,cited by seed,,10.1038/s41586-018-0599-8,
+2502.06406,cited by seed,2212.11841,,
+2502.06406,cited by seed,,10.1103/PhysRevLett.88.071805,
+2502.06406,cited by seed,,10.1103/PhysRevLett.82.904,
+2502.06406,cited by seed,hep-ex/0602020,,
+2502.06406,cited by seed,,10.1134/S0021364014010111,New measurements of the neutron electric dipole moment
+2502.06406,cited by seed,,10.1103/physrevlett.86.22,
+2502.06406,cited by seed,,10.1103/PhysRevLett.123.143003,New Limit on the Permanent Electric Dipole Moment of$^{129}$Xe using$^{3}$He Comagnetometry and SQUID Detection
+2502.06406,cited by seed,,10.1103/PhysRevA.100.022505,Measurement of the Permanent Electric Dipole Moment of the$^{129}$Xe Atom
+2502.06406,cited by seed,,10.1103/PhysRevLett.102.101601,Improved Limit on the Permanent Electric Dipole Moment of Hg-199
+2502.06406,cited by seed,1601.04339,,
+2502.06406,cited by seed,,10.1103/PhysRevLett.114.233002,First Measurement of the Atomic Electric Dipole Moment of$^{225}$Ra
+2502.06406,cited by seed,,10.1103/PhysRevC.94.025501,Improved limit on the$^{225}$Ra electric dipole moment
+2502.06406,cited by seed,1804.10012,,
+2502.06406,cited by seed,,10.1103/PhysRevA.98.032513,Orientation-dependent hyperfine structure of polar molecules in a rare-gas matrix: a scheme for measuring the electron electric dipole moment
+2502.06406,cited by seed,,10.1103/PhysRevResearch.5.043233,Systematic errors arising from polarization imperfections in measurements of the electron's electric dipole moment
+2502.06406,cited by seed,,10.1016/j.aop.2010.03.005,The Effective Chiral Lagrangian From the Theta Term
+2502.06406,cited by seed,,10.1016/j.aop.2013.05.022,The Effective Chiral Lagrangian From Dimension-Six Parity and Time-Reversal Violation
+2502.06406,cited by seed,,10.1016/j.aop.2015.04.031,P- and T-Violating Lagrangians in Chiral Effective Field Theory and Nuclear Electric Dipole Moments
+2502.06406,cited by seed,,10.1016/0370-2693(79)90128-X,
+2502.06406,cited by seed,,10.1103/PhysRevC.92.045201,Baryon mass splittings and strong CP violation in SU(3) Chiral Perturbation Theory
+2502.06406,cited by seed,,10.1103/PhysRevD.102.035001,Sensitivity of EDM experiments in paramagnetic atoms and molecules to hadronic CP violation
+2502.06406,cited by seed,nucl-th/0508012,,
+2502.06406,cited by seed,,10.1103/PhysRevC.103.015202,Confirming the Existence of the strong CP Problem in Lattice QCD with the Gradient Flow
+2502.06406,cited by seed,2411.15198,,
+2502.06406,cited by seed,,10.1103/PhysRevD.110.034028,Chiral properties of the nucleon interpolating current and θ-dependent observables
+2502.06406,cited by seed,,10.1016/0378-4371(79)90223-1,
+2502.06406,cited by seed,,10.1016/0003-4916(84)90242-2,
+2502.06406,cited by seed,,10.1016/0370-2693(91)90266-S,
+2502.06406,cited by seed,2411.04268,,
+2502.06406,cited by seed,,10.1093/ptep/ptac097,
+2502.06406,cited by seed,hep-ph/9501384,,
+2502.06406,cited by seed,hep-ph/9207233,,
+2502.06406,cited by seed,,10.1016/0550-3213(85)90492-4,
+2502.06406,cited by seed,hep-ph/0309011,,
+2502.06406,cited by seed,,10.1016/0550-3213(84)90231-1,
+2502.06406,cited by seed,,10.1007/JHEP10(2020)077,Limits on CP-violating hadronic interactions and proton EDM from paramagnetic molecules
+2502.06406,cited by seed,,10.1103/PhysRevLett.115.092301,High-Precision Determination of the Pion-Nucleon σ Term from Roy-Steiner Equations
+2502.06406,cited by seed,,10.1103/PhysRevLett.127.242002,Pion-Nucleon Sigma Term from Lattice QCD
+2502.06406,cited by seed,,10.1140/epja/i2013-13031-x,The electric dipole moment of the deuteron from the QCD θ-term
+2502.06406,cited by seed,,10.1103/PhysRevD.93.114005,Single pion contribution to the hyperfine splitting in muonic hydrogen
+2502.06406,cited by seed,hep-ph/0201297,,
+2502.06406,cited by seed,,10.1140/epjc/s10052-015-3778-x,Two-hadron saturation for the pseudoscalar-vector-vector correlator and phenomenological applications
+2502.06406,cited by seed,,10.1007/JHEP08(2016)108,η and η$^{′}$decays into lepton pairs
+2502.06406,cited by seed,hep-ph/9302304,,
+2502.06406,cited by seed,,10.1007/JHEP10(2011)122,Two-loop QED radiative corrections to the decay π$^{0}$ → e$^{+}$e$^{−}$: the virtual corrections and soft-photon bremsstrahlung
+2502.06406,cited by seed,,10.22323/1.469.0123,
+2502.06406,cited by seed,,10.1103/PhysRevD.89.056006,CKM benchmarks for electron electric dipole moment experiments
+2502.06406,cited by seed,,10.1007/JHEP07(2018)012,Model-independent determinations of the electron EDM and the role of diamagnetic atoms
+2502.06406,cited by seed,,10.1016/0370-2693(91)90838-H,
+2502.06406,cited by seed,hep-ph/0109044,,
+2502.06406,cited by seed,,10.1007/JHEP07(2014)069,Unraveling models of CP violation through electric dipole moments of light nuclei
+2502.06406,cited by seed,,10.1103/PhysRevC.110.055502,Ab initio electroweak corrections to superallowed β decays and their impact on Vud
+2502.06406,cited by seed,,10.1103/PhysRevC.108.045501,Neutrinoless double-β decay in the neutrino-extended standard model
+2502.06406,cited by seed,,10.1007/JHEP05(2013)149,Renormalization Group Running of Dimension-Six Sources of Parity and Time-Reversal Violation
+2607.19055,seed,2607.19055,10.1140/epjc/s10052-026-16418-0,"Prospects for ${K_L \rightarrow \pi ^0\nu \bar{\nu }}$, $K_S\rightarrow \mu ^+\mu ^-$, $K_L\rightarrow \pi ^0 \ell ^+\ell ^-$ and $\varepsilon '/\varepsilon $ after the new ${K^+ \rightarrow \pi ^+\nu \bar{\nu }}$ result from NA62"
+2607.19055,cited by seed,2203.09524,,
+2607.19055,cited by seed,2503.22256,,
+2607.19055,cited by seed,2605.27525,,
+2607.19055,cited by seed,2607.16413,,
+2607.19055,cited by seed,,10.1007/JHEP11(2015)033,$ {K}^{+}\rightarrow {\pi }^{+}\nu \overline{\nu } $ and $ {K}_L\rightarrow {\pi }^0\nu \overline{\nu } $ in the Standard Model: status and perspectives
+2607.19055,cited by seed,2411.11237,,
+2607.19055,cited by seed,2505.02568,,
+2607.19055,cited by seed,2501.14827,,
+2607.19055,cited by seed,hep-ph/0311084,,
+2607.19055,cited by seed,2001.10354,,
+2607.19055,cited by seed,1707.06999,,
+2607.19055,cited by seed,1808.03477,,
+2607.19055,cited by seed,hep-ex/0309072,,
+2607.19055,cited by seed,hep-ex/0001006,,
+2607.19055,cited by seed,2109.11032,,
+2607.19055,cited by seed,2203.11960,,
+2607.19055,cited by seed,hep-ex/0208009,,
+2607.19055,cited by seed,hep-ex/0208007,,
+2607.19055,cited by seed,1011.0127,,
+2607.19055,cited by seed,2004.09440,,
+2607.19055,cited by seed,1912.04736,,
+2607.19055,cited by seed,2012.09483,,
+2607.19055,cited by seed,2101.00020,,
+2607.19055,cited by seed,2601.03722,,
+2607.19055,cited by seed,2302.00013,,
+2607.19055,cited by seed,,10.1007/JHEP11(2015)166,$K\rightarrow \pi \nu \bar{\nu }$ and $\epsilon ^{\prime }/\epsilon $ in simplified new physics models
+2607.19055,cited by seed,hep-ph/9701313,,
+2607.19055,cited by seed,hep-ph/0610298,,
+2607.19055,cited by seed,,10.1103/PhysRevD.75.115007,Flavor changing neutral current effects and CP violation in the minimal 3-3-1 model
+2607.19055,cited by seed,0904.2528,,
+2607.19055,cited by seed,hep-ph/0007085,,
+2607.19055,cited by seed,hep-ph/0310208,,
+2607.19055,cited by seed,hep-ph/0604057,,
+2607.19055,cited by seed,,10.1017/9781139524100,Gauge Theory of Weak Decays
+2607.19055,cited by seed,,10.1103/PhysRevD.54.6782,$K \rightarrow \pi \nu \bar{\nu }$ and high precision determinations of the CKM matrix
+2607.19055,cited by seed,,10.1103/RevModPhys.68.1125,Weak decays beyond leading logarithms
+2607.19055,cited by seed,,10.1016/S0550-3213(99)00149-2,"The rare decays $K\rightarrow \pi \nu \bar{\nu }$, $B\rightarrow X \nu \bar{\nu }$ and $B\rightarrow \ell ^+\ell ^-$: An Update"
+2607.19055,cited by seed,,10.1103/PhysRevD.76.034017,Improved estimates of rare K decay matrix-elements from $K_{\ell 3}$ decays
+2607.19055,cited by seed,,10.1016/0550-3213(93)90405-E,QCD corrections to rare $K$ and $B$ decays for arbitrary top quark mass
+2607.19055,cited by seed,,10.1016/S0370-2693(99)00150-1,QCD corrections to FCNC decays mediated by Z penguins and W boxes
+2607.19055,cited by seed,,10.1103/PhysRevD.83.034030,Two-loop electroweak corrections for the $K \rightarrow \pi \nu \bar{\nu }$ decays
+2607.19055,cited by seed,,10.1016/0550-3213(94)90496-0,The rare decays $K^+ \rightarrow \pi ^+\nu \bar{\nu }$ and $K_L\rightarrow \mu ^+ \mu ^-$ beyond leading logarithms
+2607.19055,cited by seed,,10.1103/PhysRevLett.95.261805,The rare decay $K^+ \rightarrow \pi ^+ \nu \bar{\nu }$ at the next-to-next-to-leading order in QCD
+2607.19055,cited by seed,hep-ph/0603079,,
+2607.19055,cited by seed,,10.1103/PhysRevD.78.034006,Electroweak corrections to the charm quark contribution to $K^+ \rightarrow \pi ^+ \nu \bar{\nu }$
+2607.19055,cited by seed,hep-ph/0503107,,
+2607.19055,cited by seed,2105.02868,,
+2607.19055,cited by seed,hep-ph/0402112,,
+2607.19055,cited by seed,hep-ph/9904408,,
+2607.19055,cited by seed,,10.1103/PhysRevLett.114.171802,Loophole in $K \rightarrow \pi \nu \bar{\nu }$ search and new weak leptonic forces
+2607.19055,cited by seed,,10.1103/PhysRevLett.112.101801,"$B_{s, d}\rightarrow \ell ^+ \ell ^-$ in the standard model with reduced theoretical uncertainty"
+2607.19055,cited by seed,,10.1103/PhysRevLett.97.122002,Charm quark contribution to $K_L \rightarrow \mu ^+ \mu ^-$ at next-to-next-to-leading order
+2607.19055,cited by seed,hep-ph/9610244,,
+2607.19055,cited by seed,,10.1016/j.nuclphysb.2005.09.040,Radiative kaon decays and the penguin contribution to the $\Delta I = 1/2$ rule
+2607.19055,cited by seed,hep-ph/9801298,,
+2607.19055,cited by seed,,10.1007/JHEP02(2019)049,On the amplitudes for the CP-conserving $K^\pm (K_S)\rightarrow \pi ^\pm (\pi ^0)\ell ^+\ell ^-$ rare decay modes
+2607.19055,cited by seed,,10.1007/JHEP07(2021)103,$K\rightarrow \mu ^+\mu ^-$ as a clean probe of short-distance physics
+2607.19055,cited by seed,,10.1007/JHEP03(2023)014,A precision relation between $\Gamma (K\rightarrow \mu ^+\mu ^-)(t)$ and and $ \cal{B} \left({K}_L\rightarrow {\mu }^{+}{\mu }^{-}\right)/\cal{B} \left({K}_L\rightarrow \gamma \gamma \right) $
+2607.19055,cited by seed,2507.13445,,
+2607.19055,cited by seed,,10.1016/0550-3213(91)90056-4,The longitudinal muon polarization in $K_L \rightarrow \mu ^+ \mu ^-$
+2607.19055,cited by seed,2112.05801,,
+2607.19055,cited by seed,,10.1007/JHEP02(2013)116,The anatomy of Z' and Z with flavour changing neutral currents in the flavour precision era
+2607.19055,cited by seed,1712.01295,,
+2607.19055,cited by seed,,10.1088/1126-6708/1998/08/004,The decays $K \rightarrow \pi \ell ^+ \ell ^-$ beyond leading order in the chiral expansion
+2607.19055,cited by seed,,10.1016/j.nuclphysb.2003.09.010,"Extracting short-distance physics from $K_{L, S} \rightarrow \pi ^0 e^+ e^-$ decays"
+2607.19055,cited by seed,hep-ph/0404127,,
+2607.19055,cited by seed,hep-ph/0404136,,
+2607.19055,cited by seed,hep-ph/0606081,,
+2607.19055,cited by seed,hep-ph/9402347,,
+2607.19055,cited by seed,0909.2555,,
+2607.19055,cited by seed,1603.05686,,
+2607.19055,cited by seed,,10.1140/epjc/s10052-014-2950-z,"$\Delta I=1/2$ rule, $\varepsilon ^{\prime }/\varepsilon $ and $K\rightarrow \pi \nu \bar{\nu }$ in $Z^{\prime } (Z)$ and $G^{\prime } $ models with FCNC quark couplings"
+2607.19055,cited by seed,,10.1007/JHEP11(2014)121,"Can we reach the Zeptouniverse with rare $K$ and $B_{s, d}$ decays?"
+2607.19055,cited by seed,1504.07928,,
+2607.19055,cited by seed,,10.1103/PhysRevD.78.033005,Correlations among new CP violating effects in $\Delta F = 2$ observables
+2607.19055,cited by seed,1002.3612,,
+2607.19055,cited by seed,,10.1016/S0550-3213(01)00207-3,Master formulae for $\Delta F=2$ NLO QCD factors in the standard model and beyond
+2607.19055,cited by seed,,10.1007/JHEP03(2012)052,Complete NLO QCD corrections for tree level $\Delta F = 2$ FCNC processes
+2607.19055,cited by seed,,10.1088/1126-6708/2009/03/108,Rare K and B decays in a warped extra dimension with custodial protection
+2607.19055,cited by seed,2006.01138,,
+2607.19055,cited by seed,1409.4657,,
+2607.19055,cited by seed,1302.3415,,
+2607.19055,cited by seed,,10.1088/0034-4885/77/8/086201,Towards the identification of new physics through quark flavour violating processes
+2607.19055,cited by seed,2607.24494,,
+2607.19055,cited by seed,2411.18639,,
+2607.19055,cites seed,2607.24494,10.1140/epjc/s10052-026-16313-8,Implications of $K\rightarrow \pi \nu \bar{\nu }$ for new physics in B decays
+2607.19055,cites seed,2605.23759,,Correlated $b \to s$ and $s \to d$ Rare Semileptonic Transitions in the Standard Model Effective Field Theory

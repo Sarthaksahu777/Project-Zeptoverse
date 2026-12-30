@@ -1,0 +1,71 @@
+﻿import numpy as np
+import matplotlib.pyplot as plt
+plt.rcParams.update({'axes.spines.right':False,'axes.spines.top':False,'axes.titleweight':'bold','axes.titlelocation':'left','axes.grid':True,'grid.alpha':.18,'axes.axisbelow':True,'font.size':10,'pdf.fonttype':42})
+blue='#16527b';orange='#b94f18';green='#007869'
+def make():return plt.subplots(1,2,figsize=(11,4.15),layout='constrained')
+def save(name):
+ fig.savefig(name+'.pdf',metadata={'CreationDate':None})
+ fig.savefig(name+'.png',dpi=175)
+fig,(a,b)=make()
+for file,title,color,d in [('final','Nominal',blue,-.17),('robust','Six scenarios',orange,.17)]:
+ q=np.loadtxt('K/'+file+'.csv',delimiter=',',skiprows=1)[:4]
+ a.bar(np.arange(4)+d,q[:,2]*100,.32,color=color,label=title)
+ for i,v in enumerate(q[:,2]):a.text(i+d,100*v+1,f'{v*100:.1f}',ha='center',fontsize=8)
+a.set(title='Rejecting both real solutions',ylim=(0,113),xticks=np.arange(4),xticklabels=['1 / 1','4 / 1','1 / 4','4 / 4'],xlabel='Exposure multipliers, charged / neutral',ylabel='Power at y = 5.9 (%)')
+a.legend(frameon=False,loc='upper left')
+for n,title,color in [('1_1','1 / 1',blue),('4_1','4 / 1',orange),('1_4','1 / 4',green)]:
+ t,v=np.loadtxt('K/curve'+n+'.csv',delimiter=',').T
+ b.plot(t,v*100,label=title,color=color)
+b.axhline(5,ls=':',color='black');b.axvline(5.9,ls='--',color='gray')
+b.set(title='Nominal tests away from their target',xlabel='Neutral branching fraction × 10¹¹',ylabel='Rejection probability (%)',ylim=(0,100))
+b.legend(frameon=False)
+save('K/power')
+fig,(a,b)=make()
+A=np.load('K/test1_1.npz')
+a.grid(False)
+a.imshow(A['reject'].T,origin='lower',aspect='auto',extent=[A['charged'][0]-.5,A['charged'][-1]+.5,A['neutral'][0]-.5,A['neutral'][-1]+.5],cmap='Blues',vmin=0,vmax=1)
+a.scatter([30.432+42.827*9.58029386487/8.4],[40+5.9/.085],color=orange,marker='x')
+a.set(title='Nominal rejection rule, 1 / 1',xlabel='Charged candidates',ylabel='Neutral candidates')
+R=np.load('K/robust1_1.npz')
+for h,l,c in [(0,'Nominal',blue),(2,'Shared efficiency down',green),(4,'Charged inputs down',orange)]:b.plot(R['t'],100*R['size'][h],label=l,color=c)
+b.axhline(5,ls=':',color='black')
+b.set(title='Six-scenario rule under three nulls',xlabel='Real amplitude multiplier',ylabel='False rejection (%)',ylim=(-.1,6.8))
+b.legend(frameon=False,fontsize=8,ncol=2)
+save('K/rules')
+fig,(a,b)=make()
+d=np.loadtxt('D/design.csv',delimiter=',')
+for y,c in zip(np.unique(d[:,0]),[blue,orange,green]):
+ x=d[(d[:,0]==y)&(d[:,1]==0)&(d[:,2]>0)]
+ a.loglog(x[:,2],x[:,7],'-o',ms=4,label=f'YbF SD {y:.2g} U',color=c)
+ b.semilogx(x[:,2],x[:,5],'-o',ms=4,color=c)
+a.axhline(8.2107,color='gray',ls=':')
+a.legend(frameon=False)
+a.set(title='Worst root mean square error',ylabel='Electron error (U)')
+b.set(title='How much BaF information survives?',ylabel='Coefficient of BaF in estimator')
+for ax in [a,b]:ax.set_xlabel('Bound on unmatched BaF shift (U)')
+save('D/precision')
+fig,(a,b)=make()
+d=np.loadtxt('D/nuclear.csv',delimiter=',')[1::2]
+for i,c,n in zip([3,4,5,6],[blue,orange,green,'#705890'],['Hf','Th','Ba','Yb']):
+ a.plot(np.arange(6),100*d[:,i],'o',label=n,color=c)
+a.set(title='Relative neutron overlap',ylabel='Shift (%)')
+a.legend(frameon=False,ncol=2)
+b.scatter(np.arange(6),d[:,7],color=blue)
+b.axhline(3.06749,color=orange,ls='--',label='Equal overlaps')
+b.set(title='BaF crossover under smooth skins',ylabel='Required measurement SD (U)',ylim=(3.064,3.092))
+b.legend(frameon=False)
+for ax in [a,b]:ax.set(xticks=range(6),xticklabels=['S0','T0','S5','T5','S20','T20'],xlabel='Scale (S) or tail (T) / proton tail percent')
+save('D/skins')
+fig,(a,b)=make()
+x=np.loadtxt('B/anchor.csv',delimiter=',')
+for j,c,label in [(1,blue,'Allocation +'),(2,orange,'Allocation −')]:a.plot(x[:,0],x[:,j],'-o',color=c,label=label,ms=3)
+a.scatter(x[::5,0],x[::5,1],color='black',label='Anchors',zorder=5)
+a.set(title='Matched anchors, different variances',xlabel='Mass (GeV)',ylabel='Quadratic term / uniform reference')
+a.legend(frameon=False,fontsize=8)
+r=np.loadtxt('B/ranks.csv',delimiter=',')
+b.bar(r[:,0],r[:,2],color=blue,label='Continuous family')
+b.bar(r[:,0],r[:,-2],color=orange,label='100 templates, numerical')
+b.set(title='Independent covariance queries',xlabel='Response row (zero-based)',ylabel='Dimension',xticks=[0,3,6,9,12,15,17])
+b.legend(frameon=False)
+save('B/query')
+
