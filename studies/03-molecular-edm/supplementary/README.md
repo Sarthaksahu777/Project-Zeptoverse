@@ -1,0 +1,18 @@
+# Supplement · Which measurements isolate the electron dipole?
+
+[Paper](../manuscript/main.pdf) · [Source](../src/) · [Tables and arrays](../data/) · [Validation](../validation/) · [Plot generator](../src/plots.py)
+
+| Paper section | Evidence | Interpretation |
+|---|---|---|
+| 1–3 | edm.py, edm.log, robust.py, robust.log | Input conversion, folded limits, restricted and expanded fits, additional systems and offsets. |
+| 4 | edm.py and robust.py | Determinant signs, linear feasibility, explicit rank-loss witnesses and corner extrema. Seed 5459 checks sampled interiors. |
+| 5 | skin.py, skin.csv, skin.log, radialcheck.py, radialcheck.log | Compare density models, steps in fm and independent small-charge expansion. |
+| 6 | isotopes.csv, pairs.py and pairs.log | Isotope ratios and allocation under equal precision per unit time. |
+
+**Units.** One U is 10⁻³⁰ e cm. Scalar couplings are in billionths. The basis plot uses measured equivalent dipoles and errors from edm.py. It propagates independent errors through two fits. For the three-row inverse, the squared electron uncertainty equals the sum of the squared products of each first-row inverse coefficient and measurement error. Solving that relation for the BaF error at the restricted target gives 3.06749 U.
+
+**Stability.** The bounds plot calls the same corner optimizer as the tables. The singularity test uses proton and neutron columns, with ratios fixed or varied in the stated brackets. A common nonzero neutron rescaling preserves their span. The adversarial witness changes the span differentially. The correlated skin example instead yields about 3.09 U. Neither ensemble determines the true response covariance.
+
+H, T and B in skin.csv are fractional overlap shifts for Hf, Th and Ba. The grid is in fm. SD and crossover columns in both CSVs use U. The BaF design points are prospective. The demonstration is separate. prior-units records are historical diagnostics.
+
+Figure captions are in [main.tex](../manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
