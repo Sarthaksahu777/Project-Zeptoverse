@@ -1,5 +1,6 @@
+\def\compactpaper{}
 \input{../../../../project-docs/layout.tex}
-\opening{Belle II reweighting}{Truth weights and simulation uncertainty in~a~Belle~II invisible-decay reinterpretation}{Can a released detector response determine the precision of a reweighted signal? Integrating a resonance template over the public truth bins gives maximum weights of 44.6446 and 12.7718 at two archived posterior modes. Both exceed the bound of five stated in an external reinterpretation. Folding reduces the maxima to about 7.5. Two synthetic allocations preserve cell yields, counts and row variance budgets yet give narrow-width variance sums of 5.80 and 2335.47 in squared yield units. A separate scan reconstruction shows sensitivity to the allowed strength. The discrepancy alone establishes neither a bias in the fitted yields nor a change in the experimental conclusion.}
+\opening{Belle II reweighting}{Truth weights and simulation uncertainty in~a~Belle~II invisible-decay reinterpretation}{An external reinterpretation of the Belle II invisible-decay measurement reports truth weights below five. Integrating the resonance model over the released bins at the archived posterior modes gives maxima of 44.6446 for $\Gamma=0.1$ GeV and 12.7718 for $\Gamma=0.5$ GeV. The largest reconstructed yield ratios are about 7.5. Two synthetic allocations with identical cell yields, counts and row variance budgets give narrow-width variance sums of 5.80 and 2335.47 in squared yield units. The discrepancy in the stated bound alone establishes neither a bias in fitted yields nor a change in the experimental conclusions.}
 \section{Which quantity is bounded?}
 Belle II measured $B^+\to K^+\nu\bar\nu$ and released a likelihood that allows the signal spectrum to change~\cite{r2,r3}. Section III.B of a subsequent search for an invisible state $X$ states that all weights satisfy $w(z)<5$~\cite{r1}. A detector can spread a narrow resonance across many categories while each estimated yield still depends on a few simulated events. We therefore test the truth and reconstructed ratios separately at the archived maximum a posteriori (MAP) points~\cite{archive}.
 \section{From the line shape to the detector}
@@ -8,36 +9,39 @@ Following Ref.~\cite{r4}, let $S_i$ denote the Standard Model (SM) branching fra
  F_i=\frac{[\arctan((t-m^2)/(m\Gamma))]_{t_i}^{t_{i+1}}}
  {\pi/2+\arctan(m/\Gamma)},\qquad w_i=s+uF_i/S_i .
 \end{equation}
-The calculation integrates the SM spectrum by adaptive quadrature and converts the stored standardized shift $a$ to $s=1+0.05a$. For nominal cell yields $Z_{xi}$ the folded ratio is $q_x=\sum_i Z_{xi}w_i/\sum_i Z_{xi}$. The unmatched column retains weight one.
+The calculation integrates the SM spectrum by adaptive quadrature and converts the stored standardized shift $a$ to $s=1+0.05a$. For nominal cell yields $Z_{xi}$ the folded ratio is $q_x=\sum_i Z_{xi}w_i/\sum_i Z_{xi}$. The unmatched column contributes to both sums with unit weight. Table~\ref{tab:1} compares the maxima.
 \tab{Maxima at the deposited modes and at a common illustrative point.}{lrr}{Quantity & $\Gamma=0.1$ GeV & $\Gamma=0.5$ GeV\\\midrule
 $\max_i w_i$ at MAP &44.6446&12.7718\\
 $\max_x q_x$ at MAP &7.5163&7.5541\\
 $\max_i w_i$ at $m=2$ GeV, $s=u=1$&6.0626&2.1850}
 For $s<5$ the bound requires $0\le u<(5-s)/\max_i(F_i/S_i)$. The broad example satisfies it. Neither mode does. A bin ratio averages differential ratios with positive SM weights, so binning cannot explain an excess over a uniform pointwise bound.
+\newpage
 \section{What the map leaves undetermined}
 With independent Poisson events, fixed marks $z_e$ and disjoint cells, the empirical variance estimate uses second moments~\cite{r5},
 \begin{equation}
  \widehat Y_x=\sum_iw_i Z_{xi},\quad
  \widehat V_x=\sum_iw_i^2 B_{xi},\quad Z_{xi}=\sum_{e\in(x,i)}z_e,\quad B_{xi}=\sum_{e\in(x,i)}z_e^2 .
 \end{equation}
-\newpage
 Even knowing $\sum_iB_{xi}$ leaves an ambiguity. Transferring $\Delta$ between two second moments changes the variance by $\Delta(w_i^2-w_j^2)$. For $n$ nonnegative marks of sum $Z$, Cauchy's inequality gives $Z^2/n\le B\le Z^2$. Moving continuously from equal marks to one nonzero mark realizes the whole interval.
 
-The paired constructions hold synthetic counts fixed and start at the lower bounds. They distribute each remaining row budget in ascending or descending order of squared weight, using 99.9\% of the available increment as the cell capacity. Both allocations satisfy the same budgets.
+For illustration we rescale each map row to its nominal signal yield and set $n_{xi}=\lceil Z_{xi}/(0.75c_x)\rceil$, with reference marks $c_x=0.00036$ (inclusive) and $0.000032$ (hadronic). For the inclusive tag we take the smaller of the nominal squared template error and the efficiency-based variance estimate. For the hadronic tag we subtract a $16\%$ normalization contribution in quadrature from the template error. These choices specify synthetic budgets, not measured event variances.
+
+The paired constructions hold these counts fixed and start at the lower bounds for occupied cells. They distribute each remaining row budget in ascending or descending order of squared weight, using 99.9\% of the available increment as the cell capacity. Table~\ref{tab:2} gives the resulting sums across rows.
 \tab{Summed variance in squared yield units. Each column is a feasible construction. The separation carries no assigned probability.}{lrr}{Width (GeV)&Ascending&Descending\\\midrule
 0.1&5.80&2335.47\\0.5&7.15&207.82}
 \subsection{Can efficiency errors supply the missing counts?}
-In the inclusive tag, the interval starting at $18\,\mathrm{GeV}^2$ contains 25 strictly interior positive cells. Inverting a binomial error $d$ at efficiency $p$ gives $p^2(1-p)/d^2=4.76$ selected equivalents. Identical samples, literal zeros and one cell per selected event would require at least 25. Effective counts, different selections or candidate sharing can break this interpretation.
+Figure~\ref{fig:response} compares support and inferred counts. In the inclusive tag, the interval $[18,20]\,\mathrm{GeV}^2$ contains 25 strictly interior positive cells. Inverting a binomial error $d$ at efficiency $p$ gives $p^2(1-p)/d^2=4.76$ selected equivalents. Identical samples, literal zeros and one cell per selected event would require at least 25. Effective counts, different selections or candidate sharing can break this interpretation.
 \plot{response}{Map support versus efficiency-based equivalents (left) and propagated limit variation under assumed mark models (right). The latter measures the sensitivity to repeated realizations of the map.}
+\newpage
 \section{Conditional calibration of a resonance search}
 Mass is unidentified at zero strength~\cite{r9}. At each width we maximize twice the profiled log-likelihood gain over the SM across 50 masses from 0.1 to 4.78 GeV. At nominal truth the generator fluctuates 30 Poisson counts, 52 standardized Gaussian auxiliaries and 180 Gaussian template measurements independently. Total means must be nonnegative. Individual Gaussian multipliers can be signed.
 
-\newpage
-For 3500 trials from a mixture of tilted and nominal distributions, let $R_j$ be the nominal density divided by the mixture density. The tail estimate is $N^{-1}\sum_j R_j\mathbf1\{T_j>T_{\rm obs}\}$. Its simulation error is the standard deviation of these products divided by $\sqrt N$. We use the repaired grids. An earlier pilot sometimes converged to poor null fits from fluctuated starts. Recovery compared nominal starts and refitted affected alternatives.
+The archived modes $(m,u,s)$ are $(2.10503,9.10230,1.000014)$ and $(2.22600,11.06926,0.999950)$ in order of increasing width. They set the weights in Tables~\ref{tab:1} and~\ref{tab:2}. The scan instead refits the strength at each mass.
+
+For 3500 trials from a mixture of tilted and nominal distributions, let $R_j$ be the nominal density divided by the mixture density. For each cap we use the corresponding observed maximum as threshold. The tail estimate is $N^{-1}\sum_j R_j\mathbf1\{T_j>T_{\rm obs}\}$. Its simulation error is the standard deviation of these products divided by $\sqrt N$. We use the repaired grids. An earlier pilot sometimes converged to poor null fits from fluctuated starts. Recovery compared nominal starts and refitted affected alternatives.
 \plot{search}{Cumulative weighted crossings of the full-grid observed threshold, with one simulation standard error. The same trials enter both caps. High masses yield fewer selected events per unit strength.}
-At $u\le20$ the narrow and broad estimates are $0.000966\pm0.000128$ and $0.000724\pm0.000123$. Raising the cap to 1000 gives 0.00222 and 0.00241. At narrow width an unweighted check screened 13 masses and refined trials with gain at least 6.5. It found 37 crossings in 30,000 trials (exact 95\% binomial interval 0.00087--0.00170). Screening may miss crossings.
+Figure~\ref{fig:search} compares the caps. At $u\le20$ the narrow and broad estimates are $0.000966\pm0.000128$ and $0.000724\pm0.000123$. Raising the cap to 1000 gives 0.00222 and 0.00241. At narrow width an unweighted check screened 13 masses and refined trials with gain at least 6.5. It found 37 crossings in 30,000 trials (exact 95\% binomial interval 0.00087--0.00170). Screening may miss crossings. Figure~\ref{fig:calibration} shows the separate fixed-mass tests.
 \plot{calibration}{Observed gains and simulated fixed-mass rejection at a cutoff of 3.84146. The 95\% binomial intervals describe counting precision within each response scenario. These tests omit the search over mass.}
-\newpage
 \section{Discussion and conclusion}
 The two modes provide counterexamples to the weight bound. Clipping the ratios would alter the signal prediction. The discrepancy gives no reason to impose such a change. The paired allocations establish a different limitation. Even exact row variances before reweighting permit different answers afterwards.
 
@@ -46,6 +50,7 @@ A useful release for disjoint events would give cell sums and sums of squares, g
 Replicating the published calibration would also require the production bounds, auxiliary conditioning and optimizer recovery rules. The stored trials quantify the dependence on those choices only within the reconstruction. They give no basis for revising Belle II's measurement.
 \appendix
 \section{Posterior precision diagnostic}
-For standardized template nuisances $a$ and negative log-density gradient $g$ before an extra prior, minimizing $\|g+\tau a\|^2$ gives $\tau=-a^Tg/(a^Ta)$. At the two modes the estimates are 0.25004 and 0.24997. A Gaussian of standard deviation two gives this precision. Bayesian pyhf permits such priors~\cite{r10}. The score cannot uniquely identify production settings.
+Let $b$ be the template multipliers and $h$ the negative log-density gradient before an extra prior. With diagonal matrix $D$ of template errors relative to nominal yields, the score diagnostic minimizes $\|D(h+\tau b)\|^2$, giving $\tau=-(Db)^T(Dh)/\|Db\|^2$. At the two modes the estimates are 0.25004 and 0.24997. A zero-centred Gaussian on each multiplier with standard deviation two gives this precision. Bayesian pyhf permits such priors~\cite{r10}. The score cannot uniquely identify production settings. This is a local diagnostic at archived parameter values, not a test of chain convergence.
+\newpage
 \closing{The replay uses the mode parameters of Ref.~\cite{archive} and stored scan arrays. It does not regenerate the posterior chains or scan fits.}
 \end{document}

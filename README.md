@@ -3,13 +3,15 @@
 # Project Zeptoverse
 
 **Sarthak Sahu** · Independent researcher  
-Phase I completed · Three manuscripts prepared for independent technical review
+Three independent computational studies. Independent scientific review remains pending.
 
 [Preprints](#preprints) · [Reproduce](#reproduce) · [Scientific status](project-docs/scientific-status.md) · [Repository map](project-docs/repository-structure.md) · [Citation](CITATION.cff)
 
 How much can a measurement tell us when several physical models predict the same observable? These studies trace the information that survives detector averaging, amplitude ambiguities and uncertain molecular responses. Each pairs a numerical reconstruction with a test of what the available data can identify.
 
 ![Three questions connect a truth spectrum to its variance, charged rates to neutral solutions and molecular shifts to an electron dipole](assets/overview/questions.png)
+
+Read the [numerical audit](project-docs/technical-audit.md) for the distinction between recalculation from public inputs, archive-dependent checks and prospective simulations. The [licensing addendum](project-docs/licensing-update.md) supersedes the earlier rights notice.
 
 ## Preprints
 
@@ -23,9 +25,9 @@ How much can a measurement tell us when several physical models predict the same
 
 **How large are the weights in an invisible-decay search?**
 
-An external reinterpretation of Belle II data states that all truth weights are below five. Integrating its resonance model over the released bins gives maxima of **44.6446 at Γ = 0.1 GeV** and **12.7718 at Γ = 0.5 GeV** at the archived posterior modes. Direct numerical integration reproduces the analytic result.
+An external reinterpretation of Belle II data states that all truth weights are below five. Integrating its resonance model over the released bins gives maxima of **44.6446 at Γ = 0.1 GeV** and **12.7718 at Γ = 0.5 GeV** at the archived posterior modes. Direct integration reproduces the analytic result. The largest reconstructed ratios are 7.5163 and 7.5541.
 
-Two synthetic event allocations preserve nominal yields, counts and row variance budgets but give different uncertainties after reweighting. The discrepancy concerns the stated bound. **It does not establish that Belle II’s physical conclusions are incorrect.**
+Two synthetic event allocations preserve nominal yields, counts and row variance budgets but give different uncertainties after reweighting. The discrepancy in the stated bound alone establishes neither fitted-yield bias nor a change to Belle II’s experimental conclusions.
 
 <img src="studies/01-belle-ii/figures/response.png" alt="Inclusive-tag cell counts and inferred event equivalents (left). High-mass limit variation depends on the simulation model (right)." width="820">
 
@@ -76,14 +78,17 @@ $py = ".venv/Scripts/python.exe"
 & $py -m pip check
 & $py tools/verify_integration.py
 & $py tools/check_results.py
+& $py tools/audit_belle.py
 & $py tools/replay.py replay-public
 & $py phase-ii/replay.py replay-phase2
 & $py tools/check_figures.py replay-public replay-phase2
 ```
 
-The first replay integrates the Belle truth weights, fits the supplied NA62 categories, simulates the kaon trials, runs five molecular calculations and rebuilds eight figure pairs. The second tests the follow-up analyses. The original Belle scan and chains are retained as derived products. [Scope and test results](project-docs/stage1.md) · [Setup, optional inputs and PDF builds](project-docs/reproduction.md)
+The first replay integrates the Belle truth weights, fits the supplied NA62 categories, simulates the kaon trials, runs five molecular calculations and rebuilds eight figure pairs. The second tests the follow-up analyses. The Belle replay reads stored scan grids and posterior summaries. Raw chains and the original scan fits are outside the public replay. [Scope and test results](project-docs/stage1.md) · [Setup, optional inputs and PDF builds](project-docs/reproduction.md)
 
-## Research record
+## Citation and research record
+
+Cite Sarthak Sahu, the relevant manuscript title and the exact Git revision. Cite the experimental publications and data releases separately. See [citation metadata](CITATION.cff).
 
 Sarthak Sahu directed the research. AI tools assisted with literature exploration, mathematical development, code, debugging, simulations, organisation, writing and typesetting. See the [disclosure](project-docs/AI-use-disclosure.md).
 

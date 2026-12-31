@@ -9,3 +9,9 @@ __pycache__/
 releases/*.zip
 replay-*/
 *.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+**/manuscript/**/main.toc
+**/manuscript/**/main.log
+.pytest_cache/

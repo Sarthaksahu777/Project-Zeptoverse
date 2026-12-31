@@ -1,6 +1,6 @@
 # Phase I review edition
 
-Use the environment setup below. For the current three manuscripts run the following from the repository root. This requires XeLaTeX with Latin Modern text and Computer Modern mathematics. The shared layout resolves figures from each study. Each references.tex uses numbered LaTeX bibliography entries. The builder runs three passes to resolve the contents and appendix links in scratch space and retains the distributed PDFs.
+Use the environment setup below. For the current three manuscripts run the following from the repository root. This requires XeLaTeX with Latin Modern text and Computer Modern mathematics. The shared layout resolves figures from each study. Each references.tex uses numbered LaTeX bibliography entries. The builder runs three passes to resolve cross-references and any contents links in scratch space and retains the distributed PDFs.
 
     & ./.venv/Scripts/python.exe tools/build_preprints.py replay-preprints
 
@@ -17,6 +17,7 @@ $python = ".\.venv\Scripts\python.exe"
 & $python -m pip check
 & $python tools/verify_integration.py
 & $python tools/check_results.py
+& $python tools/audit_belle.py
 & $python tools/figures.py replay-plots
 & $python tools/replay.py replay-local
 ```
@@ -36,7 +37,10 @@ For custodians of the original records, the following commands use the parent of
 ```powershell
 & $python tools/archive_audit.py ../archive-parent replay-audit
 & $python tools/replay.py replay-archives --sources ../archive-parent
+& $python tools/audit_belle.py replay-archives/01-belle-ii
 ```
+
+The independent quadrature check uses 96 Gauss-Legendre nodes per bin and compares the SM integrals against the distributed grid. With the archive replay folder, it also checks the exact MAP tuples, folded ratios and synthetic cell allocations. Run from a fresh checkout with the pinned versions and Python assertions enabled. See the [audit record](technical-audit.md).
 
 The archive path adds Belle II mode scores, folded weights, paired synthetic response constraints and approximate limits. It uses archived NA62 text for the kaon stage. All three kaon routes compare four CSVs and the full simulated trial matrix. The archived Belle posterior and grid production are outside this replay. The [Belle supplement](../studies/01-belle-ii/supplementary/) documents the separate production environment. The historical import script writes into study directories and is unnecessary for verification.
 

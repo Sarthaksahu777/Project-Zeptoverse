@@ -2,7 +2,7 @@
 
 **Which molecular responses isolate the electron dipole?**
 
-Sarthak Sahu · Independent researcher · Prepared for independent technical review
+Sarthak Sahu · Independent researcher · Independent scientific review remains pending.
 
 [Review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Numerical methods](supplementary/preprint.md) · [Root](../../README.md)
 
@@ -36,6 +36,8 @@ The public replay runs the fit, response optimization, finite-nucleus calculatio
 The last command requires XeLaTeX with Latin Modern and Computer Modern. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
 
 AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
+
+See the [cross-study numerical audit](../../project-docs/technical-audit.md) for assumptions, reproduction scope and unresolved questions.
 
 ## Citation and history
 
