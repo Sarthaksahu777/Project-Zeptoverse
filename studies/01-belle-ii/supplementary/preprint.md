@@ -1,6 +1,6 @@
 # Evidence for the revised paper
 
-Table 1 uses physics.py, scores.log and support.log. Mode tuples (mass in GeV, strength in millionths, SM scale) are (2.10502958, 9.10229527, 1.00001361) and (2.22600063, 11.06925729, 0.99994954). The input likelihood and measurement are HEPData 166082 and 146803. See the Zenodo deposits in the paper.
+Table 1 uses physics.py, scores.log and support.log. Mode tuples (mass in GeV, strength in millionths, SM scale) are (2.10502958, 9.10229527, 1.00001361) and (2.22600063, 11.06925729, 0.99994954). The input likelihood and measurement are HEPData 166082 and 146803. The public check integrates the line shape with these rounded parameters and the bin grid and SM integrals in [inputs.npz](../../../phase-ii/B/inputs.npz).
 
 Table 2 uses worlds.py and support.log. Counts are ceil(Z / (0.75 times the reference mark)). The inclusive budget is the lesser of the squared released error and the efficiency-derived sum. For the hadronic tag subtract the square of 16% of the yield from the squared error. The reference scenario distributes the residual proportionally and uses B = 0.00036 Z for the inclusive tag. The efficiency scenario instead infers marks from coarse efficiencies. These are assumptions about simulation noise.
 

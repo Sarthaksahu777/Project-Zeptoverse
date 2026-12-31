@@ -67,18 +67,25 @@ Allowing independent scalar couplings removes the two-molecule bound. With nomin
 
 ## Reproduce
 
-From the repository root with Python 3.14.5 in a fresh virtual environment, run
+Use Python 3.14.5 and PowerShell in a fresh checkout. The public replay needs no external data directory. Give every run a new output directory.
 
 ```powershell
-python -m pip install -r requirements.txt
-python tools/verify_integration.py
-python tools/check_results.py
-python tools/figures.py replay-figures
+python -m venv .venv
+$py = ".venv/Scripts/python.exe"
+& $py -m pip install -r requirements.txt
+& $py -m pip check
+& $py tools/verify_integration.py
+& $py tools/check_results.py
+& $py tools/replay.py replay-public
+& $py phase-ii/replay.py replay-phase2
+& $py tools/check_figures.py replay-public replay-phase2
 ```
 
-These commands check the snapshot, test distributed results and regenerate eight figures. [Full instructions](project-docs/reproduction.md) distinguish public products, external papers and archive-only production. The [validation record](project-docs/validation.md) describes the coverage of earlier runs.
+The first replay integrates the Belle truth weights, fits the supplied NA62 categories, simulates the kaon trials, runs five molecular calculations and rebuilds eight figure pairs. The second tests the follow-up analyses. The original Belle scan and chains are retained as derived products. [Scope and test results](project-docs/stage1.md) · [Setup, optional inputs and PDF builds](project-docs/reproduction.md)
 
 ## Research record
+
+Sarthak Sahu directed the research. AI tools assisted with literature exploration, mathematical development, code, debugging, simulations, organisation, writing and typesetting. See the [disclosure](project-docs/AI-use-disclosure.md).
 
 The review papers cover Phase I. [Phase II](phase-ii/README.md) extends the methods. Earlier combined drafts remain available in each study. See the [version guide](project-docs/overview.md) and [migration report](project-docs/migration.md).
 

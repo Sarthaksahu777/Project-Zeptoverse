@@ -4,13 +4,20 @@ from scipy.optimize import minimize_scalar,brentq,minimize
 from scipy.special import xlogy
 from scipy.stats import poisson
 import matplotlib.pyplot as plt
-def read():
+def extract_rows():
  allrows=[]
  for f,start,N in [('2412.12015','1 2016 15–35 1 0.267',15),('2607.16413','15–20 6 2.57',6)]:
   s=Path('refs/'+f+'.txt').read_text(encoding='utf8')
   rows=re.findall(r'(\d+)–(\d+) (\d+) ([0-9.]+) ± ([0-9.]+) ([0-9.]+)(?:\+| ± )([0-9.]+)(?: −([0-9.]+))?',s[s.index(start):])[:N]
   for r in rows:allrows.append([float(v) for v in (*r[:-1],r[-1] or r[-2])])
- a=np.array(allrows)
+ return np.array(allrows)
+
+def read():
+ # Both routes must reproduce the same 21 x 8 matrix before fitting.
+ if Path('counts.csv').is_file():
+  a=np.loadtxt('counts.csv',delimiter=',',skiprows=1,usecols=range(1,9))
+ else:
+  a=extract_rows()
  assert a.shape==(21,8)
  assert __import__('hashlib').sha256(a.astype('<f8').tobytes()).hexdigest()=='2bd5dc003a1d797e0c82f3e6d22362944dbf14fcb551306cd31fe5c207899665'
  return a[:,2:].T

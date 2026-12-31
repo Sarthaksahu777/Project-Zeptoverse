@@ -2,6 +2,8 @@
 
 **Can a neutral measurement rule out both charged-rate solutions?**
 
+Sarthak Sahu · Independent researcher · Prepared for independent technical review
+
 [Review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Numerical methods](supplementary/preprint.md) · [Root](../../README.md)
 
 The charged rate admits two solutions for a common real amplitude. At the proposed KOTO II exposure, a count rule gives **2.09% mean classification error** if one solution is true and both have equal prior weight.
@@ -22,15 +24,18 @@ Check four CSVs and the two deviances per trial. The 400,000 draws for choosing 
 
 ## Reproduction
 
-From the repository root in a fresh Python 3.14.5 environment on Windows, use new destinations.
+From the repository root in PowerShell with Python 3.14.5, follow the [environment setup](../../README.md#reproduce), then run these commands with fresh destinations.
 
-    python -m pip install -r requirements.txt
-    python tools/verify_integration.py
-    python tools/check_results.py
-    python tools/figures.py replay-figures
-    python tools/build_preprints.py replay-preprints
+    & $py tools/verify_integration.py
+    & $py tools/check_results.py
+    & $py tools/replay.py replay-public
+    & $py tools/build_preprints.py replay-preprints
 
-With the two named NA62 PDFs use python tools/replay.py replay-papers --pdfs E:/ZV_Studies23/K/refs. The trial matrix is available without the papers. See the [full guide](../../project-docs/reproduction.md) for file names, dependencies and numerical tolerances.
+The public replay verifies the SHA-256 of the included category matrix before fitting. It checks the forecast, profiles, geometry, count distribution and 250,000 trial rows. The original paper extraction is optional.
+
+The last command requires XeLaTeX, Cambria and Calibri. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
+
+AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
 
 ## Citation and history
 

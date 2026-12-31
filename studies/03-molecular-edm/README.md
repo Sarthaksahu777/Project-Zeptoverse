@@ -2,6 +2,8 @@
 
 **Which molecular responses isolate the electron dipole?**
 
+Sarthak Sahu · Independent researcher · Prepared for independent technical review
+
 [Review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Numerical methods](supplementary/preprint.md) · [Root](../../README.md)
 
 Two molecules constrain an electron dipole if proton and neutron scalar couplings are equal. With unit coupling and maximal phase, a one-loop conversion of a folded Gaussian bound gives **197.906 TeV**. This conditional scale implies no universal exclusion or measured distance.
@@ -22,15 +24,18 @@ Check the five molecular runs, isotope grid and skin grid. A smooth correlated s
 
 ## Reproduction
 
-From the repository root in a fresh Python 3.14.5 environment on Windows, use new destinations.
+From the repository root in PowerShell with Python 3.14.5, follow the [environment setup](../../README.md#reproduce), then run these commands with fresh destinations.
 
-    python -m pip install -r requirements.txt
-    python tools/verify_integration.py
-    python tools/check_results.py
-    python tools/figures.py replay-figures
-    python tools/build_preprints.py replay-preprints
+    & $py tools/verify_integration.py
+    & $py tools/check_results.py
+    & $py tools/replay.py replay-public
+    & $py tools/build_preprints.py replay-preprints
 
-Use python tools/replay.py replay-local to regenerate the molecular calculations without external archives. See the [full guide](../../project-docs/reproduction.md) for file names, dependencies and numerical tolerances.
+The public replay runs the fit, response optimization, finite-nucleus calculation, radial check and isotope analysis. Compare skin.csv and isotopes.csv to the retained data.
+
+The last command requires XeLaTeX, Cambria and Calibri. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
+
+AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
 
 ## Citation and history
 

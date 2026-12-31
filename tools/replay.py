@@ -1,4 +1,4 @@
-﻿"""Run from any directory. Refuse to reuse an output directory."""
+"""Run from any directory. Refuse to reuse an output directory."""
 from pathlib import Path
 import os,sys,subprocess,zipfile,csv,hashlib,re,argparse,shutil
 import numpy as np
@@ -31,7 +31,20 @@ for study in sorted((root/'studies').glob('0*'),reverse=True):
  shutil.copytree(study/'src',tmp)
  if i==1:
   if not args.sources:
-   print('Skipped Belle archive checks')
+   # Supplementary mode tuples (m, width, strength, SM scale).
+   # Integrate the normalized resonance independently of physics.line().
+   from scipy.integrate import quad
+   with np.load(root/'phase-ii/B/inputs.npz') as inputs:
+    edges,sm=inputs['E'],inputs['S']
+   for m,g,u,s,expected in [(2.10502958,.1,9.10229527,1.00001361,44.6446),
+                             (2.22600063,.5,11.06925729,.99994954,12.7718)]:
+    def density(t):
+     return m*g/((t-m*m)**2+(m*g)**2)
+    areas=np.array([quad(density,a,b,epsabs=1e-13)[0] for a,b in zip(edges,edges[1:])])
+    peak=np.max(s+u*areas/((np.pi/2+np.arctan(m/g))*sm))
+    np.testing.assert_allclose(peak,expected,atol=5e-5,rtol=0)
+    print(f'Belle width {g} GeV, maximum truth weight {peak:.4f}')
+   print('Skipped archive-only Belle scores, response allocations and limits')
    continue
   extract('Closure','repo/models/knunu_model_bkx.json MAP_sm01.json MAP_sm05.json zen.json 4043047.json 3999113.dat 3999114.dat 3999115.dat 3999116.dat table9.json table10.json 01high.npz 01low.npz 05high.npz 05low.npz'.split())
   run('scores')
@@ -61,8 +74,8 @@ for study in sorted((root/'studies').glob('0*'),reverse=True):
     (tmp/'refs'/(f+'.txt')).write_text('\n'.join(p.extract_text() or '' for p in pdf.pages),encoding='utf8')
   elif args.sources:extract('Study2_Kaons',['refs/2412.12015.txt','refs/2607.16413.txt'])
   else:
-   print('Skipped kaon input replay')
-   continue
+   shutil.copyfile(root/'phase-ii/K/counts.csv',tmp/'counts.csv')
+   print('Using included NA62 transcription (no PDF extraction)')
  steps='edm robust skin radialcheck pairs' if i==3 else 'kaon coherence anchors theory power'
  for s in steps.split():
   run(s)

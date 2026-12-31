@@ -12,7 +12,7 @@
 \renewcommand{\arraystretch}{1.15}
 \raggedbottom
 \makeatletter
-\def\ps@paper{\def\@oddhead{\sffamily\small\color{navy}PROJECT ZEPTOVERSE\quad\textcolor{sea}{/}\quad PHASE I\hfil\shortname}\def\@oddfoot{\sffamily\small\color{navy}Sarthak Sahu\hfil Independent research\quad / \quad\thepage}}
+\def\ps@paper{\def\@oddhead{\sffamily\small\color{navy}\shortname\hfil}\def\@oddfoot{\sffamily\small\color{navy}Sarthak Sahu\hfil Independent research\quad / \quad\thepage}}
 \pagestyle{paper}
 \renewcommand\section{\@startsection{section}{1}{0pt}{-10pt}{4pt}{\large\bfseries\sffamily\color{navy}}}
 \renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-7pt}{3pt}{\normalsize\bfseries\sffamily\color{sea}}}
@@ -25,7 +25,9 @@
 \newcommand{\plot}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{../../figures/#1.pdf}\refstepcounter{figure}\label{fig:#1}\par\smallskip\raggedright\small\textbf{\color{navy}Figure \thefigure.} #2\end{minipage}\par\medskip}
 \newcommand{\tab}[3]{\par\medskip\noindent\begin{minipage}{\linewidth}\small\refstepcounter{table}\textbf{\color{navy}Table \thetable.} #1\par\smallskip\centering\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}#2@{}}\toprule #3\\\bottomrule\end{tabular*}\end{minipage}\par\medskip}
 \newcommand{\closing}[1]{\section*{Data and code availability}
-#1 The accompanying supplement contains Python sources, derived products and instructions for numerical replay. External inputs remain subject to their original terms.
+#1 Python code, supplementary data and reproduction instructions are available at\par
+\noindent\url{https://github.com/Sarthaksahu777/Project-Zeptoverse}\par
+\noindent External inputs retain their original licensing and access conditions.
 \section*{Author contribution and AI assistance}
 Sarthak Sahu directed the investigation and is responsible for its interpretation and verification. AI tools assisted with literature searches, hypothesis development, mathematical derivations and alternative models, Python implementation and debugging, simulations, data analysis and the assessment of limitations. They also assisted with research records, figures, supplementary material, drafting, editing and \LaTeX{} preparation. Computational checks are described above. Independent scientific review remains pending.
 \input{references.tex}}

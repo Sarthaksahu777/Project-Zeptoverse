@@ -55,9 +55,9 @@ The simulation uses 25,000 trials for each of five truths at two exposures (250,
 \tab{Percentage of simulated experiments rejecting both solutions. The first and last rows are on the null curves. Neutral exposure is fixed.}{lrr}{True $y$&Baseline charged&Fourfold charged\\\midrule
 3.269&3.80&5.06\\5.0&14.86&46.65\\5.9&22.62&70.64\\6.5&23.46&68.82\\9.671&4.77&5.15}
 \newpage
-\setlength{\parskip}{0pt}
-\plot{tests}{Left, expected-data profiles under different input assumptions. Right, rejection frequencies with fixed inputs. A narrow region above the nominal threshold need not imply high rejection probability under repetition.}
+\setlength{\parskip}{0pt}\setlength{\belowdisplayskip}{4pt}
+\vspace*{-6pt}\plot{tests}{Left, expected-data profiles under different input assumptions. Right, rejection frequencies with fixed inputs. A narrow region above the nominal threshold need not imply high rejection probability under repetition.}
 \section{Conclusion}
-A flexible charged fit can move either branch toward an intermediate neutral observation. More charged data restrict this movement. The gain depends on the assumed scaling of signal and background. A design comparison would need joint nuisance constraints and size calibration along both curves. Even their rejection would leave multiple physical explanations.
-\closing{The forecast and both trial deviances accompany the NA62 reconstruction~\cite{r1,r2}.}
+More charged data restrict how far either branch can move toward an intermediate neutral rate. The gain depends on signal and background scaling. Comparing designs requires joint nuisance constraints and size calibration along both curves. Rejecting both still leaves several physical explanations.
+\closing{The NA62 inputs~\cite{r1,r2} and both trial deviances are included.}
 \end{document}

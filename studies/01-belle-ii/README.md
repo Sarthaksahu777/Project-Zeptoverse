@@ -2,6 +2,8 @@
 
 **How large are the weights in an invisible-decay search?**
 
+Sarthak Sahu · Independent researcher · Prepared for independent technical review
+
 [Review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Numerical methods](supplementary/preprint.md) · [Root](../../README.md)
 
 An external reinterpretation of Belle II data states that all truth weights are below five. Integrating its resonance model over the released bins gives maxima of **44.6446 at Γ = 0.1 GeV** and **12.7718 at Γ = 0.5 GeV** at the archived posterior modes. Direct numerical integration reproduces the analytic result.
@@ -14,7 +16,7 @@ Two synthetic event allocations preserve nominal yields, counts and row variance
 
 ## Method, evidence and limits
 
-The [Belle II likelihood](https://arxiv.org/abs/2507.12393) provides a detector map. Section III.B of the [external search](https://arxiv.org/abs/2602.09666) motivates evaluating the weight bound at the [deposited modes](https://doi.org/10.5281/zenodo.20509926). The calculation integrates a positive-mass-squared line shape and folds it with nominal cell fractions. Tables 1 and 2 compare maxima and feasible variance allocations. Figures 2 and 3 distinguish a mass scan from fixed-mass calibration.
+The [Belle II likelihood](https://arxiv.org/abs/2507.12393) provides a detector map. Section III.B of the [external search](https://arxiv.org/abs/2602.09666) motivates evaluating the weight bound at the [reported mode parameters](supplementary/preprint.md). The calculation integrates a positive-mass-squared line shape and folds it with nominal cell fractions. Tables 1 and 2 compare maxima and feasible variance allocations. Figures 2 and 3 distinguish a mass scan from fixed-mass calibration.
 
 The replay checks mode scores, shared budgets, four variances and twelve approximate limits. The original chains and global scan fits require historical inputs. Event-level second moments and the actual production bounds remain unresolved.
 
@@ -22,15 +24,18 @@ The replay checks mode scores, shared budgets, four variances and twelve approxi
 
 ## Reproduction
 
-From the repository root in a fresh Python 3.14.5 environment on Windows, use new destinations.
+From the repository root in PowerShell with Python 3.14.5, follow the [environment setup](../../README.md#reproduce), then run these commands with fresh destinations.
 
-    python -m pip install -r requirements.txt
-    python tools/verify_integration.py
-    python tools/check_results.py
-    python tools/figures.py replay-figures
-    python tools/build_preprints.py replay-preprints
+    & $py tools/verify_integration.py
+    & $py tools/check_results.py
+    & $py tools/replay.py replay-public
+    & $py tools/build_preprints.py replay-preprints
 
-For the mode and allocation calculations use python tools/replay.py replay-archive --sources E:/ with the original archives. Public arrays alone support the tail checks. See the [full guide](../../project-docs/reproduction.md) for file names, dependencies and numerical tolerances.
+The public replay integrates the resonance with the supplied bin edges, SM integrals and rounded mode parameters. It cannot reproduce the underlying fit, detector allocations or posterior chains.
+
+The last command requires XeLaTeX, Cambria and Calibri. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
+
+AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
 
 ## Citation and history
 

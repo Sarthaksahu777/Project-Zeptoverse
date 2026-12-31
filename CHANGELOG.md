@@ -1,5 +1,9 @@
 # Changelog
 
+## Stage 1 · Public replay and preprint cleanup
+
+The three current papers use study-specific running heads and link to this repository. Public replay now checks both Belle maxima and the NA62 fit and simulations. Git preserves the exact bytes covered by the manifests. See the [audit](project-docs/stage1.md).
+
 ## Phase I review edition
 
 Added the three Sarthak Sahu preprints, a shared layout, version guide, scientific status, artwork and migration inventory. Original calculations and integrated drafts retain their own paths.
