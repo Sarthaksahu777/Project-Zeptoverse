@@ -1,17 +1,37 @@
-# What survives Belle II reweighting?
+# Belle II
 
-[Manuscript](manuscript/main.pdf) · [LaTeX](manuscript/main.tex) · [Supplement](supplementary/README.md) · [Project](../../README.md)
+**How large are the weights in an invisible-decay search?**
 
-A reinterpretation of the Belle II invisible B decay measurement uses a binned signal response. Does a bound on truth weights survive evaluation at the archived fits? Can the response alone determine how finite simulation affects inference?
+[Review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Numerical methods](supplementary/preprint.md) · [Root](../../README.md)
 
-The maximum truth weights are **44.64 and 12.77** for widths 0.1 and 0.5 GeV. Folding with the response reduces the maxima to 7.52 and 7.55. The stated bound of five fails at both points. This arithmetic alone gives no reason to cap signal weights or discard the fit.
+An external reinterpretation of Belle II data states that all truth weights are below five. Integrating its resonance model over the released bins gives maxima of **44.6446 at Γ = 0.1 GeV** and **12.7718 at Γ = 0.5 GeV** at the archived posterior modes. Direct numerical integration reproduces the analytic result.
 
-The second question needs event-level information. Holding cell sums and variance budgets fixed allows different allocations of squared weights. The resulting limits and scan tails are conditional on the response model and search domain.
+Two synthetic event allocations preserve nominal yields, counts and row variance budgets but give different uncertainties after reweighting. The discrepancy concerns the stated bound. **It does not establish that Belle II’s physical conclusions are incorrect.**
 
-![Null crossing probabilities as the upper mass endpoint increases](figures/search.png)
+<img src="figures/response.png" alt="Inclusive-tag cell counts and inferred event equivalents (left). High-mass limit variation depends on the simulation model (right)." width="820">
 
-## Reproduce the results
+*Inclusive-tag cell counts and inferred event equivalents (left). High-mass limit variation depends on the simulation model (right).*
 
-Follow the [environment and commands](../../project-docs/reproduction.md) from the repository root. Run the distributed checks for both caps and the direct sample. Use the archive option for the fitted weights, prior scores and response checks. See the [literature review](literature/README.md) for the experimental releases.
+## Method, evidence and limits
 
-The [data](data/) directory contains analysis products. The [source](src/) and [validation records](validation/) document the calculations. Each [figure](figures/) has a vector PDF and PNG preview. See the supplement for units and provenance.
+The [Belle II likelihood](https://arxiv.org/abs/2507.12393) provides a detector map. Section III.B of the [external search](https://arxiv.org/abs/2602.09666) motivates evaluating the weight bound at the [deposited modes](https://doi.org/10.5281/zenodo.20509926). The calculation integrates a positive-mass-squared line shape and folds it with nominal cell fractions. Tables 1 and 2 compare maxima and feasible variance allocations. Figures 2 and 3 distinguish a mass scan from fixed-mass calibration.
+
+The replay checks mode scores, shared budgets, four variances and twelve approximate limits. The original chains and global scan fits require historical inputs. Event-level second moments and the actual production bounds remain unresolved.
+
+[Analysis](src/) · [Derived data](data/) · [Figures](figures/) · [Validation](validation/) · [Literature](literature/) · [Original evidence index](supplementary/README.md)
+
+## Reproduction
+
+From the repository root in a fresh Python 3.14.5 environment on Windows, use new destinations.
+
+    python -m pip install -r requirements.txt
+    python tools/verify_integration.py
+    python tools/check_results.py
+    python tools/figures.py replay-figures
+    python tools/build_preprints.py replay-preprints
+
+For the mode and allocation calculations use python tools/replay.py replay-archive --sources E:/ with the original archives. Public arrays alone support the tail checks. See the [full guide](../../project-docs/reproduction.md) for file names, dependencies and numerical tolerances.
+
+## Citation and history
+
+Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Original paper](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)

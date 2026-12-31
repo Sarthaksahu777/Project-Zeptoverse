@@ -1,37 +1,85 @@
-﻿# Project Zeptoverse
+![Project Zeptoverse — independent research in rare decays and molecular dipoles](assets/overview/banner.png)
 
-Three independent studies ask which conclusions about rare decays and electric dipole moments survive changes in statistical assumptions. Each starts with published measurements and examines a different loss of information between a physical model and an observable.
+# Project Zeptoverse
 
-| Research question | Main finding | Paper |
+**Sarthak Sahu** · Independent researcher  
+Phase I completed · Three manuscripts prepared for independent technical review
+
+[Preprints](#preprints) · [Reproduce](#reproduce) · [Scientific status](project-docs/scientific-status.md) · [Repository map](project-docs/repository-structure.md) · [Citation](CITATION.cff)
+
+How much can a measurement tell us when several physical models predict the same observable? These studies trace the information that survives detector averaging, amplitude ambiguities and uncertain molecular responses. Each pairs a numerical reconstruction with a test of what the available data can identify.
+
+![Three questions connect a truth spectrum to its variance, charged rates to neutral solutions and molecular shifts to an electron dipole](assets/overview/questions.png)
+
+## Preprints
+
+| Study | Read | Investigate |
 |---|---|---|
-| [Belle II](studies/01-belle-ii/) · Can a released response determine reweighting precision? | The fitted truth weights exceed the stated bound of five. The released cell sums leave simulation variance undetermined. | [PDF](studies/01-belle-ii/manuscript/main.pdf) |
-| [NA62 and KOTO](studies/02-rare-kaon-decays/) · Can a neutral measurement identify a charged-rate solution? | Under the design assumptions, selecting one of two real solutions is easier than rejecting both when neither holds. | [PDF](studies/02-rare-kaon-decays/manuscript/main.pdf) |
-| [Molecular EDMs](studies/03-molecular-edm/) · When can molecules isolate the electron dipole? | Two precise measurements lose electron identifiability when proton and neutron scalar couplings vary independently. | [PDF](studies/03-molecular-edm/manuscript/main.pdf) |
+| 01 · Belle II | [PDF](studies/01-belle-ii/manuscript/preprint/main.pdf) | [Study guide](studies/01-belle-ii/README.md) |
+| 02 · Rare kaon decays | [PDF](studies/02-rare-kaon-decays/manuscript/preprint/main.pdf) | [Study guide](studies/02-rare-kaon-decays/README.md) |
+| 03 · Molecular EDMs | [PDF](studies/03-molecular-edm/manuscript/preprint/main.pdf) | [Study guide](studies/03-molecular-edm/README.md) |
 
-**Research drafts · 30 December 2026.** The studies share no joint fit. None establishes a new particle, an EDM detection or a source-independent mass exclusion.
+### 01 · Belle II
 
-[Reproduction guide](project-docs/reproduction.md) · [Contributions and prior work](project-docs/overview.md) · [Validation and status](project-docs/status.md)
+**How large are the weights in an invisible-decay search?**
 
-## Check the reported results
+An external reinterpretation of Belle II data states that all truth weights are below five. Integrating its resonance model over the released bins gives maxima of **44.6446 at Γ = 0.1 GeV** and **12.7718 at Γ = 0.5 GeV** at the archived posterior modes. Direct numerical integration reproduces the analytic result.
 
-From the repository root on Windows with Python 3.14.5, run the following in PowerShell.
+Two synthetic event allocations preserve nominal yields, counts and row variance budgets but give different uncertainties after reweighting. The discrepancy concerns the stated bound. **It does not establish that Belle II’s physical conclusions are incorrect.**
+
+<img src="studies/01-belle-ii/figures/response.png" alt="Inclusive-tag cell counts and inferred event equivalents (left). High-mass limit variation depends on the simulation model (right)." width="820">
+
+*Inclusive-tag cell counts and inferred event equivalents (left). High-mass limit variation depends on the simulation model (right).*
+
+[Paper](studies/01-belle-ii/manuscript/preprint/main.pdf) · [LaTeX package](studies/01-belle-ii/manuscript/preprint/) · [Methods and reproduction](studies/01-belle-ii/README.md)
+
+---
+
+### 02 · Rare kaon decays
+
+**Can a neutral measurement rule out both charged-rate solutions?**
+
+The charged rate admits two solutions for a common real amplitude. At the proposed KOTO II exposure, a count rule gives **2.09% mean classification error** if one solution is true and both have equal prior weight.
+
+A separate simulation of **250,000 trials** asks how often both solutions fail. At an intermediate neutral branching fraction of 5.9 × 10⁻¹¹, rejection rises from **22.62% to 70.64%** with fourfold charged exposure. This forecast fixes theory and auxiliary inputs. Selecting the closer branch cannot establish that either describes nature.
+
+<img src="studies/02-rare-kaon-decays/figures/branches.png" alt="The two branches predict different neutral rates and overlapping count distributions at design exposure." width="820">
+
+*The two branches predict different neutral rates and overlapping count distributions at design exposure.*
+
+[Paper](studies/02-rare-kaon-decays/manuscript/preprint/main.pdf) · [LaTeX package](studies/02-rare-kaon-decays/manuscript/preprint/) · [Methods and reproduction](studies/02-rare-kaon-decays/README.md)
+
+---
+
+### 03 · Molecular EDMs
+
+**Which molecular responses isolate the electron dipole?**
+
+Two molecules constrain an electron dipole if proton and neutron scalar couplings are equal. With unit coupling and maximal phase, a one-loop conversion of a folded Gaussian bound gives **197.906 TeV**. This conditional scale implies no universal exclusion or measured distance.
+
+Allowing independent scalar couplings removes the two-molecule bound. With nominal responses and independent measurement errors, a prospective BaF uncertainty of **3.06749 U** recovers the restricted precision, where U = 10⁻³⁰ e cm. Within the specified ratio intervals, adversarial differential neutron shifts of **1.26846%** can erase identifiability. This threshold is a mathematical sensitivity, not an estimated nuclear error.
+
+<img src="studies/03-molecular-edm/figures/bounds.png" alt="Worst conditional uncertainty and required BaF precision as independent neutron-response variation increases." width="820">
+
+*Worst conditional uncertainty and required BaF precision as independent neutron-response variation increases.*
+
+[Paper](studies/03-molecular-edm/manuscript/preprint/main.pdf) · [LaTeX package](studies/03-molecular-edm/manuscript/preprint/) · [Methods and reproduction](studies/03-molecular-edm/README.md)
+
+## Reproduce
+
+From the repository root with Python 3.14.5 in a fresh virtual environment, run
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe tools/check_results.py
+python -m pip install -r requirements.txt
+python tools/verify_integration.py
+python tools/check_results.py
+python tools/figures.py replay-figures
 ```
 
-The check reads the retained arrays and tests both scan domains, direct crossings, classification and rejection rates, the dipole precision crossover and singularity witnesses. Expect **Distributed result checks passed**. The [replay guide](project-docs/reproduction.md) explains how to rebuild figures, run fresh calculations and compile the papers.
+These commands check the snapshot, test distributed results and regenerate eight figures. [Full instructions](project-docs/reproduction.md) distinguish public products, external papers and archive-only production. The [validation record](project-docs/validation.md) describes the coverage of earlier runs.
 
-## Navigate the evidence
+## Research record
 
-Each study has a manuscript with LaTeX source, a supplementary guide with a numerical index, analysis code in `src`, products in `data`, paired PDF and PNG figures, literature records and validation logs. Start with the supplement for the connection between a result and its inputs.
+The review papers cover Phase I. [Phase II](phase-ii/README.md) extends the methods. Earlier combined drafts remain available in each study. See the [version guide](project-docs/overview.md) and [migration report](project-docs/migration.md).
 
-[Response and scan supplement](studies/01-belle-ii/supplementary/) · [Kaon supplement](studies/02-rare-kaon-decays/supplementary/) · [Dipole supplement](studies/03-molecular-edm/supplementary/)
-
-The [tools](tools/) operate across studies. [Archive hashes](project-docs/archives.csv) and a [file inventory](project-docs/archive-files.csv) identify the original research records. The repository distributes derived tables, simulations and project code. External workspaces, chain archives, third-party papers and experimental releases stay with their sources. No redistribution rights are implied. No project-wide license has been selected.
-
-## Citation and publication
-
-Cite the individual manuscript title, Project Zeptoverse, draft date and exact Git revision used. Cite the original measurement, software and theory papers for their respective inputs. Author information, persistent identifiers and publication venues are pending. No submission or release was made in this preparation.
+[Limitations](project-docs/limitations.md) · [AI assistance](project-docs/AI-use-disclosure.md) · [Rights](LICENSE) · [Review guidance](CONTRIBUTING.md) · [Changes](CHANGELOG.md)

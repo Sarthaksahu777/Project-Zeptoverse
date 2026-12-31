@@ -1,0 +1,15 @@
+reference,result,doi,title,metadata_url
+HEPData measurement,verified,10.17182/hepdata.146803,Evidence for $B^{+}\to K^{+}\nu\bar{\nu}$ Decays,https://api.datacite.org/dois/10.17182/hepdata.146803
+HEPData likelihood,verified,10.17182/hepdata.166082,Model-agnostic likelihood for the reinterpretation of the $B^+\to K^+ν\barν$ measurement at Belle II,https://api.datacite.org/dois/10.17182/hepdata.166082
+Matrix-isolation apparatus,list index out of range,,,https://api.crossref.org/works?query.bibliographic=S0168900224008775&rows=1
+10.1103/5rpp-f6h4,HTTP Error 429: Too Many Requests,,,https://api.crossref.org/works/10.1103/5rpp-f6h4
+10.1103/ggtk-gkx4,verified,10.1103/ggtk-gkx4,Constraints on invisible B + → K + X decays from the Belle II B + → K + ν ν ¯ measurement,https://api.crossref.org/works/10.1103/ggtk-gkx4
+10.1007/JHEP11(2026)143,verified,10.1007/jhep11(2026)143,Measurement of the branching ratio of the $$ {K}^{+}\to {\pi}^{+}\nu \overline{\nu} $$ decay,https://api.crossref.org/works/10.1007/JHEP11(2026)143
+10.1140/epjc/s10052-026-16418-0,verified,10.1140/epjc/s10052-026-16418-0,"Prospects for $${K_L \rightarrow \pi ^0\nu \bar{\nu }}$$, $$K_S\rightarrow \mu ^+\mu ^-$$, $$K_L\rightarrow \pi ^0 \ell ^+\ell ^-$$ and $$\varepsilon '/\varepsilon $$ after the new $${K^+ \rightarrow \pi ^+\nu \bar{\nu }}$$ result from NA62",https://api.crossref.org/works/10.1140/epjc/s10052-026-16418-0
+10.1016/j.physletb.2026.140693,verified,10.1016/j.physletb.2026.140693,Probing scalar and pseudoscalar new physics using rare kaon decays,https://api.crossref.org/works/10.1016/j.physletb.2026.140693
+10.1007/JHEP07(2025)232,verified,10.1007/jhep07(2025)232,Probing the QCD $$ \overline{\theta} $$ term with paramagnetic molecules,https://api.crossref.org/works/10.1007/JHEP07(2025)232
+10.1007/JHEP02(2024)166,verified,10.1007/jhep02(2024)166,Beyond the Standard Model prospects for kaon physics at future experiments,https://api.crossref.org/works/10.1007/JHEP02(2024)166
+10.5281/zenodo.20528556,verified,10.5281/zenodo.20528556,lorenzennio/knunu-bkx-reinterpretation: Basic fit and plotting,https://api.datacite.org/dois/10.5281/zenodo.20528556
+10.5281/zenodo.20509926,verified,10.5281/zenodo.20509926,Constraints on invisible B -> K X decays from the Belle II B -> K nu nubar measurement: Posterior samples,https://api.datacite.org/dois/10.5281/zenodo.20509926
+Matrix-isolation apparatus,verified through institutional repository,10.1016/j.nima.2024.169951,Measuring the electric dipole moment of the electron using polar molecules in a parahydrogen matrix,https://www.research.unipd.it/handle/11577/3536081
+Nucleon EFT,verified through APS and INSPIRE,10.1103/5rpp-f6h4,Nucleon Electric Dipole Moments in Paramagnetic Molecules through Effective Field Theory,https://inspirehep.net/literature/3070429

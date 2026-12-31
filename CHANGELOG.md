@@ -1,0 +1,18 @@
+# Changelog
+
+## Phase I review edition
+
+Added the three Sarthak Sahu preprints, a shared layout, version guide, scientific status, artwork and migration inventory. Original calculations and integrated drafts retain their own paths.
+
+## Phase III local integration
+
+- Preserved the verified 88-file Phase II package at fa99720 and added five compiled review drafts at d60823c.
+- Redesigned the root landing page and all three study guides. Added selected figure previews and integrated supplements.
+- Converted generated plain-text formula blocks to mathematical displays and fixed the generated table counter. All five revised drafts compile in two passes.
+- Added current URL and citation metadata audits, manuscript page records, fresh replay logs and bytewise figure comparisons.
+- Added citation metadata, a rights notice pending owner licensing, contribution guidance and scientific limitations.
+- Updated the root verification entry point and manifest for the integrated snapshot. Historical manifests remain available in Git and the Phase II stage.
+
+## Research history
+
+Phase I tip is 01f77fbdbfac6633b34426012bde9c99127228ec. Phase I data, analysis source, original manuscript sources and PDFs are retained. The Phase II reports and calculations remain separately identifiable in phase-ii.

@@ -1,0 +1,9 @@
+# Review edition migration
+
+The [file inventory](migration.csv) covers 88 files from the three numbered packages. SHA-256 matching identified 67 existing files. All their bytes remain accessible at the mapped locations. Scripts, numerical arrays, figure PDFs and calculation logs use existing copies. The unchanged papers and bibliography sources live under manuscript/preprint. Article input paths reference a single shared layout, which loads plots from each study. Study guides and preprint method notes replace package-specific paths. The original package archives remain local.
+
+The public baseline at inspection was 01f77fb. The local Phase III branch descended from it through fa99720 and d60823c, with documentation and integrated manuscript revisions preserved locally. The public branch retains fa99720 and imports the cleaned versions of later files. An intermediate build contained machine-specific paths and remains on the local branch. Phase I manuscript originals, scripts, numerical evidence and validation files remain at their previous paths. The original root manifest is preserved in Git at 01f77fb. The independent Phase II manifest is unchanged. The current root manifest describes this release.
+
+Excluded from import were three transient TeX logs, ZIP containers, page renders, preview sheets, Python packages, raw replay inputs, local backup, assembly scripts and machine-specific checks. No historical research files were removed. Original workspaces and third-party source documents stay outside this repository. The rights notice is unchanged. The [review status](scientific-status.md) distinguishes model limitations from reproducibility.
+
+The overview graphics are original Matplotlib illustrations. The masthead uses schematic waves. The diagram identifies questions without encoding measured data. All study plots are the original Phase I products. See [reproduction](reproduction.md).

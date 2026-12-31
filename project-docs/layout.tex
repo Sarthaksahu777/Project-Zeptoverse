@@ -1,0 +1,32 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=25mm,right=25mm,top=24mm,bottom=23mm,headheight=15pt,headsep=9mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,graphicx,booktabs,xcolor,hyperref}
+\setmainfont{Cambria}
+\setsansfont{Calibri}
+\definecolor{navy}{HTML}{123956}
+\definecolor{sea}{HTML}{126576}
+\hypersetup{colorlinks,linkcolor=sea,citecolor=sea,urlcolor=sea,pdfauthor={Sarthak Sahu}}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{2.5pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.15}
+\raggedbottom
+\makeatletter
+\def\ps@paper{\def\@oddhead{\sffamily\small\color{navy}PROJECT ZEPTOVERSE\quad\textcolor{sea}{/}\quad PHASE I\hfil\shortname}\def\@oddfoot{\sffamily\small\color{navy}Sarthak Sahu\hfil Independent research\quad / \quad\thepage}}
+\pagestyle{paper}
+\renewcommand\section{\@startsection{section}{1}{0pt}{-10pt}{4pt}{\large\bfseries\sffamily\color{navy}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-7pt}{3pt}{\normalsize\bfseries\sffamily\color{sea}}}
+\makeatother
+\newcommand{\opening}[3]{\def\shortname{#1}\hypersetup{pdftitle={#1}}\noindent\textcolor{sea}{\rule{\linewidth}{1.2pt}}\par\vspace{6pt}
+{\raggedright\color{navy}\fontsize{22}{25}\selectfont\bfseries #2\par}\vspace{7pt}
+\noindent{\large Sarthak Sahu}\quad{\sffamily\color{sea}Independent researcher}\par\vspace{9pt}
+{\small\noindent\textbf{\sffamily\color{navy}ABSTRACT}\quad #3\par}\vspace{5pt}
+\noindent\textcolor{navy}{\rule{\linewidth}{.4pt}}\par}
+\newcommand{\plot}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{../../figures/#1.pdf}\refstepcounter{figure}\label{fig:#1}\par\smallskip\raggedright\small\textbf{\color{navy}Figure \thefigure.} #2\end{minipage}\par\medskip}
+\newcommand{\tab}[3]{\par\medskip\noindent\begin{minipage}{\linewidth}\small\refstepcounter{table}\textbf{\color{navy}Table \thetable.} #1\par\smallskip\centering\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}#2@{}}\toprule #3\\\bottomrule\end{tabular*}\end{minipage}\par\medskip}
+\newcommand{\closing}[1]{\section*{Data and code availability}
+#1 The accompanying supplement contains Python sources, derived products and instructions for numerical replay. External inputs remain subject to their original terms.
+\section*{Author contribution and AI assistance}
+Sarthak Sahu directed the investigation and is responsible for its interpretation and verification. AI tools assisted with literature searches, hypothesis development, mathematical derivations and alternative models, Python implementation and debugging, simulations, data analysis and the assessment of limitations. They also assisted with research records, figures, supplementary material, drafting, editing and \LaTeX{} preparation. Computational checks are described above. Independent scientific review remains pending.
+\input{references.tex}}
+\begin{document}

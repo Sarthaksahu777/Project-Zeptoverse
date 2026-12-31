@@ -1,3 +1,5 @@
+> Historical record. The [current review edition](overview.md) credits Sarthak Sahu. Earlier authorship and upload status below refer to the original stage.
+
 # Validation and handover · 30 December 2026
 
 Recovered main at a6c789f with an untracked replay driver, no configured remote, curated inputs and unpopulated publication directories. Preserved that history and the original research workspaces. The configured origin is the requested GitHub repository. It was already public and advertised no refs on inspection. No push, visibility change, submission or public release was made. Use `git rev-parse HEAD` to identify the checked-out snapshot.

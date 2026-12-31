@@ -1,4 +1,12 @@
-# Reproduction guide
+# Phase I review edition
+
+Use the environment setup below. For the current three manuscripts run the following from the repository root. This requires XeLaTeX, Cambria and Calibri. The shared layout resolves figures from each study. Each references.tex uses numbered LaTeX bibliography entries. The builder compiles twice in scratch space and retains the distributed PDFs.
+
+    python tools/build_preprints.py replay-preprints
+
+For the masthead and conceptual diagram, run python assets/overview/overview.py in a scratch checkout. The phase-specific instructions below also cover earlier drafts.
+
+## Numerical reproduction
 
 Run from the repository root in PowerShell. The [root setup](../README.md) uses a fresh environment and the pinned [requirements](../requirements.txt). The tested interpreter is 64-bit CPython 3.14.5 on Windows 10. Keep Python assertions enabled. The replay sets one OpenBLAS thread, UTF-8 mode and the noninteractive Matplotlib backend. Each replay destination must be new.
 
@@ -7,7 +15,7 @@ Run from the repository root in PowerShell. The [root setup](../README.md) uses 
 ```powershell
 $python = ".\.venv\Scripts\python.exe"
 & $python -m pip check
-& $python tools/verify.py
+& $python tools/verify_integration.py
 & $python tools/check_results.py
 & $python tools/figures.py replay-plots
 & $python tools/replay.py replay-local
@@ -49,3 +57,30 @@ foreach ($folder in Get-ChildItem studies/*/manuscript -Directory) {
 ```
 
 PDF metadata can vary between builds. The [snapshot manifest](../SHA256SUMS.txt) covers the distributed bytes, excluding itself. Keep the checkout's original line endings when checking hashes.
+
+## Phase II and integrated manuscript drafts
+
+Run from the repository root. Use a fresh destination.
+
+```powershell
+& $python phase-ii/replay.py replay-phase-ii
+& $python tools/verify_integration.py
+```
+
+The Phase II runner copies the numerical inputs to scratch space and runs all nine calculation, validation and plotting stages. Seven final tables are compared at relative tolerance 1e-6 and absolute tolerance 1e-8. The original Phase II manifest remains within that directory. The root manifest covers the integrated snapshot and excludes itself.
+
+For manuscript compilation use the following command in each revised source directory. It writes auxiliary files and PDFs, so use a scratch checkout when verifying distributed file hashes.
+
+```powershell
+foreach ($file in Get-ChildItem studies/*/manuscript/*/main.tex) {
+    Push-Location $file.Directory.FullName
+    try {
+        xelatex --disable-installer -interaction=nonstopmode -halt-on-error main.tex
+        if ($LASTEXITCODE) { throw "XeLaTeX failed" }
+        xelatex --disable-installer -interaction=nonstopmode -halt-on-error main.tex
+        if ($LASTEXITCODE) { throw "XeLaTeX second pass failed" }
+    } finally { Pop-Location }
+}
+```
+
+The revised drafts use Cambria, Calibri and Consolas. The tested MiKTeX environment is 25.12. Tables use longtable and array in addition to the packages listed in the preamble. All relative figure directories are required. The historical manuscript directories remain the original versions. Numerical scripts use the pinned requirements, while the manuscript build uses system TeX packages and fonts.

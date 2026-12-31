@@ -1,0 +1,89 @@
+package_file,input_sha256,action,repository_path
+01-belle-ii/figures/calibration.pdf,fa0a35ee1d4e9394b9b55efce30a594698aad251462fa88b5f31e723e0f2ffcf,reuse identical file,studies/01-belle-ii/figures/calibration.pdf
+01-belle-ii/figures/posterior.pdf,b5c847c2cd16c83d7ec2805f99254cd449029c97be7802fd810e96e408288ab5,reuse identical file,studies/01-belle-ii/figures/posterior.pdf
+01-belle-ii/figures/response.pdf,21775e72bf0e4e057771338933c1a875d1472c818c2d72f69ce33aea7688619d,reuse identical file,studies/01-belle-ii/figures/response.pdf
+01-belle-ii/figures/search.pdf,95b259234716e318901db85e6c898d039e3de1f8fe7586fccd19bc201c543262,reuse identical file,studies/01-belle-ii/figures/search.pdf
+01-belle-ii/layout.tex,ddbd564275fff0ab9799443c5b682eec497f3aedba5c8a7aa341ae7c282ddca0,share layout and resolve plots,project-docs/layout.tex
+01-belle-ii/main.log,6d85e15a7458bbae1c7b4b1212ef319684a4e0c0f661d90ceacd7a10899e290d,exclude build log,
+01-belle-ii/main.pdf,e956c2a8b879865d0f267fc70138021c15a3d52a5dca4cc8e30b60ccaf633fc2,copy unchanged,studies/01-belle-ii/manuscript/preprint/main.pdf
+01-belle-ii/main.tex,9cf785666028b495c8feae2357bfe9effcee794bf0a1426f2ba4ae3ae4ca41ac,resolve shared layout,studies/01-belle-ii/manuscript/preprint/main.tex
+01-belle-ii/README.md,686403277b14fc49c32ddcf987b52e8bd92c3c25fb31bf15bdf6b40c7e3e3d3e,adapt instructions,studies/01-belle-ii/README.md
+01-belle-ii/references.tex,38cd6a5dcef96bc363405f361de43db77c6494d2b70579b5b455e7e77cd9777b,copy unchanged,studies/01-belle-ii/manuscript/preprint/references.tex
+01-belle-ii/requirements.txt,f6633e8c74b0af95415e2682dad10958f990085994f8f7af0ba99d3958963476,reuse identical file,phase-ii/requirements.txt
+01-belle-ii/supplement/data/diagnostics.npz,109de19edc905a6f8d4d9394765d2bf27d840de0ff6722a9beb38af2cd3c3bbb,reuse identical file,studies/01-belle-ii/data/diagnostics.npz
+01-belle-ii/supplement/data/direct.npz,7f3e8d9927b9a40af4c9f980470c377e705e775ac2a944da9b413f1c99c40829,reuse identical file,studies/01-belle-ii/data/direct.npz
+01-belle-ii/supplement/data/fits0.1.csv,c20e8c55a49f4ba7a6ca79cdfd2c4bdedfa85577a5dc3d199e6db0946da75da2,reuse identical file,studies/01-belle-ii/data/fits0.1.csv
+01-belle-ii/supplement/data/fits0.5.csv,803d14a97928ae2b6c7da5f662e73e484410c911c4cb776215cf66e0a78c1449,reuse identical file,studies/01-belle-ii/data/fits0.5.csv
+01-belle-ii/supplement/data/influence.csv,c285cceb3766ba67f0993813e3968ca625c849dbc0cc10621f991be517f20c19,reuse identical file,studies/01-belle-ii/data/influence.csv
+01-belle-ii/supplement/data/scan0.1.npz,cd08f7a899ff64cfd8e2785b9cb43e90c84fa332781d8da3f0e9a9fc11588a02,reuse identical file,studies/01-belle-ii/data/scan0.1.npz
+01-belle-ii/supplement/data/scan0.5.npz,3eb7cad453ec52e7dcacb758f47a35961d1ddbbe228c8c7bc8dd525e99584e4b,reuse identical file,studies/01-belle-ii/data/scan0.5.npz
+01-belle-ii/supplement/logs/scores.log,abc5ffb25d3ac1d6053850dd22cafe5a2557165c3f7c832375e14fb5eff588ba,reuse identical file,project-docs/phase-iii-validation/phase1/01-belle-ii/scores.log
+01-belle-ii/supplement/logs/support.log,702f595668757fac469c5a42c70f50955f54eb57137de9525bc2f94ec4846a7d,reuse identical file,project-docs/phase-iii-validation/phase1/01-belle-ii/support.log
+01-belle-ii/supplement/METHODS.md,b885f9adc7d1f507f4b5480b1aa755ca478b20a600ae33903716730f84ab4ace,adapt paths,studies/01-belle-ii/supplementary/preprint.md
+01-belle-ii/supplement/src/aggregate.py,591b30912d9ccfee3156c7194fcb8b653cf9dc75f5a5591ef3b66a274404d30a,reuse identical file,studies/01-belle-ii/src/aggregate.py
+01-belle-ii/supplement/src/audit.py,8724996b090d1f30d9fbb19a284c559ecd867fe9ed46881a9c948652ecb10f20,reuse identical file,studies/01-belle-ii/src/audit.py
+01-belle-ii/supplement/src/check_domain.py,ccab5e17403fbe5689dbb1aad9d4d545d974f1260f178658564da08bb74b307d,reuse identical file,studies/01-belle-ii/src/check_domain.py
+01-belle-ii/supplement/src/compare.py,54a032bdf127ef26fede6a122cfbe5ce76408759ad10107fec7b98b335e200ef,reuse identical file,studies/01-belle-ii/src/compare.py
+01-belle-ii/supplement/src/diagnose.py,793c998365061881faba82ed51c04e727360cd1a9fc066aa116cb5b48bb48066,reuse identical file,studies/01-belle-ii/src/diagnose.py
+01-belle-ii/supplement/src/direct.py,01d5c24c72b013277ca7d20ed5b330f1d8be03714d24c522e4ba805295c33294,reuse identical file,studies/01-belle-ii/src/direct.py
+01-belle-ii/supplement/src/domain.py,b41a520af448712c0c79ff2e577e8e66364bd03f8c4cad462b08ba7a46880661,reuse identical file,studies/01-belle-ii/src/domain.py
+01-belle-ii/supplement/src/infer.py,410269e7fa0c293097d9c831da7555835ef9a2f19381072d6d2246d8246ada74,reuse identical file,studies/01-belle-ii/src/infer.py
+01-belle-ii/supplement/src/physics.py,0a62593a0e5c3db84a0f0df8845e0e09e7be2fe2cfa4b9a15e7735a2ca976299,reuse identical file,studies/01-belle-ii/src/physics.py
+01-belle-ii/supplement/src/plots.py,012b6f796592a5229ec72b6f25fffb1e9ce84352b1c2ea49c4e1616112c7b663,reuse identical file,studies/01-belle-ii/src/plots.py
+01-belle-ii/supplement/src/posterior.py,c66e0bc7381a2b1c75a8384fde688fea60b40387046fa782a7553b6d5aba3f70,reuse identical file,studies/01-belle-ii/src/posterior.py
+01-belle-ii/supplement/src/recover.py,63687e5a63b2117600309e04a5065c3c47553944c5d85d7daebc1ed8d551e29f,reuse identical file,studies/01-belle-ii/src/recover.py
+01-belle-ii/supplement/src/refine.py,4deda0935190662664100daa259c062eea80e01d712a6a337e76013c53f27776,reuse identical file,studies/01-belle-ii/src/refine.py
+01-belle-ii/supplement/src/scores.py,11eecdda834ee67221cbe48e7db8a2be32b9903869a0246a385f8f9c7c7967f7,reuse identical file,studies/01-belle-ii/src/scores.py
+01-belle-ii/supplement/src/stress.py,1b6c28489c9fcffaa21b3e8ad7ec6af181199de145ed64d6205d377b5363eec0,reuse identical file,studies/01-belle-ii/src/stress.py
+01-belle-ii/supplement/src/support.py,235e60c3044df9c3ccbd60e2e819c392e4a9de10bc039f5683040f666655a64f,reuse identical file,studies/01-belle-ii/src/support.py
+01-belle-ii/supplement/src/toys.py,a0f6dc6eabc7df87c59ea9100c4a1ba9f5d1b3f04090b75e9c31258b6dde059f,reuse identical file,studies/01-belle-ii/src/toys.py
+01-belle-ii/supplement/src/worlds.py,2ba77611bd574684014d41cda92606fba0fd5f1db78607519daa3958463f2623,reuse identical file,studies/01-belle-ii/src/worlds.py
+02-rare-kaon-decays/figures/branches.pdf,269d176c21d8f105031846d0ad6dea52f0d3b696494a17f5cf388c613e5c6d2f,reuse identical file,studies/02-rare-kaon-decays/figures/branches.pdf
+02-rare-kaon-decays/figures/tests.pdf,e51e2c943182d3c5efd82590f598cff3b556d8c730dd9b4ff18c8992f72f09ef,reuse identical file,studies/02-rare-kaon-decays/figures/tests.pdf
+02-rare-kaon-decays/layout.tex,ddbd564275fff0ab9799443c5b682eec497f3aedba5c8a7aa341ae7c282ddca0,share layout and resolve plots,project-docs/layout.tex
+02-rare-kaon-decays/main.log,a32df57f346fcb5c77b58b2ca99a55465802bac198beb6fa7f4f0bdee804aef4,exclude build log,
+02-rare-kaon-decays/main.pdf,770add4720fa07b1b273017c45f6eef942172bea56126d3875e669f25e95016d,copy unchanged,studies/02-rare-kaon-decays/manuscript/preprint/main.pdf
+02-rare-kaon-decays/main.tex,024f0dd3e320914765c1df0e554606372468024be5488f0e51255704402dd6f2,resolve shared layout,studies/02-rare-kaon-decays/manuscript/preprint/main.tex
+02-rare-kaon-decays/README.md,71392b3477bf695784dd961d96283da3abd2910972c42b7d7302ad4ce00d01bf,adapt instructions,studies/02-rare-kaon-decays/README.md
+02-rare-kaon-decays/references.tex,05b1f0cb7987f1723654aef7f1946a5656b0954dee6b263c41f981bc45b60ce5,copy unchanged,studies/02-rare-kaon-decays/manuscript/preprint/references.tex
+02-rare-kaon-decays/requirements.txt,f6633e8c74b0af95415e2682dad10958f990085994f8f7af0ba99d3958963476,reuse identical file,phase-ii/requirements.txt
+02-rare-kaon-decays/supplement/data/cdf.csv,4276814a1efb5d2f49889883344faa4b4e9ded10cf68cbbf341e31429a383f36,reuse identical file,studies/02-rare-kaon-decays/data/cdf.csv
+02-rare-kaon-decays/supplement/data/forecast.csv,235969d71bb126845230c26384533ebfaaf02083071f87ce92ffc384925f7723,reuse identical file,studies/02-rare-kaon-decays/data/forecast.csv
+02-rare-kaon-decays/supplement/data/geometry.csv,2a94ddb3bcee0d05d1627f647b3629cbd184234450cf987c7c4330dde2df3b5c,reuse identical file,studies/02-rare-kaon-decays/data/geometry.csv
+02-rare-kaon-decays/supplement/data/power.npz,3750042a66ffcade920d3482e16aa018a6d98bd85ad7738b0052a9d00aad2ac4,reuse identical file,studies/02-rare-kaon-decays/data/power.npz
+02-rare-kaon-decays/supplement/data/profile.csv,5e0ecb0a16119f9dad764174369ea572e2de6b4e2752f875a57890fece489f39,reuse identical file,studies/02-rare-kaon-decays/data/profile.csv
+02-rare-kaon-decays/supplement/logs/anchors.log,b0c7032a7453311be78ab8d080c8d1cfe73f8a4c87a392dcc6b618e1ea8f216a,reuse identical file,project-docs/phase-iii-validation/phase1/02-rare-kaon-decays/anchors.log
+02-rare-kaon-decays/supplement/logs/coherence.log,ee948655acd1b39faf1984a8f9c69661c260536405a50700e6c877c0b1bfaaf7,reuse identical file,project-docs/phase-iii-validation/phase1/02-rare-kaon-decays/coherence.log
+02-rare-kaon-decays/supplement/logs/kaon.log,2a1aaba9a111bb3adfc31de15f1614e06c1589aeed21dbdda2ae13b5f6a3a1ff,reuse identical file,project-docs/phase-iii-validation/phase1/02-rare-kaon-decays/kaon.log
+02-rare-kaon-decays/supplement/logs/power.log,b8469b70e11f42ef84c2fa6561768d4618424e259d0bfd1d8a68420af050d64c,reuse identical file,project-docs/phase-iii-validation/phase1/02-rare-kaon-decays/power.log
+02-rare-kaon-decays/supplement/logs/theory.log,d91ab5e372fae030b6ebd58082c872b1774ff96766ab4db4e8fc1902e643db40,reuse identical file,project-docs/phase-iii-validation/phase1/02-rare-kaon-decays/theory.log
+02-rare-kaon-decays/supplement/METHODS.md,4f31200a1ccc90ee6f1a7f4aeb4acaf043e088ca683ae719d628d20570b08614,adapt paths,studies/02-rare-kaon-decays/supplementary/preprint.md
+02-rare-kaon-decays/supplement/src/anchors.py,1bee35c806ba0a272235af1b2cd2369edc4774c033d3cd300fd9032561669d8f,reuse identical file,studies/02-rare-kaon-decays/src/anchors.py
+02-rare-kaon-decays/supplement/src/coherence.py,76a7a2790f37923df05cd5d8bccea3d862bd365af433007df85768ba4999f9cf,reuse identical file,studies/02-rare-kaon-decays/src/coherence.py
+02-rare-kaon-decays/supplement/src/kaon.py,f6eedf769dd1bcd2be8d1f78fe13c3f907fe3497c78869d73ec39657c9e7ef52,reuse identical file,studies/02-rare-kaon-decays/src/kaon.py
+02-rare-kaon-decays/supplement/src/plots.py,be7f4619ec4406690589444183b5e507b8ac8a65e45db18239d9885a3da6bdb5,reuse identical file,studies/02-rare-kaon-decays/src/plots.py
+02-rare-kaon-decays/supplement/src/power.py,d11f482eee3fbf77a4917c2bd8106f2c67a40406c4486d6dd5e5f8b93016c860,reuse identical file,studies/02-rare-kaon-decays/src/power.py
+02-rare-kaon-decays/supplement/src/theory.py,977a716d196c9bc00308485194a798d053804628300e8a38e693c6090841827f,reuse identical file,studies/02-rare-kaon-decays/src/theory.py
+03-molecular-edm/figures/basis.pdf,a0ea00447db80acc48301007a929b7349b7bcf8b08ddf32cc769f9cb57396125,reuse identical file,studies/03-molecular-edm/figures/basis.pdf
+03-molecular-edm/figures/bounds.pdf,31b0942b0a1b37131e04a1488976aa745a2d6ca157c4e2b570a3701c88e833a7,reuse identical file,studies/03-molecular-edm/figures/bounds.pdf
+03-molecular-edm/layout.tex,ddbd564275fff0ab9799443c5b682eec497f3aedba5c8a7aa341ae7c282ddca0,share layout and resolve plots,project-docs/layout.tex
+03-molecular-edm/main.log,bc5b6c39d618d44dce850346028dc1834283e5750ffc4375f628080034cb9589,exclude build log,
+03-molecular-edm/main.pdf,9ea200054e4170b58962dd39bfdd9e57de7846f1d451a2b1dd676b40d68603e2,copy unchanged,studies/03-molecular-edm/manuscript/preprint/main.pdf
+03-molecular-edm/main.tex,aba01e98946d4a5522996c9d5db2136fda5ea356bff2ba63ca9aa8abdcab2c7f,resolve shared layout,studies/03-molecular-edm/manuscript/preprint/main.tex
+03-molecular-edm/README.md,37b573ad136b858d8ecf7f218fb33e7219a550fd0d56afbe557e7d99365d4f11,adapt instructions,studies/03-molecular-edm/README.md
+03-molecular-edm/references.tex,4ddeee3c0e58030c9d7f60dba4acb90ed36794b275744ff7d1e8b6f18d908e73,copy unchanged,studies/03-molecular-edm/manuscript/preprint/references.tex
+03-molecular-edm/requirements.txt,f6633e8c74b0af95415e2682dad10958f990085994f8f7af0ba99d3958963476,reuse identical file,phase-ii/requirements.txt
+03-molecular-edm/supplement/data/isotopes.csv,cf7817e8cf71b4690029c1d5ee6aee4ebeb08353674658e74a01ce40b12d0a03,reuse identical file,studies/03-molecular-edm/data/isotopes.csv
+03-molecular-edm/supplement/data/skin.csv,81af5d8c5d2dc0ecd333a4b92c6f1fbdab1903eadfc7bbdc2b887ce2eaa270c7,reuse identical file,studies/03-molecular-edm/data/skin.csv
+03-molecular-edm/supplement/logs/edm.log,06c946d389a8ff4007e8751c487921f9f454755af2b1f07fa77217286f059c18,reuse identical file,project-docs/phase-iii-validation/phase1/03-molecular-edm/edm.log
+03-molecular-edm/supplement/logs/pairs.log,37d86bb3ffaf317e77ef02f027231064c68bc5d51bb2ec80c41f8726feec1011,reuse identical file,project-docs/phase-iii-validation/phase1/03-molecular-edm/pairs.log
+03-molecular-edm/supplement/logs/radialcheck.log,f85132b976b14d72445b9ba89aefb4c782edfa20f66172cc8717f93b79543b17,reuse identical file,project-docs/phase-iii-validation/phase1/03-molecular-edm/radialcheck.log
+03-molecular-edm/supplement/logs/robust.log,60b1501ddea35246d8d937a70b7aa7f3b2be500fecfc8d82ec2a4b88c608c8b6,reuse identical file,project-docs/phase-iii-validation/phase1/03-molecular-edm/robust.log
+03-molecular-edm/supplement/logs/skin.log,062d1f83cfbdda045f59392cb9dbdad0bc0ebcc856b6b73e3472ee27ce86f32f,reuse identical file,project-docs/phase-iii-validation/phase1/03-molecular-edm/skin.log
+03-molecular-edm/supplement/METHODS.md,6d32ccf341931dc75cb0b5f1283022f49b06484d61503d94523f04402b8b89cf,adapt paths,studies/03-molecular-edm/supplementary/preprint.md
+03-molecular-edm/supplement/src/edm.py,f2f7b00e1c8612229de9dca9aee08903c08a736625d19f594ce3c1bfccd7edf0,reuse identical file,studies/03-molecular-edm/src/edm.py
+03-molecular-edm/supplement/src/pairs.py,533d7e5e415ef0217ee4dfe9ac8d910672ab9e4b373f9ac94eb9eca6d6d3d281,reuse identical file,studies/03-molecular-edm/src/pairs.py
+03-molecular-edm/supplement/src/plots.py,06b9bb1c45ae3f254c201f8766e81fa898b940ae2431c21ff946f016cf32fc43,reuse identical file,studies/03-molecular-edm/src/plots.py
+03-molecular-edm/supplement/src/radialcheck.py,c13ad3968fce63daf7a83f803b6a8c6576262d08f4cd9f9566d38a8a2b8c7de0,reuse identical file,studies/03-molecular-edm/src/radialcheck.py
+03-molecular-edm/supplement/src/robust.py,bd3282b618f408c19e3c2bb3ef34250b3d1ec5701b39bfc6413d4e1ad380575d,reuse identical file,studies/03-molecular-edm/src/robust.py
+03-molecular-edm/supplement/src/skin.py,78716a4b5ea6b218d73ca10f359945c8278d1bc9abfb48d1330a7804d397bbe6,reuse identical file,studies/03-molecular-edm/src/skin.py

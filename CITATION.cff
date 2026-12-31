@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the individual draft title and exact Git revision. Credit Sarthak Sahu and the cited experimental sources."
+title: Project Zeptoverse
+type: software
+authors:
+  - family-names: Sahu
+    given-names: Sarthak
+    affiliation: Independent researcher
+repository-code: https://github.com/Sarthaksahu777/Project-Zeptoverse
+version: "Phase I technical review"
