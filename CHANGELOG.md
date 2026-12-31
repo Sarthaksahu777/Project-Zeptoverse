@@ -1,5 +1,11 @@
 # Changelog
 
+## Three-study technical review edition · 31 December 2026
+
+- Preserve the three Phase I review manuscripts and separate Phase II extensions. Clarify the Belle II weight comparison, synthetic variance assumptions and scaled score diagnostic.
+- Add study-specific audits, assumptions, review questions, portable reviewer ZIPs and independent numerical checks. Document the boundaries of archive and public reproduction.
+- Incorporate the MIT license and refresh the root manifest. Retire three obsolete previews whose identical images remain in Phase II. See [release provenance](project-docs/licensing-update.md).
+
 ## Stage 1 · Public replay and preprint cleanup
 
 The three current papers use study-specific running heads and link to this repository. Public replay now checks both Belle maxima and the NA62 fit and simulations. Git preserves the exact bytes covered by the manifests. See the [audit](project-docs/stage1.md).

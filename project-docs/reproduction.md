@@ -1,6 +1,6 @@
 # Phase I review edition
 
-Use the environment setup below. For the current three manuscripts run the following from the repository root. This requires XeLaTeX, Cambria and Calibri. The shared layout resolves figures from each study. Each references.tex uses numbered LaTeX bibliography entries. The builder compiles twice in scratch space and retains the distributed PDFs.
+Use the environment setup below. For the current three manuscripts run the following from the repository root. This requires XeLaTeX with Latin Modern text and Computer Modern mathematics. The shared layout resolves figures from each study. Each references.tex uses numbered LaTeX bibliography entries. The builder runs three passes to resolve cross-references and any contents links in scratch space and retains the distributed PDFs.
 
     & ./.venv/Scripts/python.exe tools/build_preprints.py replay-preprints
 
@@ -17,11 +17,17 @@ $python = ".\.venv\Scripts\python.exe"
 & $python -m pip check
 & $python tools/verify_integration.py
 & $python tools/check_results.py
+& $python tools/audit_belle.py
+& $python tools/audit_kaons.py
+& $python tools/audit_edm.py
+& $python tools/verify_packages.py
 & $python tools/figures.py replay-plots
 & $python tools/replay.py replay-local
 ```
 
-The plot command reads the checked-in products and writes eight PDF and PNG pairs to study subdirectories. The default replay copies sources to scratch space, recomputes the five molecular calculations, fits the included NA62 category table, regenerates the trials, checks Belle truth weights by quadrature and rebuilds plots from retained products. The [audit](stage1.md) distinguishes regenerated quantities from archive-only checks. A successful replay ends with **Replay passed**. Check the skip messages to identify its scope.
+The [review packages](../review-packages/README.md) are standalone snapshots. The package check validates their internal manifests and compares papers, source files, printed figures, study scripts and data to this checkout. The kaon and EDM audits independently evaluate selected quantities on retained inputs. The two replay commands regenerate the underlying calculations within the scope described below.
+
+The plot command reads the checked-in products and writes eight PDF and PNG pairs to study subdirectories. The default replay copies sources to scratch space, recomputes the five molecular calculations, fits the included NA62 category table, regenerates the trials, checks Belle truth weights by quadrature and rebuilds plots from retained products. The [audit](technical-audit.md) distinguishes regenerated quantities from archive-only checks. A successful replay ends with **Replay passed**. Check the skip messages to identify its scope.
 
 ## Additional inputs
 
@@ -36,13 +42,16 @@ For custodians of the original records, the following commands use the parent of
 ```powershell
 & $python tools/archive_audit.py ../archive-parent replay-audit
 & $python tools/replay.py replay-archives --sources ../archive-parent
+& $python tools/audit_belle.py replay-archives/01-belle-ii
 ```
+
+The independent quadrature check uses 96 Gauss-Legendre nodes per bin and compares the SM integrals against the distributed grid. With the archive replay folder, it also checks the exact MAP tuples, folded ratios and synthetic cell allocations. Run from a fresh checkout with the pinned versions and Python assertions enabled. See the [audit record](technical-audit.md).
 
 The archive path adds Belle II mode scores, folded weights, paired synthetic response constraints and approximate limits. It uses archived NA62 text for the kaon stage. All three kaon routes compare four CSVs and the full simulated trial matrix. The archived Belle posterior and grid production are outside this replay. The [Belle supplement](../studies/01-belle-ii/supplementary/) documents the separate production environment. The historical import script writes into study directories and is unnecessary for verification.
 
 Log comparisons use relative tolerance 1e-5 and absolute tolerance 1e-7 for kaons and molecules. The CSV tolerance is 1e-6 relative and 1e-7 absolute. Simulation rows use NumPy assert_allclose with absolute tolerance 1e-7 and default relative tolerance. Belle scores and support summaries use relative tolerance 1e-6. See [replay.py](../tools/replay.py) for individual tests and [check_results.py](../tools/check_results.py) for rounding allowances. Optimization and random streams can change across platforms.
 
-## Compile the three papers
+## Compile the historical Phase I drafts
 
 The tested setup uses MiKTeX 25.12, XeLaTeX, Cambria and Calibri. Packages are listed in each main.tex preamble. The adjacent figures directory is required. These commands replace local compiled PDFs. Use a scratch checkout to retain the recorded PDF hashes.
 

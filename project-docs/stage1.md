@@ -1,3 +1,5 @@
+> Historical build record. For current paper versions, checks and licensing see [release provenance](licensing-update.md).
+
 # Stage 1 · Fresh-clone audit
 
 The public baseline was [645fa955981a5fe5ebcfe4b0152830b4e396c1de](https://github.com/Sarthaksahu777/Project-Zeptoverse/commit/645fa955981a5fe5ebcfe4b0152830b4e396c1de). The test used an empty temporary directory, separate HTTPS clones and a new virtual environment per clone. The baseline ran unmodified. Before publication the repeat and final clones received the candidate changes, with the same input data as the public baseline. No archives, original fit workspaces, external PDF downloads or custom drive letters were used by the replay. Pip used its wheel cache. These are independent installations on the same Windows machine, not a cross-platform replication.

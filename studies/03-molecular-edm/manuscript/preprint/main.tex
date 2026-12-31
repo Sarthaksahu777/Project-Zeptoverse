@@ -1,5 +1,6 @@
 \input{../../../../project-docs/layout.tex}
 \opening{Molecular electric dipole moments}{When do molecular measurements isolate the electron electric dipole moment?}{We examine how a bound on the electron electric dipole moment depends on molecular response coefficients and the assumed sources of CP violation. With a common scalar coupling, HfF$^+$ and ThO give $d_e=(-9.96\pm8.21)\times10^{-30}\,e\,\mathrm{cm}$. A specified one-loop conversion gives a conditional scale of 197.9 TeV. Independent proton and neutron couplings remove the bound from this pair. A prospective BaF measurement restores the nominal precision at a standard deviation of $3.07\times10^{-30}\,e\,\mathrm{cm}$. A smooth neutron-skin model shifts this to 3.09 in the same units. Within specified ratio intervals, independent neutron-response changes of 1.268\% can instead make the electron contribution unidentifiable. This threshold measures sensitivity to a perturbation model.}
+\setlength{\parskip}{3pt}
 \section{From precession to a source model}
 An electron dipole and a scalar nucleon interaction with a pseudoscalar electron current can produce the same reversal signature in a polar molecule. Interpreting HfF$^+$ and ThO measurements~\cite{r1,acme} therefore requires a choice of source basis. Global analyses~\cite{r2} illustrate the value of complementary systems. Here we ask how stable that complementarity is when proton and neutron responses vary separately.
 
@@ -14,13 +15,13 @@ HfF$^+$&$(72,180)$&$-1.3\pm2.0\pm0.6$&$9.17\pm0.52$\\
 ThO&$(90,232)$&$+4.3\pm3.1\pm2.6$&$15.10\pm0.90$\\
 BaF&$(56,138)$&$200000\pm300000$&$4.46\pm0.18$}
 We assume independent Gaussian errors. The precision scenarios below replace the BaF error with a hypothetical value. The demonstration supplies no evidence that those precisions have been achieved.
-\newpage
 \section{What the two precise measurements constrain}
 For $c_p=c_n=c_0$ and $\delta_i=0$, the intercept of the line through the Hf and Th observations estimates $d$. Writing $H,T$ for the two rows gives
 \begin{equation}
  \hat d=\frac{r_Ty_H-r_Hy_T}{r_T-r_H},\qquad
  \sigma_d^2=\frac{r_T^2\sigma_H^2+r_H^2\sigma_T^2}{(r_T-r_H)^2}.
 \end{equation}
+\newpage
 At nominal ratios, $d=-9.960\pm8.211$ and $c_0=0.9444\pm0.7678$ with correlation $-0.9741$. The fit is saturated. The zero-source prediction gives $\chi^2=1.517$ for two observations.
 \subsection{Conditional energy scale}
 Let $b$ satisfy $\Phi((b-\hat d)/\sigma_d)-\Phi((-b-\hat d)/\sigma_d)=0.90$, where $\Phi$ is the standard normal cumulative distribution. This folded Gaussian convention gives $b=20.487$. It defines a marginal diagnostic, distinct from a joint confidence region. Using the illustrative one-loop relation in Ref.~\cite{r1},
@@ -32,7 +33,7 @@ with $M$ an energy, $|d_e|=bU$, unit coupling and maximal phase gives $M=197.9$ 
 \subsection{Removing the equality constraint}
 In coordinates $(d,c_0,c_1)$ with $c_{p,n}=c_0\pm c_1$, the two rows annihilate $(1,-0.463896,-1.774224)$ to rounding. Moving along this vector changes $d$ arbitrarily at fixed predictions. The BaF demonstration restores nominal rank but leaves $\sigma_d$ near $711092$ in these units.
 \newpage
-\section{A third measurement and the distance to singularity}
+\section{A third measurement and the distance to singularity}\label{sec:third}
 In proton and neutron coordinates write $X=[\mathbf1,a,b(1+\delta)]$, where $a=rp$, $b=rn$ and products are componentwise. Let $w^T$ be the first row of $X^{-1}$. At nominal response in Hf, Th, Ba order,
 \begin{equation}
  w^T=(-1.70659,0.33628,2.37031),\qquad
@@ -45,9 +46,8 @@ For $q=(\mathbf1\times a)\odot b$ with componentwise product $\odot$, the determ
  \varepsilon_*=\frac{|\sum_iq_i|}{\sum_i|q_i|},\qquad
  \delta_i=-\varepsilon_*\,\mathrm{sgn}(q_i\textstyle\sum_jq_j).
 \end{equation}
-The triangle inequality proves necessity and the displayed signs attain equality. Both nuisance columns remain independent at the witness, so the electron column enters their span. This is a structured regularity radius~\cite{r7}. The nominal distance is 1.55815\%. Over Table 1 it falls to 1.26846\% at $r=(8.65,16.00,4.64)$ with signs $(+,-,-)$.
+The triangle inequality proves necessity and the displayed signs attain equality. Both nuisance columns remain independent at the witness, so the electron column enters their span. This is a structured regularity radius~\cite{r7}. Appendix~\ref{app:linear} gives a linear check. The nominal distance is 1.55815\%. Over Table~\ref{tab:1} it falls to 1.26846\% at $r=(8.65,16.00,4.64)$ with signs $(+,-,-)$.
 
-To check the minimum, write $1/r_i=u p_i+v n_i(1+\delta_i)$. For each sign of $t=1/v$, require the interval of $t/r_i$ to intersect $(u/v)p_i+n_i\pm\varepsilon n_i$. These linear inequalities permit minimization over $t,u/v,\varepsilon$. The solution has $t\ne0$. The case $v=0$ would require equal $r_i p_i$, excluded by the intervals.
 \plot{bounds}{Worst conditional uncertainty and the BaF precision required to match a fixed target. Precision can deteriorate well before the dotted rank-loss thresholds.}
 \newpage
 \section{Correlated nuclear changes and design limits}
@@ -69,11 +69,13 @@ The contact integral $I_j=\int\rho_j(g_s f_p+f_s g_p)r^2dr$ gives $\delta=I_n/I_
 
 The resulting fractional shifts are $-0.679\%$, $-1.131\%$ and $-0.416\%$. They move the crossover to $3.088U$. Halving the sampling step from 0.01 to 0.005 fm checks quadrature. An independent small-$Z\alpha$ uniform-sphere expansion checks the radial signs. Neither check tests molecular many-body accuracy.
 \newpage
+\setlength{\parskip}{0pt}
 \section{Discussion and conclusion}
 The smooth skin trend produces shifts comparable in magnitude to the adversarial threshold but with a different pattern of signs. Their effect on precision is correspondingly smaller. A theory covariance for differences between species would be particularly useful. Treating a quoted single-system uncertainty as an independent excursion in every molecule can change the design conclusion.
 
-
-
-The positive distance in Section 3 concerns a fixed set of three columns. Nucleon dipoles and additional CP-odd operators~\cite{r3} may change the nuisance span. In three systems any extra unrestricted direction outside the two-dimensional nuisance plane fills the observation space. A useful forecast therefore requires matched nuclear and electronic responses, estimates of their joint uncertainty and explicit restrictions on additional sources. The conditional energy scale cannot substitute for this information.
+The positive distance in Section~\ref{sec:third} concerns a fixed set of three columns. Nucleon dipoles and additional CP-odd operators~\cite{r3} may change the nuisance span. In three systems any extra unrestricted direction outside the two-dimensional nuisance plane fills the observation space. A useful forecast therefore requires matched nuclear and electronic responses, estimates of their joint uncertainty and explicit restrictions on additional sources. The conditional energy scale cannot substitute for this information.
+\appendix
+\section{Linear check of the singularity threshold}\label{app:linear}
+To check the minimum, write $1/r_i=u p_i+v n_i(1+\delta_i)$. For each sign of $t=1/v$, require the interval of $t/r_i$ to intersect $(u/v)p_i+n_i\pm\varepsilon n_i$. These linear inequalities permit minimization over $t,u/v,\varepsilon$. The solution has $t\ne0$. The case $v=0$ would require equal $r_i p_i$, excluded by the intervals.
 \closing{The response and radial calculations use inputs from Refs.~\cite{r1,acme,r4}.}
 \end{document}

@@ -2,7 +2,7 @@
 
 **Can a neutral measurement rule out both charged-rate solutions?**
 
-Sarthak Sahu · Independent researcher · Prepared for independent technical review
+Sarthak Sahu · Independent researcher · Independent scientific review remains pending.
 
 [Review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Numerical methods](supplementary/preprint.md) · [Root](../../README.md)
 
@@ -13,6 +13,10 @@ A separate simulation of **250,000 trials** asks how often both solutions fail. 
 <img src="figures/branches.png" alt="The two branches predict different neutral rates and overlapping count distributions at design exposure." width="820">
 
 *The two branches predict different neutral rates and overlapping count distributions at design exposure.*
+
+## Review materials
+
+[Reviewer ZIP](../../review-packages/02-kaons-review.zip) · [Numerical audit](supplementary/audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Separate Phase II extension](../../phase-ii/K/Report.md)
 
 ## Method, evidence and limits
 
@@ -28,15 +32,18 @@ From the repository root in PowerShell with Python 3.14.5, follow the [environme
 
     & $py tools/verify_integration.py
     & $py tools/check_results.py
+    & $py tools/audit_kaons.py
     & $py tools/replay.py replay-public
     & $py tools/build_preprints.py replay-preprints
 
 The public replay verifies the SHA-256 of the included category matrix before fitting. It checks the forecast, profiles, geometry, count distribution and 250,000 trial rows. The original paper extraction is optional.
 
-The last command requires XeLaTeX, Cambria and Calibri. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
+The last command requires XeLaTeX with Latin Modern and Computer Modern. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
 
 AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
 
+See the [cross-study numerical audit](../../project-docs/technical-audit.md) for assumptions, reproduction scope and unresolved questions.
+
 ## Citation and history
 
-Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Original paper](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)
+Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Historical first draft](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)
