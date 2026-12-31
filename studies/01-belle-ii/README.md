@@ -33,7 +33,7 @@ From the repository root in PowerShell with Python 3.14.5, follow the [environme
 
 The public replay integrates the resonance with the supplied bin edges, SM integrals and rounded mode parameters. It cannot reproduce the underlying fit, detector allocations or posterior chains.
 
-The last command requires XeLaTeX, Cambria and Calibri. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
+The last command requires XeLaTeX with Latin Modern and Computer Modern. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
 
 AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
 

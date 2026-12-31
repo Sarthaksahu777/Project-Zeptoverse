@@ -21,11 +21,12 @@ for study in sorted((root / 'studies').glob('0*')):
         original = study / 'manuscript/preprint'
         for source in original.glob('*.tex'):
             shutil.copy(source, work)
-        for _ in range(2):
+        # The contents page changes pagination on pass two. Resolve its links on pass three.
+        for _ in range(3):
             subprocess.run(['xelatex', '-interaction=nonstopmode', '-halt-on-error', 'main.tex'],
                            cwd=work, stdout=subprocess.DEVNULL, check=True)
         log = (work / 'main.log').read_text(errors='replace')
-        if any(s in log for s in ['undefined references','undefined citations','Missing character','Overfull']):
+        if any(s in log for s in ['undefined references','undefined citations','Missing character','Overfull','Rerun to get','Label(s) may have changed']):
             raise ValueError(study.name + ' has typesetting problems')
         def pages(path):
             return [p.extract_text() for p in PdfReader(path / 'main.pdf').pages]

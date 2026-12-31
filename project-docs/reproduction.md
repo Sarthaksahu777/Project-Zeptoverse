@@ -1,6 +1,6 @@
 # Phase I review edition
 
-Use the environment setup below. For the current three manuscripts run the following from the repository root. This requires XeLaTeX, Cambria and Calibri. The shared layout resolves figures from each study. Each references.tex uses numbered LaTeX bibliography entries. The builder compiles twice in scratch space and retains the distributed PDFs.
+Use the environment setup below. For the current three manuscripts run the following from the repository root. This requires XeLaTeX with Latin Modern text and Computer Modern mathematics. The shared layout resolves figures from each study. Each references.tex uses numbered LaTeX bibliography entries. The builder runs three passes to resolve the contents and appendix links in scratch space and retains the distributed PDFs.
 
     & ./.venv/Scripts/python.exe tools/build_preprints.py replay-preprints
 
@@ -42,7 +42,7 @@ The archive path adds Belle II mode scores, folded weights, paired synthetic res
 
 Log comparisons use relative tolerance 1e-5 and absolute tolerance 1e-7 for kaons and molecules. The CSV tolerance is 1e-6 relative and 1e-7 absolute. Simulation rows use NumPy assert_allclose with absolute tolerance 1e-7 and default relative tolerance. Belle scores and support summaries use relative tolerance 1e-6. See [replay.py](../tools/replay.py) for individual tests and [check_results.py](../tools/check_results.py) for rounding allowances. Optimization and random streams can change across platforms.
 
-## Compile the three papers
+## Compile the historical Phase I drafts
 
 The tested setup uses MiKTeX 25.12, XeLaTeX, Cambria and Calibri. Packages are listed in each main.tex preamble. The adjacent figures directory is required. These commands replace local compiled PDFs. Use a scratch checkout to retain the recorded PDF hashes.
 

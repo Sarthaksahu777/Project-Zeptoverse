@@ -33,7 +33,7 @@ From the repository root in PowerShell with Python 3.14.5, follow the [environme
 
 The public replay verifies the SHA-256 of the included category matrix before fitting. It checks the forecast, profiles, geometry, count distribution and 250,000 trial rows. The original paper extraction is optional.
 
-The last command requires XeLaTeX, Cambria and Calibri. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
+The last command requires XeLaTeX with Latin Modern and Computer Modern. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
 
 AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
 

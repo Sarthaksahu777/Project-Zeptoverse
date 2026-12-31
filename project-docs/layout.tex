@@ -1,34 +1,62 @@
-\documentclass[11pt,a4paper]{article}
-\usepackage[left=25mm,right=25mm,top=24mm,bottom=23mm,headheight=15pt,headsep=9mm]{geometry}
-\usepackage{fontspec,amsmath,amssymb,graphicx,booktabs,xcolor,hyperref}
-\setmainfont{Cambria}
-\setsansfont{Calibri}
-\definecolor{navy}{HTML}{123956}
-\definecolor{sea}{HTML}{126576}
-\hypersetup{colorlinks,linkcolor=sea,citecolor=sea,urlcolor=sea,pdfauthor={Sarthak Sahu}}
-\setlength{\parindent}{1.25em}
-\setlength{\parskip}{2.5pt}
-\setlength{\emergencystretch}{2em}
-\renewcommand{\arraystretch}{1.15}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=1.04in,bottom=1.01in,headheight=14pt,headsep=19pt,footskip=32pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor,hyperref}
+% XeLaTeX's Latin Modern text and traditional Computer Modern mathematics.
+\definecolor{linkblue}{HTML}{165DB9}
+\hypersetup{colorlinks,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+  pdfauthor={Sarthak Sahu},pdfsubject={Independent research preprint},bookmarksnumbered}
+\urlstyle{same}
+\setlength{\parindent}{1.5em}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\parskip}{0pt}
+\renewcommand{\arraystretch}{1.17}
 \raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
 \makeatletter
-\def\ps@paper{\def\@oddhead{\sffamily\small\color{navy}\shortname\hfil}\def\@oddfoot{\sffamily\small\color{navy}Sarthak Sahu\hfil Independent research\quad / \quad\thepage}}
+\def\ps@paper{%
+  \def\@oddhead{\small\itshape\shortname\hfil}%
+  \def\@oddfoot{\hfil\small\thepage\hfil}}
 \pagestyle{paper}
-\renewcommand\section{\@startsection{section}{1}{0pt}{-10pt}{4pt}{\large\bfseries\sffamily\color{navy}}}
-\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-7pt}{3pt}{\normalsize\bfseries\sffamily\color{sea}}}
+\renewcommand\section{\@startsection{section}{1}{0pt}{-16pt}{8pt}{\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-12pt}{5pt}{\normalsize\bfseries}}
 \makeatother
-\newcommand{\opening}[3]{\def\shortname{#1}\hypersetup{pdftitle={#1}}\noindent\textcolor{sea}{\rule{\linewidth}{1.2pt}}\par\vspace{6pt}
-{\raggedright\color{navy}\fontsize{22}{25}\selectfont\bfseries #2\par}\vspace{7pt}
-\noindent{\large Sarthak Sahu}\quad{\sffamily\color{sea}Independent researcher}\par\vspace{9pt}
-{\small\noindent\textbf{\sffamily\color{navy}ABSTRACT}\quad #3\par}\vspace{5pt}
-\noindent\textcolor{navy}{\rule{\linewidth}{.4pt}}\par}
-\newcommand{\plot}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{../../figures/#1.pdf}\refstepcounter{figure}\label{fig:#1}\par\smallskip\raggedright\small\textbf{\color{navy}Figure \thefigure.} #2\end{minipage}\par\medskip}
-\newcommand{\tab}[3]{\par\medskip\noindent\begin{minipage}{\linewidth}\small\refstepcounter{table}\textbf{\color{navy}Table \thetable.} #1\par\smallskip\centering\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}#2@{}}\toprule #3\\\bottomrule\end{tabular*}\end{minipage}\par\medskip}
-\newcommand{\closing}[1]{\section*{Data and code availability}
-#1 Python code, supplementary data and reproduction instructions are available at\par
-\noindent\url{https://github.com/Sarthaksahu777/Project-Zeptoverse}\par
-\noindent External inputs retain their original licensing and access conditions.
-\section*{Author contribution and AI assistance}
+\newcommand{\opening}[3]{%
+  \def\shortname{#1}\hypersetup{pdftitle={#2}}\thispagestyle{empty}
+  \begin{center}
+    \begin{minipage}{.96\linewidth}
+      \centering\LARGE\bfseries #2\par
+    \end{minipage}\par
+    \vspace{19pt}
+    {\large Sarthak Sahu\par}
+    \vspace{9pt}
+    {\small\itshape Independent researcher\par}
+  \end{center}
+  \vspace{26pt}
+  \begin{abstract}#3\end{abstract}
+  \vspace{30pt}
+  \tableofcontents
+  \clearpage}
+\newcommand{\plot}[2]{%
+  \par\addvspace{10pt}\noindent\begin{minipage}{\linewidth}
+  \centering\includegraphics[width=\linewidth]{../../figures/#1.pdf}\par
+  \refstepcounter{figure}\label{fig:#1}\vspace{5pt}
+  \small\noindent\textbf{Figure \thefigure.}\enspace #2\par
+  \end{minipage}\par\addvspace{10pt}}
+\newcommand{\tab}[3]{%
+  \par\addvspace{10pt}\noindent\begin{minipage}{\linewidth}
+  \small\refstepcounter{table}\label{tab:\thetable}
+  \noindent\textbf{Table \thetable.}\enspace #1\par\vspace{6pt}
+  \centering\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#2@{}}
+  \toprule #3\\\bottomrule\end{tabular*}\end{minipage}\par\addvspace{10pt}}
+\newcommand{\closing}[1]{%
+  \par\addvspace{13pt}\begingroup\small
+  \noindent\textbf{Data and code availability.}\quad #1 Python code, supplementary data and reproduction instructions are available at
+  \url{https://github.com/Sarthaksahu777/Project-Zeptoverse}. External inputs retain their original licensing and access conditions.
+  \par\addvspace{9pt}
+  \noindent\textbf{Author contribution and AI assistance.}\quad
 Sarthak Sahu directed the investigation and is responsible for its interpretation and verification. AI tools assisted with literature searches, hypothesis development, mathematical derivations and alternative models, Python implementation and debugging, simulations, data analysis and the assessment of limitations. They also assisted with research records, figures, supplementary material, drafting, editing and \LaTeX{} preparation. Computational checks are described above. Independent scientific review remains pending.
+\par
+\endgroup\phantomsection\addcontentsline{toc}{section}{References}
 \input{references.tex}}
 \begin{document}

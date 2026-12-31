@@ -1,5 +1,5 @@
 \input{../../../../project-docs/layout.tex}
-\opening{Rare kaon decays}{Selecting and testing amplitude solutions in charged and neutral rare kaon decays}{A charged kaon rate can admit two real amplitudes with different predictions for the neutral decay. An approximate profile likelihood for 21 NA62 categories gives a charged branching fraction of $9.58\times10^{-11}$. A universal real multiplier then predicts neutral branching fractions of $3.27$ or $9.67$ in the same units. At the proposed KOTO II exposure a count rule has 2.09\% mean error for equally likely branches. In a separate simulation with fixed inputs, an intermediate neutral rate of 5.9 leads to rejection of both branches in only 22.62\% of trials. Fourfold charged exposure raises this fraction to 70.64\%. Neither forecast identifies the flavour or phase structure of a general amplitude.}
+\opening{Rare kaon decays}{Selecting and testing amplitude solutions in~charged~and~neutral rare kaon decays}{A charged kaon rate can admit two real amplitudes with different predictions for the neutral decay. An approximate profile likelihood for 21 NA62 categories gives a charged branching fraction of $9.58\times10^{-11}$. A universal real multiplier then predicts neutral branching fractions of $3.27$ or $9.67$ in the same units. At the proposed KOTO II exposure a count rule has 2.09\% mean error for equally likely branches. In a separate simulation with fixed inputs, an intermediate neutral rate of 5.9 leads to rejection of both branches in only 22.62\% of trials. Fourfold charged exposure raises this fraction to 70.64\%. Neither forecast identifies the flavour or phase structure of a general amplitude.}
 \section{The information in a charged rate}
 Charm interference makes the two signs of a top contribution physically inequivalent. The recent NA62 update~\cite{r1,r2} therefore changes the neutral rates that would distinguish them. We examine two decisions. A classifier must pick one of two allowed solutions. A test of the model must allow both solutions to fail, even after the charged rate has been refitted.
 
@@ -15,7 +15,6 @@ Summing the minimized costs and subtracting the overall minimum gives $D_c(x)$. 
 2023--2024&7.173&5.085&9.495\\
 Combined&9.580&7.795&11.494}
 The central value shifts to 9.738 with symmetric background errors and 9.930 with fixed expectations. An explicit fit with 42 nuisance shifts agrees with analytic profiling within $2\times10^{-12}$ in deviance at the three checked points. This checks the minimization within our model. Missing correlations remain an experimental limitation.
-\newpage
 \section{Two solutions and the continuum between them}
 Following the amplitude convention of Ref.~\cite{r5}, take effectively massless neutrinos, a common real charm amplitude and the SM left-handed spectrum. To leading direct CP order, with equal averaging over three orthogonal flavours,
 \begin{equation}
@@ -26,27 +25,28 @@ We use $c=-0.392759$, $z=-0.823114+0.346969i$ and fix $k=8.09/|c+z|^2$, $H=2.58/
  t_\pm=\frac{-b\pm\sqrt{b^2+a(x-h)}}a,\qquad y_\pm=2.58t_\pm^2 .
 \end{equation}
 At $x=9.5803$ the roots are $+1.1257$ and $-1.9361$, giving $y=3.2695$ and $9.6706$. A strictly linear expansion around the SM would exclude the sign reversal by construction.
-\plot{branches}{The charged interval intersects both real branches. Real flavour dependence fills the intervening region. The count distributions on the right incorporate the design and input spreads of Section 3.}
+\newpage
+\begingroup\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\plot{branches}{The charged interval intersects both real branches. Real flavour dependence fills the intervening region. The count distributions on the right incorporate the design and input spreads of Section~\ref{sec:third}.}
 \subsection{Why even exact rates leave a degeneracy}
 For real flavour-dependent multipliers, $s_2=\langle t^2\rangle=y/2.58$ and $m=\langle t\rangle=(x-h-as_2)/(2b)$. Nonnegative variance gives the interval between the two neutral solutions. Every point is attained by $(m+g,m+g,m-2g)$ with $g^2=(s_2-m^2)/2$.
 
 A common complex multiplier instead allows the phase of $c+zt$ to vary freely, giving $0\le y\le Hx/k$. This normalization-dependent edge has a different derivation from the Grossman--Nir bound~\cite{r7}. An interior pair therefore cannot distinguish real flavour variation from a common complex phase. Flavour-dependent charm also changes the interference term. Different invisible spectra would require new efficiencies.
-\subsection{Input variation}
-In the order $\lambda,|V_{cb}|,\bar\rho,\bar\eta,X_t,P_c^{\rm ref},\Delta P$, the central inputs are\par\noindent $(0.2251,0.04137,0.144,0.343,1.48,0.3604,0.04)$ with standard deviations\par\noindent $(0.0008,0.00081,0.016,0.012,0.01,0.0087,0.02)$. Both rate factors scale as $(\lambda/0.2251)^8$. A common rescaling of $z$ by a positive number is absorbed by the inverse rescaling of $t$ at fixed $x$. Its phase remains consequential.
-\newpage
-\section{Choosing a branch with neutral counts}
+\section{Choosing a branch with neutral counts}\label{sec:third}
 For the 2021 KOTO zero-count sample~\cite{r3}, common fixed background cancels in the likelihood ratio. With single-event sensitivity 93.3 in $y$ units, the high-to-low ratio is $\exp[-(9.671-3.269)/93.3]=0.934$. The KOTO II proposal~\cite{r4}, Table 8, instead uses 0.085. At exposure fraction $f$ we model the count as Poisson with mean
 \begin{equation}
  \lambda=f(40B+yE/0.085).
 \end{equation}
 The independent unit-mean lognormal factors $B,E$ have relative standard deviations $2.7/40$ and $0.4/35.3$. Treating design errors as rate spreads is an assumption. The central signal counts at full exposure are 38.46 and 113.77.
 
-We sample $x$ with weight $\exp[-D_c(x)/2]$ on a uniform grid from 0.5 to 35. This prescription uses a profile likelihood as a sensitivity distribution. Seven independent Gaussian shifts vary the CKM parameters, top function, charm coefficient and long-distance contribution. Both branches share the draws. Section 2.2 specifies their scales.
+We sample $x$ with weight $\exp[-D_c(x)/2]$ on a uniform grid from 0.5 to 35. This prescription uses a profile likelihood as a sensitivity distribution. Seven independent Gaussian shifts vary the CKM parameters, top function, charm coefficient and long-distance contribution. Both branches share the draws. Appendix~\ref{app:inputs} specifies their scales.
+\begingroup\renewcommand{\arraystretch}{1.00}
 \tab{Equal-loss classification with equal branch weights. Counts through the cut select the lower branch. Errors are conditional on the indicated truth.}{rrrrr}{Exposure&Cut&Low truth&High truth&Mean\\\midrule
 10\%&11&12.56\%&18.04\%&15.30\%\\
 25\%&28&6.04\%&8.85\%&7.44\%\\
 50\%&56&3.24\%&4.50\%&3.87\%\\
 100\%&111&2.03\%&2.15\%&2.09\%}
+\newpage
 We minimize the empirical average error over count cuts using 400,000 draws (seed 1729). At cut 111 this gives 2.07725\%. Averaging exact conditional Poisson tails over the same means gives 2.08688\%. Fixing theory and rate factors reduces the latter to 1.58\%. Increasing background and efficiency spreads to 20\% and 10\% raises it to 3.89\%. Substituting the SM anchors of Ref.~\cite{r9} moves the central predictions to 3.52 and 10.84.
 \section{Testing the union of both branches}
 For a distinct ensemble we generate charged category counts with means $e(xs/8.4+b)$ at $x=9.5803$ and exposure $e=1,4$. The neutral mean is $40+y/0.085$. Theory and auxiliary inputs stay fixed. For each branch we minimize the joint deviance along its curve in steps of 0.04 in $x$, relative to free nonnegative rates. Both branches fail when the smaller deviance exceeds 3.84146. This is a nominal reference cutoff. Endpoint rejection rates check its behaviour at two points only.
@@ -54,10 +54,20 @@ For a distinct ensemble we generate charged category counts with means $e(xs/8.4
 The simulation uses 25,000 trials for each of five truths at two exposures (250,000 rows, seed 9262). Reusing charged counts across neutral truths correlates the estimates. At $y=5.9$ the binomial simulation errors are about 0.26 and 0.29 percentage points.
 \tab{Percentage of simulated experiments rejecting both solutions. The first and last rows are on the null curves. Neutral exposure is fixed.}{lrr}{True $y$&Baseline charged&Fourfold charged\\\midrule
 3.269&3.80&5.06\\5.0&14.86&46.65\\5.9&22.62&70.64\\6.5&23.46&68.82\\9.671&4.77&5.15}
+
+\plot{tests}{Left, expected-data profiles under different input assumptions. Right, rejection frequencies with fixed inputs. A narrow region above the nominal threshold need not imply high rejection probability under repetition.}
+\endgroup\endgroup
 \newpage
-\setlength{\parskip}{0pt}\setlength{\belowdisplayskip}{4pt}
-\vspace*{-6pt}\plot{tests}{Left, expected-data profiles under different input assumptions. Right, rejection frequencies with fixed inputs. A narrow region above the nominal threshold need not imply high rejection probability under repetition.}
 \section{Conclusion}
 More charged data restrict how far either branch can move toward an intermediate neutral rate. The gain depends on signal and background scaling. Comparing designs requires joint nuisance constraints and size calibration along both curves. Rejecting both still leaves several physical explanations.
+\appendix
+\section{Variation of the amplitude inputs}\label{app:inputs}
+In the order $\lambda,|V_{cb}|,\bar\rho,\bar\eta,X_t,P_c^{\rm ref},\Delta P$, the central inputs are
+\begin{center}
+$(0.2251,0.04137,0.144,0.343,1.48,0.3604,0.04)$\par\smallskip
+with standard deviations\par\smallskip
+$(0.0008,0.00081,0.016,0.012,0.01,0.0087,0.02)$.
+\end{center}
+Both rate factors scale as $(\lambda/0.2251)^8$. A common rescaling of $z$ by a positive number is absorbed by the inverse rescaling of $t$ at fixed $x$. Its phase remains consequential.
 \closing{The NA62 inputs~\cite{r1,r2} and both trial deviances are included.}
 \end{document}
