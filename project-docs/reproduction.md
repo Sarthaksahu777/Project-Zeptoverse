@@ -18,11 +18,16 @@ $python = ".\.venv\Scripts\python.exe"
 & $python tools/verify_integration.py
 & $python tools/check_results.py
 & $python tools/audit_belle.py
+& $python tools/audit_kaons.py
+& $python tools/audit_edm.py
+& $python tools/verify_packages.py
 & $python tools/figures.py replay-plots
 & $python tools/replay.py replay-local
 ```
 
-The plot command reads the checked-in products and writes eight PDF and PNG pairs to study subdirectories. The default replay copies sources to scratch space, recomputes the five molecular calculations, fits the included NA62 category table, regenerates the trials, checks Belle truth weights by quadrature and rebuilds plots from retained products. The [audit](stage1.md) distinguishes regenerated quantities from archive-only checks. A successful replay ends with **Replay passed**. Check the skip messages to identify its scope.
+The [review packages](../review-packages/README.md) are standalone snapshots. The package check validates their internal manifests and compares papers, source files, printed figures, study scripts and data to this checkout. The kaon and EDM audits independently evaluate selected quantities on retained inputs. The two replay commands regenerate the underlying calculations within the scope described below.
+
+The plot command reads the checked-in products and writes eight PDF and PNG pairs to study subdirectories. The default replay copies sources to scratch space, recomputes the five molecular calculations, fits the included NA62 category table, regenerates the trials, checks Belle truth weights by quadrature and rebuilds plots from retained products. The [audit](technical-audit.md) distinguishes regenerated quantities from archive-only checks. A successful replay ends with **Replay passed**. Check the skip messages to identify its scope.
 
 ## Additional inputs
 

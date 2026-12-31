@@ -14,6 +14,10 @@ A separate simulation of **250,000 trials** asks how often both solutions fail. 
 
 *The two branches predict different neutral rates and overlapping count distributions at design exposure.*
 
+## Review materials
+
+[Reviewer ZIP](../../review-packages/02-kaons-review.zip) · [Numerical audit](supplementary/audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Separate Phase II extension](../../phase-ii/K/Report.md)
+
 ## Method, evidence and limits
 
 The [first NA62 sample](https://arxiv.org/abs/2412.12015) and [update](https://arxiv.org/abs/2607.16413) supply 21 disjoint categories. We profile independent yield penalties, solve the charged quadratic and simulate the [proposed neutral exposure](https://arxiv.org/abs/2501.14827). Tables 1–3 cover the charged fit, equal-loss decisions and rejection of both curves. Figure 2 contrasts expected profiles with trial frequencies.
@@ -28,6 +32,7 @@ From the repository root in PowerShell with Python 3.14.5, follow the [environme
 
     & $py tools/verify_integration.py
     & $py tools/check_results.py
+    & $py tools/audit_kaons.py
     & $py tools/replay.py replay-public
     & $py tools/build_preprints.py replay-preprints
 
@@ -41,4 +46,4 @@ See the [cross-study numerical audit](../../project-docs/technical-audit.md) for
 
 ## Citation and history
 
-Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Original paper](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)
+Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Historical first draft](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)

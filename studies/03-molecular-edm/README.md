@@ -14,6 +14,10 @@ Allowing independent scalar couplings removes the two-molecule bound. With nomin
 
 *Worst conditional uncertainty and required BaF precision as independent neutron-response variation increases.*
 
+## Review materials
+
+[Reviewer ZIP](../../review-packages/03-edm-review.zip) · [Numerical audit](supplementary/audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Separate Phase II extension](../../phase-ii/D/Report.md)
+
 ## Method, evidence and limits
 
 [HfF⁺](https://arxiv.org/abs/2212.11841) and [ThO](https://doi.org/10.1038/s41586-018-0599-8) constrain combinations of sources. Table 1 uses [response ratios from Eq. B8](https://arxiv.org/abs/2510.14933). Inverse weights propagate errors. A determinant test locates rank loss, and corner optimization gives Table 2. Figure 1 compares the two source models.
@@ -28,6 +32,7 @@ From the repository root in PowerShell with Python 3.14.5, follow the [environme
 
     & $py tools/verify_integration.py
     & $py tools/check_results.py
+    & $py tools/audit_edm.py
     & $py tools/replay.py replay-public
     & $py tools/build_preprints.py replay-preprints
 
@@ -41,4 +46,4 @@ See the [cross-study numerical audit](../../project-docs/technical-audit.md) for
 
 ## Citation and history
 
-Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Original paper](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)
+Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Historical first draft](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)

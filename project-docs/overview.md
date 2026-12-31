@@ -5,7 +5,7 @@ Start with the [three preprints](../README.md#preprints). Each study keeps these
 | Path within study | Scope |
 |---|---|
 | manuscript/preprint | Current Phase I technical review edition |
-| manuscript/main.tex and main.pdf | Original Phase I account |
+| manuscript/main.tex and main.pdf | Historical Phase I account |
 | manuscript/v2 | Historical combination of Phase I and Phase II |
 | supplementary | Numerical provenance and methods |
 | src, data, figures, validation | Analysis, derived products, plots, logs |

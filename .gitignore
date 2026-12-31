@@ -15,3 +15,12 @@ replay-*/
 **/manuscript/**/main.toc
 **/manuscript/**/main.log
 .pytest_cache/
+
+# Local TeX and Python scratch files. Keep scientific logs tracked.
+*.synctex.gz(busy)
+*.run.xml
+*.bcf
+*.nav
+*.snm
+.venv-*/
+.ipynb_checkpoints/

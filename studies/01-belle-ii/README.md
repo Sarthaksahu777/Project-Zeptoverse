@@ -14,11 +14,15 @@ Two synthetic event allocations preserve nominal yields, counts and row variance
 
 *Inclusive-tag cell counts and inferred event equivalents (left). High-mass limit variation depends on the simulation model (right).*
 
+## Review materials
+
+[Reviewer ZIP](../../review-packages/01-belle-review.zip) · [Numerical audit](../../project-docs/technical-audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Separate Phase II extension](../../phase-ii/B/Report.md)
+
 ## Method, evidence and limits
 
 The [Belle II likelihood](https://arxiv.org/abs/2507.12393) provides a detector map. Section III.B of the [external search](https://arxiv.org/abs/2602.09666) motivates evaluating the weight bound at the [reported mode parameters](supplementary/preprint.md). The calculation integrates a positive-mass-squared line shape and folds it with nominal cell fractions. Tables 1 and 2 compare maxima and feasible variance allocations. Figures 2 and 3 distinguish a mass scan from fixed-mass calibration.
 
-The replay checks mode scores, shared budgets, four variances and twelve approximate limits. The original chains and global scan fits require historical inputs. Event-level second moments and the actual production bounds remain unresolved.
+The optional archive replay checks mode scores, shared budgets, four variances and twelve approximate limits. The original chains and global scan fits require historical inputs. Event-level second moments and the actual production bounds remain unresolved.
 
 [Analysis](src/) · [Derived data](data/) · [Figures](figures/) · [Validation](validation/) · [Literature](literature/) · [Original evidence index](supplementary/README.md)
 
@@ -42,4 +46,4 @@ See the [cross-study numerical audit](../../project-docs/technical-audit.md) for
 
 ## Citation and history
 
-Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Original paper](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)
+Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Historical first draft](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)

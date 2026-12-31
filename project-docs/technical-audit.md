@@ -10,7 +10,9 @@ Independent scientific review remains pending. Here an independent calculation m
 | Rare kaon decays | 21-category fit, branch rule, 250,000 trials and Phase II design tables | Same replay with archived text and with two hash-matched NA62 PDFs | Forecast exposures, theory, calibration scenarios and target choice |
 | Molecular EDM | Five Phase I scripts and Phase II response and nuclear tables | Direct matrix inversion and explicit rank-loss witnesses | Coupling basis, molecular responses, nuclear model and measurement covariance |
 
-Follow the [reproduction guide](reproduction.md). The public route uses [result checks](../tools/check_results.py), [quadrature and allocation checks](../tools/audit_belle.py), [study replay](../tools/replay.py) and [follow-up replay](../phase-ii/replay.py). Run the archive variant separately. Five archive inventories covering 643 files matched their unpacked and ZIP copies. Both regenerated inventory CSVs matched the preserved indexes byte for byte.
+For the separate implementations and detailed checks, see the [kaon audit](../studies/02-rare-kaon-decays/supplementary/audit.md), [molecular audit](../studies/03-molecular-edm/supplementary/audit.md) and [reviewer packages](../review-packages/README.md).
+
+Follow the [reproduction guide](reproduction.md). The public route uses [kaon checks](../tools/audit_kaons.py), [EDM checks](../tools/audit_edm.py), [result checks](../tools/check_results.py), [quadrature and allocation checks](../tools/audit_belle.py), [study replay](../tools/replay.py) and [follow-up replay](../phase-ii/replay.py). Run the archive variant separately. Five archive inventories covering 643 files matched their unpacked and ZIP copies. Both regenerated inventory CSVs matched the preserved indexes byte for byte.
 
 ## Belle II
 
