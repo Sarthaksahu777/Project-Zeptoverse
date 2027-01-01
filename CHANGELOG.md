@@ -1,5 +1,9 @@
 # Changelog
 
+## Final public research edition
+
+The three current manuscripts share presentation and review documentation. Superseded drafts and technical build records are indexed at their immutable Git revision. Current technical supplements have dedicated paths. Study calculations and numerical outputs retain their verified versions.
+
 ## Three-study technical review edition · 31 December 2026
 
 - Preserve the three Phase I review manuscripts and separate Phase II extensions. Clarify the Belle II weight comparison, synthetic variance assumptions and scaled score diagnostic.

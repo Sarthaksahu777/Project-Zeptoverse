@@ -12,7 +12,7 @@ The crossover uses nominal responses and independent errors. The rank threshold 
 
 Historical section numbers in the evidence table refer to the Phase I manuscript.
 
-[Historical Phase I manuscript](../manuscript/main.pdf) · [Source](../src/) · [Tables and arrays](../data/) · [Validation](../validation/) · [Plot generator](../src/plots.py)
+[Historical Phase I manuscript](https://github.com/Sarthaksahu777/Project-Zeptoverse/blob/9fd2805ea0393ea20bdac3a9dc4ca4c046d2ebe5/studies/03-molecular-edm/manuscript/main.pdf) · [Source](../src/) · [Tables and arrays](../data/) · [Validation](../validation/) · [Plot generator](../src/plots.py)
 
 | Paper section | Evidence | Interpretation |
 |---|---|---|
@@ -27,7 +27,7 @@ Historical section numbers in the evidence table refer to the Phase I manuscript
 
 H, T and B in skin.csv are fractional overlap shifts for Hf, Th and Ba. The grid is in fm. SD and crossover columns in both CSVs use U. The BaF design points are prospective. The demonstration is separate. prior-units records are historical diagnostics.
 
-Figure captions are in [main.tex](../manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
+Figure captions are in [main.tex](https://github.com/Sarthaksahu777/Project-Zeptoverse/blob/9fd2805ea0393ea20bdac3a9dc4ca4c046d2ebe5/studies/03-molecular-edm/manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
 
 The [numerical index](numerical-index.csv) links manuscript lines to the original Report.md and relevant logs by section. Numeric tokens include citation identifiers and equation indices. The index tracks transcription. See the replay guide for the scope of numerical testing.
 

@@ -65,4 +65,4 @@ The manuscript integrates nucleon-EDM matching, four-system estimation, bounded 
 
 [Current review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Standalone reviewer package](../../review-packages/03-edm-review.zip)
 
-Cite the paper title, author and exact Git revision. The [version guide](../../project-docs/overview.md) labels the [original manuscript](manuscript/main.pdf) and [combined historical draft](manuscript/v2/main.pdf).
+Cite the paper title, author and exact Git revision. See the [historical editions](../../history/README.md) for earlier drafts and sources.

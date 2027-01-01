@@ -6,7 +6,7 @@
 
 The integrated branch preserves Phase I history and the byte-verified Phase II package. It includes a redesigned README with three selected scientific plots, three study guides, versioned review papers, separate integrated supplements, a Belle covariance supplement and a rare-kaon testing draft. Contribution guidance, provisional citation metadata, provenance, a rights notice and a prior-art assessment provide the project context.
 
-The five manuscript sources and PDFs are under studies/01-belle-ii/manuscript/v2, studies/02-rare-kaon-decays/manuscript/v2, studies/03-molecular-edm/manuscript/v2, studies/01-belle-ii/manuscript/covariance-supplement and studies/02-rare-kaon-decays/manuscript/power-methods. Original papers remain in the parent manuscript directories.
+The five manuscript sources and PDFs in the [historical snapshot](https://github.com/Sarthaksahu777/Project-Zeptoverse/tree/9fd2805ea0393ea20bdac3a9dc4ca4c046d2ebe5) are under studies/01-belle-ii/manuscript/v2, studies/02-rare-kaon-decays/manuscript/v2, studies/03-molecular-edm/manuscript/v2, studies/01-belle-ii/manuscript/covariance-supplement and studies/02-rare-kaon-decays/manuscript/power-methods. Original papers remain in the parent manuscript directories.
 
 ## Verification and integrity
 

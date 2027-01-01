@@ -1,42 +1,22 @@
-﻿# Project Zeptoverse
+# Project Zeptoverse
 
 **Sarthak Sahu** · Independent researcher
 
 Public research contact [sar2tech@gmail.com](mailto:sar2tech@gmail.com).
 
-How much can a measurement tell us when several physical models predict the same observable? These three independent studies examine what survives detector averaging, how rare decays can distinguish amplitude solutions, and when molecular measurements can isolate an electron electric dipole moment.
-
-**Independent scientific review remains pending.** These are computational studies of published measurements, model assumptions and prospective experiments. The papers report no new experimental data.
-
-[Preprints](#preprints) · [Reproduce](#reproduce) · [Numerical audit](project-docs/technical-audit.md) · [Review packages](review-packages/README.md) · [Repository map](project-docs/repository-structure.md)
+Three computational studies of what published measurements and prospective experiments can distinguish when different physical models predict the same observable. **Independent scientific review remains pending.**
 
 ## Preprints
 
-| Investigation | Canonical manuscript | Inspect the analysis | Download for review |
+| Study | Research question | Current manuscript | Study materials |
 |---|---|---|---|
-| Belle II | [PDF](studies/01-belle-ii/manuscript/preprint/main.pdf) · [LaTeX](studies/01-belle-ii/manuscript/preprint/main.tex) | [Study guide](studies/01-belle-ii/README.md) · [Code](studies/01-belle-ii/src/) | [Belle II ZIP](review-packages/01-belle-review.zip) |
-| Rare kaon decays | [PDF](studies/02-rare-kaon-decays/manuscript/preprint/main.pdf) · [LaTeX](studies/02-rare-kaon-decays/manuscript/preprint/main.tex) | [Study guide](studies/02-rare-kaon-decays/README.md) · [Code](studies/02-rare-kaon-decays/src/) | [Kaon ZIP](review-packages/02-kaons-review.zip) |
-| Molecular EDMs | [PDF](studies/03-molecular-edm/manuscript/preprint/main.pdf) · [LaTeX](studies/03-molecular-edm/manuscript/preprint/main.tex) | [Study guide](studies/03-molecular-edm/README.md) · [Code](studies/03-molecular-edm/src/) | [EDM ZIP](review-packages/03-edm-review.zip) |
+| Belle II | What do truth weights and aggregate simulation data imply for an invisible-decay reinterpretation? | [PDF](studies/01-belle-ii/manuscript/preprint/main.pdf) · [LaTeX](studies/01-belle-ii/manuscript/preprint/) | [Study overview](studies/01-belle-ii/README.md) · [Reviewer ZIP](review-packages/01-belle-review.zip) |
+| Rare Kaon Decays | When can neutral counts select an amplitude solution or reject both real branches? | [PDF](studies/02-rare-kaon-decays/manuscript/preprint/main.pdf) · [LaTeX](studies/02-rare-kaon-decays/manuscript/preprint/) | [Study overview](studies/02-rare-kaon-decays/README.md) · [Reviewer ZIP](review-packages/02-kaons-review.zip) |
+| Molecular EDM | When can molecular measurements isolate the electron EDM as the assumed response model changes? | [PDF](studies/03-molecular-edm/manuscript/preprint/main.pdf) · [LaTeX](studies/03-molecular-edm/manuscript/preprint/) | [Study overview](studies/03-molecular-edm/README.md) · [Reviewer ZIP](review-packages/03-edm-review.zip) |
 
-The Belle II review edition presents the Phase I investigation. The kaon and molecular EDM review editions integrate selected Phase II results. The [Phase II reports](phase-ii/README.md) provide the full methods, scenarios and supporting calculations. The [version guide](project-docs/overview.md) identifies earlier drafts and technical supplements.
+Each study overview links calculations, assumptions, validation and focused questions for specialists. The [Phase II reports](phase-ii/README.md) document the follow-up work, including results integrated into the Kaon and EDM papers. The [historical archive](history/README.md) links superseded manuscripts and source at their preserved Git revision.
 
-### Belle II · Truth weights and simulation uncertainty
-
-An external reinterpretation of an invisible-decay measurement states that all truth weights are below five. Integrating its resonance model over the released bins at two archived posterior modes gives maxima of **44.6446 at Γ = 0.1 GeV** and **12.7718 at Γ = 0.5 GeV**. The largest reconstructed ratios are 7.5163 and 7.5541.
-
-Two synthetic allocations preserve cell yields, counts and nominal row variance budgets. At narrow width their variance sums are 5.80 and 2335.47 in squared yield units. The examples show why aggregate information may leave the reweighted uncertainty undetermined. The discrepancy in the stated bound alone establishes neither fitted-yield bias nor a change in Belle II’s conclusions. [Assumptions and limits](studies/01-belle-ii/supplementary/limits.md)
-
-### Rare kaons · Selecting a solution and testing the model
-
-An approximate profile of 21 NA62 categories gives a charged branching fraction of 9.58 × 10⁻¹¹. A common real amplitude multiplier gives two neutral predictions, 3.27 and 9.67 in the same units. At the proposed KOTO II exposure, a count rule has **2.09% mean classification error** for equally weighted branches.
-
-A separate simulation asks how often the data would reject both branches. At a hypothetical neutral branching fraction of 5.9 × 10⁻¹¹, the rejection probability rises from 22.62% to 70.64% with fourfold charged exposure. This forecast holds theory and auxiliary inputs fixed. The [kaon audit](studies/02-rare-kaon-decays/supplementary/audit.md) also examines alternative amplitudes and the separate Phase II test design.
-
-### Molecular EDMs · Identifying an electron dipole
-
-With a common scalar coupling, HfF⁺ and ThO give an electron dipole estimate of **−9.96 ± 8.21 U**, where U = 10⁻³⁰ e cm. Independent proton and neutron scalar couplings leave the electron value unconstrained by this pair. At nominal response, a prospective BaF uncertainty of 3.0675 U restores the restricted model’s numerical precision with a third measurement.
-
-A smooth finite-nucleus model shifts the crossover to 3.088 U. Within specified coefficient intervals, a different pattern of neutron-response changes can erase identifiability at 1.26846%. This threshold describes mathematical sensitivity. The [EDM audit](studies/03-molecular-edm/supplementary/audit.md) distinguishes these calculations from the Phase II nucleon-dipole and experimental-design scenarios.
+[Reproduction guide](project-docs/reproduction.md) · [Numerical audit](project-docs/technical-audit.md) · [Review package guide](review-packages/README.md) · [Repository map](project-docs/repository-structure.md)
 
 ## Reproduce
 

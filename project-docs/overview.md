@@ -1,13 +1,5 @@
 # Reading the research record
 
-Start with the [three preprints](../README.md#preprints). Each study keeps these versions separate.
+The [three current review editions](../README.md#preprints) live under each study's manuscript/preprint directory. The [historical archive](../history/README.md) lists original Phase I manuscripts, earlier combined Phase I and Phase II drafts, and retained build records with their exact Git revision and checksums.
 
-| Path within study | Scope |
-|---|---|
-| manuscript/preprint | Current specialist-review edition |
-| manuscript/main.tex and main.pdf | Historical Phase I account |
-| manuscript/v2 | Historical combination of Phase I and Phase II |
-| supplementary | Numerical provenance and methods |
-| src, data, figures, validation | Analysis, derived products, plots, logs |
-
-The Belle covariance and kaon power manuscripts develop separate follow-up methods. [Phase II](../phase-ii/README.md) preserves their computational context. The kaon and EDM editions integrate selected Phase II findings. The full follow-up calculations and the Belle II follow-up remain linked as supporting material. [Scientific status](scientific-status.md)
+The [Belle II covariance supplement](../studies/01-belle-ii/supplementary/covariance-supplement/main.pdf) and [Rare Kaon power methods supplement](../studies/02-rare-kaon-decays/supplementary/power-methods/main.pdf) document specific methods. The [Phase II reports](../phase-ii/README.md) retain the full follow-up analyses. See the [scientific status](scientific-status.md) for the scope of the findings and pending review.

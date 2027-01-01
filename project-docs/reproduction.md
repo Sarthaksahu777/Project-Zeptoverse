@@ -53,6 +53,8 @@ Log comparisons use relative tolerance 1e-5 and absolute tolerance 1e-7 for kaon
 
 ## Compile the historical Phase I drafts
 
+Use the exact revision in the [historical archive](../history/README.md) in a separate detached checkout before running the historical commands.
+
 The tested setup uses MiKTeX 25.12, XeLaTeX, Cambria and Calibri. Packages are listed in each main.tex preamble. The adjacent figures directory is required. These commands replace local compiled PDFs. Use a scratch checkout to retain the recorded PDF hashes.
 
 ```powershell
@@ -68,6 +70,8 @@ foreach ($folder in Get-ChildItem studies/*/manuscript -Directory) {
 PDF metadata can vary between builds. The [snapshot manifest](../SHA256SUMS.txt) covers the distributed bytes, excluding itself. Keep the checkout's original line endings when checking hashes.
 
 ## Phase II numerical studies and historical manuscript drafts
+
+Obtain the historical drafts from the [archive](../history/README.md) before rebuilding them. The public Phase II calculations run from the current checkout.
 
 Run from the repository root. Use a fresh destination.
 

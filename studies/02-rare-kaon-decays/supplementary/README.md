@@ -12,7 +12,7 @@ Classification gives equal branch weights and losses. The union trials fix theor
 
 Historical section numbers in the evidence table refer to the Phase I manuscript.
 
-[Historical Phase I manuscript](../manuscript/main.pdf) · [Source](../src/) · [Tables and arrays](../data/) · [Validation](../validation/) · [Plot generator](../src/plots.py)
+[Historical Phase I manuscript](https://github.com/Sarthaksahu777/Project-Zeptoverse/blob/9fd2805ea0393ea20bdac3a9dc4ca4c046d2ebe5/studies/02-rare-kaon-decays/manuscript/main.pdf) · [Source](../src/) · [Tables and arrays](../data/) · [Validation](../validation/) · [Plot generator](../src/plots.py)
 
 | Paper section | Evidence | Interpretation |
 |---|---|---|
@@ -27,13 +27,17 @@ Historical section numbers in the evidence table refer to the Phase I manuscript
 
 Historical first.log and initial.txt document an earlier implementation. Use fit.log and the current source for inference. The category likelihood omits unavailable event and nuisance correlations.
 
-Figure captions are in [main.tex](../manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
+Figure captions are in [main.tex](https://github.com/Sarthaksahu777/Project-Zeptoverse/blob/9fd2805ea0393ea20bdac3a9dc4ca4c046d2ebe5/studies/02-rare-kaon-decays/manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
 
 The [numerical index](numerical-index.csv) links manuscript lines to the original Report.md and relevant logs by section. Numeric tokens include citation identifiers and equation indices. The index tracks transcription. See the replay guide for the scope of numerical testing.
 
 ## Reproduction
 
 See the [study instructions](../README.md#reproduction-instructions) and [validation report](../validation/README.md).
+
+## Technical supplement
+
+[Power methods](power-methods/main.pdf) · [LaTeX source](power-methods/main.tex)
 
 ## Specialist review
 

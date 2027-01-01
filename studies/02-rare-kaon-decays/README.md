@@ -66,4 +66,4 @@ The manuscript integrates the general complex-amplitude result and the two-count
 
 [Current review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Standalone reviewer package](../../review-packages/02-kaons-review.zip)
 
-Cite the paper title, author and exact Git revision. The [version guide](../../project-docs/overview.md) labels the [original manuscript](manuscript/main.pdf) and [combined historical draft](manuscript/v2/main.pdf).
+Cite the paper title, author and exact Git revision. See the [historical editions](../../history/README.md) for earlier drafts and sources.
