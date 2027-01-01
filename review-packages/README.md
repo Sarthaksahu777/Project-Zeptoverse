@@ -12,7 +12,7 @@ Each ZIP contains one canonical review manuscript, standalone XeLaTeX source, co
 | [Rare kaons](02-kaons-review.zip) | README.md and Audit.md | Includes the 21-row input, trial deviances and the full two-count Phase II methods. The charged likelihood is approximate. |
 | [Molecular EDMs](03-edm-review.zip) | README.md and Audit.md | Includes the response, finite-nucleus and rank checks and the supporting Phase II study of nucleon dipoles, bias and allocation. The projected precision is conditional. |
 
-On GitHub, open the ZIP and choose **Download raw file**. Extract it into a new directory before following its instructions. For kaons and EDMs, use Reproduce.md and verify.py. Checks for all three packages can also be run from the project root with the [pinned environment](../project-docs/reproduction.md).
+On GitHub, open the ZIP and choose **Download raw file**. Extract it into a new directory, run `python verify.py` and follow `Reproduce.md`. Each package includes `Validation.md`, `Limits.md`, `Questions.md` and `Provenance.md`. The reproduction guide identifies any additional inputs and the numerical scope of each package. Checks for all three packages can also be run from the project root with the [pinned environment](../project-docs/reproduction.md).
 
     python tools/verify_packages.py
 

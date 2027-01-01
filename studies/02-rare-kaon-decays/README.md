@@ -1,53 +1,69 @@
-# Rare kaon decays
+# Rare Kaon Decays
 
 Sarthak Sahu · Independent researcher
 
 Public research contact [sar2tech@gmail.com](mailto:sar2tech@gmail.com).
 
-**Can a neutral measurement rule out both charged-rate solutions?**
+## Overview
 
-Sarthak Sahu · Independent researcher · Independent scientific review remains pending.
+Study of real and complex amplitude degeneracies using charged and neutral kaon branching fractions and prospective neutral-count experiments. Independent scientific review remains pending. [Author contribution and AI assistance](../../project-docs/AI-use-disclosure.md)
 
-[Review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Numerical methods](supplementary/preprint.md) · [Root](../../README.md)
+## Research question
 
-The charged rate admits two solutions for a common real amplitude. At the proposed KOTO II exposure, a count rule gives **2.09% mean classification error** if one solution is true and both have equal prior weight.
+When can a neutral measurement choose between two charged-rate amplitude solutions, and when can it reject their union?
 
-A separate simulation of **250,000 trials** asks how often both solutions fail. At an intermediate neutral branching fraction of 5.9 × 10⁻¹¹, rejection rises from **22.62% to 70.64%** with fourfold charged exposure. This forecast fixes theory and auxiliary inputs. Selecting the closer branch cannot establish that either describes nature.
+## Main findings
 
-<img src="figures/branches.png" alt="The two branches predict different neutral rates and overlapping count distributions at design exposure." width="820">
+- At the proposed KOTO II exposure, the equal-weight count rule has **2.09% mean classification error** when one real branch is true.
+- In fixed-input trials at a neutral branching fraction of 5.9 × 10⁻¹¹, rejection of both branches increases from **22.62% to 70.64%** with fourfold charged exposure.
+- In the separate Phase II two-count design at the prespecified interior alternative and baseline exposure, power is about **45% nominally** and **29.6% across six specified calibration scenarios**.
 
-*The two branches predict different neutral rates and overlapping count distributions at design exposure.*
+## Methodology
 
-## Review materials
+Profile the charged likelihood reconstructed from 21 categories, solve the charged quadratic and simulate neutral counts. Phase II analyzes the Gram geometry of complex amplitudes and optimizes a randomized two-count test. See the [methods and evidence guide](supplementary/README.md) and [provenance record](literature/README.md).
 
-[Reviewer ZIP](../../review-packages/02-kaons-review.zip) · [Numerical audit](supplementary/audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Full Phase II methods](../../phase-ii/K/Report.md)
+## Assumptions
 
-## Method, evidence and limits
+Classification gives equal branch weights and losses. The union trials fix theory and auxiliary inputs. The robust design uses its specified calibration scenarios and prespecified target. [Detailed assumptions and interpretation limits](supplementary/limits.md)
 
-The [first NA62 sample](https://arxiv.org/abs/2412.12015) and [update](https://arxiv.org/abs/2607.16413) supply 21 disjoint categories. We profile independent yield penalties, solve the charged quadratic and simulate the [proposed neutral exposure](https://arxiv.org/abs/2501.14827). Tables 1–3 cover the charged fit, equal-loss decisions and rejection of both curves. Figure 2 contrasts expected profiles with trial frequencies.
+## Results and figures
 
-Check four CSVs and the two deviances per trial. The 400,000 draws for choosing a count cut are separate from the ten trial groups. Experimental correlations, calibration over the full null and changed invisible spectra remain open.
+![The two real branches predict different neutral rates and overlapping count distributions at design exposure.](figures/branches.png)
 
-[Analysis](src/) · [Derived data](data/) · [Figures](figures/) · [Validation](validation/) · [Literature](literature/) · [Original evidence index](supplementary/README.md)
+The two real branches predict different neutral rates and overlapping count distributions at design exposure. See the [figures](figures/), [derived data](data/) and [validation report](validation/README.md).
 
-## Reproduction
+## Reproduction instructions
 
-From the repository root in PowerShell with Python 3.14.5, follow the [environment setup](../../README.md#reproduce), then run these commands with fresh destinations.
+Set up Python 3.14.5 using the [project reproduction guide](../../project-docs/reproduction.md). Run from the repository root in PowerShell with fresh output directories.
 
-    & $py tools/verify_integration.py
-    & $py tools/check_results.py
-    & $py tools/audit_kaons.py
-    & $py tools/replay.py replay-public
-    & $py tools/build_preprints.py replay-preprints
+~~~powershell
+& $py -m pip check
+& $py tools/verify_integration.py
+& $py tools/verify_packages.py
+& $py tools/check_results.py
+& $py tools/audit_kaons.py
+& $py tools/replay.py replay-public
+& $py phase-ii/replay.py replay-phase2
+& $py tools/check_figures.py replay-public replay-phase2
+& $py tools/build_preprints.py replay-preprints
+~~~
 
-The public replay verifies the SHA-256 of the included category matrix before fitting. It checks the forecast, profiles, geometry, count distribution and 250,000 trial rows. The original paper extraction is optional.
+Public replay hashes the included category matrix before fitting and compares the forecast, profiles, geometry, count distribution and all 250,000 trial rows. Original PDF extraction is optional. The build requires XeLaTeX.
 
-The last command requires XeLaTeX with Latin Modern and Computer Modern. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
+## Limitations
 
-AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
+The charged reconstruction lacks the experiment’s joint nuisance model. Size control for the Phase II example is tied to the count model and stated scenarios. Total rates leave degeneracies for general flavour amplitudes.
 
-See the [cross-study numerical audit](../../project-docs/technical-audit.md) for assumptions, reproduction scope and unresolved questions.
+## Open questions
 
-## Citation and history
+Ask specialists to review the charged-likelihood approximation, calibration across the composite null, and which real observables could distinguish the complex and flavour-dependent examples. [Specialist review questions](supplementary/questions.md)
 
-Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Historical first draft](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)
+## Related Phase II work
+
+The manuscript integrates the general complex-amplitude result and the two-count power comparison. The full companion retains derivations, scenario definitions and numerical bounds. [Phase II technical report](../../phase-ii/K/Report.md)
+
+## Manuscript and reviewer package links
+
+[Current review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Standalone reviewer package](../../review-packages/02-kaons-review.zip)
+
+Cite the paper title, author and exact Git revision. The [version guide](../../project-docs/overview.md) labels the [original manuscript](manuscript/main.pdf) and [combined historical draft](manuscript/v2/main.pdf).

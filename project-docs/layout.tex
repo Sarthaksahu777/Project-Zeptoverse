@@ -27,14 +27,17 @@
     \begin{minipage}{.96\linewidth}
       \centering\LARGE\bfseries #2\par
     \end{minipage}\par
-    \vspace{19pt}
+    \vspace{14pt}
     {\large Sarthak Sahu\par}
-    \vspace{9pt}
+    \vspace{7pt}
     {\small\itshape Independent researcher\par}
     {\small\href{mailto:sar2tech@gmail.com}{sar2tech@gmail.com}\par}
   \end{center}
   \vspace{3pt}
   \begin{abstract}#3\end{abstract}}
+\newcommand{\paperkeywords}[1]{%
+  \hypersetup{pdfkeywords={#1}}%
+  {\small\noindent\textbf{Keywords.} #1\par}\smallskip}
 \newcommand{\plot}[2]{%
   \par\addvspace{10pt}\noindent\begin{minipage}{\linewidth}
   \centering\includegraphics[width=\linewidth]{../../figures/#1.pdf}\par
@@ -52,7 +55,7 @@
   \noindent\textbf{Data and code availability.}\quad #1 Python code, supplementary data and reproduction instructions are available at
   \url{https://github.com/Sarthaksahu777/Project-Zeptoverse}. External inputs retain their original licensing and access conditions.
   \par\addvspace{9pt}
-  \noindent\textbf{Author contribution and AI assistance.}\quad
+  \noindent\textbf{Acknowledgements and AI assistance.}\quad
 The author directed the investigation and takes responsibility for the scientific content, interpretation and verification of the results. AI tools assisted with literature exploration, hypothesis development, mathematical derivations, computational implementation, debugging, simulations, data analysis, figures and manuscript preparation. Independent scientific review remains pending.
 \par
 \endgroup

@@ -1,15 +1,19 @@
-﻿# Evidence and literature record
+# Provenance record · Belle II
+
+## Primary sources
+
+The literature inventory records the experimental measurement, detector likelihood, external search, posterior archive and likelihood diagnostics. Consult the [manuscript bibliography](../manuscript/preprint/references.tex) and the reference list below.
 
 The scientific starting point was a search of the experimental record, finite simulation, reweighting, template fitting, calibration, resampling and posterior diagnostics. This is a targeted review, with no claim of exhaustiveness. The earlier audit and follow-up contain complementary bibliographies. The new statistical tests follow from distinctions in these sources.
 
-## Experimental evidence and provenance
+### Experimental evidence and provenance
 
 - [Published reinterpretation](https://doi.org/10.1103/ggtk-gkx4), III.B, III.C, Tables I–II, Fig. 1, Eq. 10 and Appendix B. Compare [initial preprint](https://arxiv.org/pdf/2602.09666v1) with [current record](https://arxiv.org/abs/2602.09666). The unit convention changes. The ratio issue persists. The paper is an external reinterpretation of a Belle II measurement. Its global test uses refitting under the null and alternative. The table of Bayesian priors alone does not specify that test.
 - [Belle II measurement](https://arxiv.org/abs/2311.14647), especially the inclusive and hadronic tag selections and the efficiency systematics in Table II. [Original record](https://www.hepdata.net/record/146803) includes the statistical efficiency errors, constraints and profile. [Later likelihood](https://arxiv.org/abs/2507.12393), [official release](https://docs.belle2.org/pub_data/publications/4277/), [HEPData](https://www.hepdata.net/record/166082) supply the maps and reference workspace. Central predictions and statistical sufficiency require separate checks.
 - [Method paper](https://arxiv.org/abs/2402.08417) and [dissertation](https://edoc.ub.uni-muenchen.de/36550/), in particular Chapters 4, 7, 10 and Appendix B. See also [arXiv record](https://arxiv.org/abs/2606.22215). These establish the purpose of the truth histogram, binned density ratios, reference support, precision loss and the auxiliary-data interpretation. A nominal sample size cannot determine variance after selection and weighting.
 - [Analysis implementation](https://github.com/lorenzennio/knunu-bkx-reinterpretation/tree/74f0a3f0b44dbcf52e953b02a5f264345de96faf), [parameter archive](https://doi.org/10.5281/zenodo.20509926), and [Bayesian pyhf source at 95cf01f](https://github.com/malin-horstmann/bayesian_pyhf/tree/95cf01f37c613974c8962adf9e0bb510d126f728/src/bayesian_pyhf). The last snapshot predates publication. Its default is a testable configuration, with no production lockfile assumed. [Feickert, Heinrich and Horstmann](https://arxiv.org/abs/2309.17005) motivate the update of an underlying prior by auxiliary observations. The precision test uses executable values in utils.py and the caller in prepare_inference.py.
 
-## Simulation statistics and uncertainty propagation
+### Simulation statistics and uncertainty propagation
 
 - [Barlow and Beeston](https://doi.org/10.1016/0010-4655%2893%2990005-W) model simulated counts with auxiliary observations. [Conway](https://arxiv.org/abs/1103.0354) discusses template nuisance parameters. [Dembinski and Abdelmotteleb](https://arxiv.org/abs/2206.12346) develop an approximate likelihood and weighted treatment. For the public Gaussian statistical terms one can profile exactly at fixed shared parameters. A Poisson model for hidden event counts needs more inputs.
 - [Böhm and Zech](https://arxiv.org/abs/1309.1287), [Argüelles, Schneider and Yuan](https://arxiv.org/abs/1901.04645), [Glüsenkamp](https://arxiv.org/abs/1902.08831) and [earlier work](https://arxiv.org/abs/1712.01293) treat weighted sums, finite simulation and the distribution of expected counts. Two moments can define a useful approximation. They cannot recover tails of an arbitrary weighted process. [Rethinking the Effective Sample Size](https://arxiv.org/abs/1809.04129) cautions against treating a weight diagnostic as universal precision. Empirical sums of squares, model-implied population variance and uncertainty of a self-normalized estimator have different targets.
@@ -17,6 +21,14 @@ The scientific starting point was a search of the experimental record, finite si
 - [Alexe and collaborators](https://arxiv.org/abs/2401.10542) study finite-simulation undercoverage from fluctuating nuisance derivatives. An error model for nominal bin counts alone need not describe this effect. [Croft](https://arxiv.org/abs/2605.20048) considers smooth template modeling. [Brown and Levine](https://doi.org/10.1214/009053607000000145) motivate the earlier local difference diagnostics. Smoothness and dependence assumptions should be exposed when using templates to estimate their own noise. The earlier study also reviews [recent axion reinterpretation comparison](https://arxiv.org/abs/2606.20525).
 - [Cowan et al.](https://arxiv.org/abs/1007.1727) supply the asymptotic likelihood framework. [Gross and Vitells](https://arxiv.org/abs/1005.1891) and [Vitells and Gross](https://arxiv.org/abs/1105.4355) explain the search over unidentified signal locations. This motivates a refitted scan and explicit search domains. The nominal one-sided 2.70554 threshold is distinct from a CLs construction. [Vehtari et al.](https://arxiv.org/abs/1903.08008) motivate rank split diagnostics. We also compare actual between-chain errors, reporting limited diagnostics rather than claiming full convergence.
 
-## Search and limitations
+### Search and limitations
 
 Searches covered Belle II reweighting, official likelihood releases, inclusive selection efficiency statistical errors, finite MC and imbalanced weighted histograms, Barlow–Beeston, template covariance, bootstrap replicas, derivative noise, undercoverage, recent 2026 preprints, Bayesian pyhf auxiliary priors, posterior diagnostics and look-elsewhere calibration. Primary documents remain in the private closure archive. Links to other works give the background to the tests. Public searches and the records inspected did not yield the per-event joint moments, original toy driver or a complete production environment. This is an observation about this evidence set. It is not a claim that no such information exists. No method priority is asserted.
+
+## Derived research material
+
+[Derived data](../data/) · [Calculation source](../src/) · [Validation and replay scope](../validation/README.md)
+
+## Versions and rights
+
+Cite the exact Git revision and credit the original sources. See the [version guide](../../../project-docs/overview.md) and [licensing and external source terms](../../../project-docs/licensing-update.md).

@@ -4,50 +4,65 @@ Sarthak Sahu · Independent researcher
 
 Public research contact [sar2tech@gmail.com](mailto:sar2tech@gmail.com).
 
-**How large are the weights in an invisible-decay search?**
+## Overview
 
-Sarthak Sahu · Independent researcher · Independent scientific review remains pending.
+Study of truth-bin reweighting and simulation uncertainty in an external reinterpretation of the Belle II invisible-decay measurement. Independent scientific review remains pending. [Author contribution and AI assistance](../../project-docs/AI-use-disclosure.md)
 
-[Review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Numerical methods](supplementary/preprint.md) · [Root](../../README.md)
+## Research question
 
-An external reinterpretation of Belle II data states that all truth weights are below five. Integrating its resonance model over the released bins gives maxima of **44.6446 at Γ = 0.1 GeV** and **12.7718 at Γ = 0.5 GeV** at the archived posterior modes. Direct numerical integration reproduces the analytic result.
+How large are the truth weights at the reported modes, and which reweighted uncertainties can be inferred from published aggregate simulation information?
 
-Two synthetic event allocations preserve nominal yields, counts and row variance budgets but give different uncertainties after reweighting. The discrepancy concerns the stated bound. **It does not establish that Belle II’s physical conclusions are incorrect.**
+## Main findings
 
-<img src="figures/response.png" alt="Inclusive-tag cell counts and inferred event equivalents (left). High-mass limit variation depends on the simulation model (right)." width="820">
+- The truth-weight maxima at the archived modes are **44.6446 at Γ = 0.1 GeV** and **12.7718 at Γ = 0.5 GeV**. Direct numerical integration reproduces the analytic result.
+- Two synthetic event allocations preserve nominal yields, counts and row variance budgets while giving different reweighted variances.
 
-*Inclusive-tag cell counts and inferred event equivalents (left). High-mass limit variation depends on the simulation model (right).*
+## Methodology
 
-## Review materials
+Integrate the positive-mass-squared line shape over truth bins, fold it using nominal detector-cell fractions and construct variance witnesses with matched aggregates. Compare the observed mass scan with the retained conditional simulations. See the [methods and evidence guide](supplementary/README.md) and [provenance record](literature/README.md).
 
-[Reviewer ZIP](../../review-packages/01-belle-review.zip) · [Numerical audit](../../project-docs/technical-audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Separate Phase II extension](../../phase-ii/B/Report.md)
+## Assumptions
 
-## Method, evidence and limits
+The line shape, denominator and parameter domain follow the external reinterpretation. The variance examples use synthetic allocations with the stated shared budgets. [Detailed assumptions and interpretation limits](supplementary/limits.md)
 
-The [Belle II likelihood](https://arxiv.org/abs/2507.12393) provides a detector map. Section III.B of the [external search](https://arxiv.org/abs/2602.09666) motivates evaluating the weight bound at the [reported mode parameters](supplementary/preprint.md). The calculation integrates a positive-mass-squared line shape and folds it with nominal cell fractions. Tables 1 and 2 compare maxima and feasible variance allocations. Figures 2 and 3 distinguish a mass scan from fixed-mass calibration.
+## Results and figures
 
-The optional archive replay checks mode scores, shared budgets, four variances and twelve approximate limits. The original chains and global scan fits require historical inputs. Event-level second moments and the actual production bounds remain unresolved.
+![Inclusive-tag cell support and inferred event equivalents are shown alongside the variation of a high-mass limit across simulation models.](figures/response.png)
 
-[Analysis](src/) · [Derived data](data/) · [Figures](figures/) · [Validation](validation/) · [Literature](literature/) · [Original evidence index](supplementary/README.md)
+Inclusive-tag cell support and inferred event equivalents are shown alongside the variation of a high-mass limit across simulation models. See the [figures](figures/), [derived data](data/) and [validation report](validation/README.md).
 
-## Reproduction
+## Reproduction instructions
 
-From the repository root in PowerShell with Python 3.14.5, follow the [environment setup](../../README.md#reproduce), then run these commands with fresh destinations.
+Set up Python 3.14.5 using the [project reproduction guide](../../project-docs/reproduction.md). Run from the repository root in PowerShell with fresh output directories.
 
-    & $py tools/verify_integration.py
-    & $py tools/check_results.py
-    & $py tools/audit_belle.py
-    & $py tools/replay.py replay-public
-    & $py tools/build_preprints.py replay-preprints
+~~~powershell
+& $py -m pip check
+& $py tools/verify_integration.py
+& $py tools/verify_packages.py
+& $py tools/check_results.py
+& $py tools/audit_belle.py
+& $py tools/replay.py replay-public
+& $py phase-ii/replay.py replay-phase2
+& $py tools/check_figures.py replay-public replay-phase2
+& $py tools/build_preprints.py replay-preprints
+~~~
 
-The public replay integrates the resonance with the supplied bin edges, SM integrals and rounded mode parameters. It cannot reproduce the underlying fit, detector allocations or posterior chains.
+Public replay recomputes rounded-mode weights and summaries from supplied inputs. The exact-mode route additionally takes the pinned model JSON. The chains and global fits require the historical inputs listed in the project reproduction guide. The build requires XeLaTeX.
 
-The last command requires XeLaTeX with Latin Modern and Computer Modern. [Audit](../../project-docs/stage1.md) · [Optional inputs and tolerances](../../project-docs/reproduction.md)
+## Limitations
 
-AI assistance covered literature, model development, programming, debugging, analysis, research records, writing and LaTeX. Sarthak Sahu directed the work and retains responsibility for its interpretation. [Full disclosure](../../project-docs/AI-use-disclosure.md)
+The excess over five concerns the bound in the external reinterpretation. The variance witnesses show an ambiguity under the stated aggregates. Event-level second moments and the production fit configuration still require specialist assessment.
 
-See the [cross-study numerical audit](../../project-docs/technical-audit.md) for assumptions, reproduction scope and unresolved questions.
+## Open questions
 
-## Citation and history
+Ask a specialist to check the denominator and parameter domain, what the aggregate budgets imply under event sharing, and which production bounds control the conditional scan. [Specialist review questions](supplementary/questions.md)
 
-Cite Sarthak Sahu, the [paper](manuscript/preprint/main.pdf) title and exact Git revision. Cite the primary sources in the [bibliography](manuscript/preprint/references.tex) for experimental results. [Historical first draft](manuscript/main.pdf) · [Combined historical draft](manuscript/v2/main.pdf) · [Follow-up methods](supplementary/integration.md)
+## Related Phase II work
+
+The companion studies response information, covariance and conditions for making omitted directions observable. Its results remain in the companion and the historical technical supplement. [Phase II technical report](../../phase-ii/B/Report.md)
+
+## Manuscript and reviewer package links
+
+[Current review PDF](manuscript/preprint/main.pdf) · [LaTeX and bibliography](manuscript/preprint/) · [Standalone reviewer package](../../review-packages/01-belle-review.zip)
+
+Cite the paper title, author and exact Git revision. The [version guide](../../project-docs/overview.md) labels the [original manuscript](manuscript/main.pdf) and [combined historical draft](manuscript/v2/main.pdf).

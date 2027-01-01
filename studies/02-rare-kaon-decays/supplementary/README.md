@@ -1,6 +1,18 @@
-# Supplement · Can neutral kaons distinguish two charged-rate solutions?
+# Supplementary methods · Rare Kaon Decays
 
-[Paper](../manuscript/main.pdf) · [Source](../src/) · [Tables and arrays](../data/) · [Validation](../validation/) · [Plot generator](../src/plots.py)
+## Scope
+
+See the [current review manuscript](../manuscript/preprint/main.pdf) and its [evidence map](preprint.md).
+
+## Assumptions
+
+Classification gives equal branch weights and losses. The union trials fix theory and auxiliary inputs. The robust design uses its specified calibration scenarios and prespecified target. [Detailed conditions](limits.md)
+
+## Calculations and evidence
+
+Historical section numbers in the evidence table refer to the Phase I manuscript.
+
+[Historical Phase I manuscript](../manuscript/main.pdf) · [Source](../src/) · [Tables and arrays](../data/) · [Validation](../validation/) · [Plot generator](../src/plots.py)
 
 | Paper section | Evidence | Interpretation |
 |---|---|---|
@@ -18,3 +30,11 @@ Historical first.log and initial.txt document an earlier implementation. Use fit
 Figure captions are in [main.tex](../manuscript/main.tex). The [replay guide](../../../project-docs/reproduction.md) specifies dependencies, inputs and tolerances.
 
 The [numerical index](numerical-index.csv) links manuscript lines to the original Report.md and relevant logs by section. Numeric tokens include citation identifiers and equation indices. The index tracks transcription. See the replay guide for the scope of numerical testing.
+
+## Reproduction
+
+See the [study instructions](../README.md#reproduction-instructions) and [validation report](../validation/README.md).
+
+## Specialist review
+
+[Open technical questions](questions.md) · [Phase II integration](integration.md)
