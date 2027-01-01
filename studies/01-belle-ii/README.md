@@ -1,5 +1,9 @@
 # Belle II
 
+Sarthak Sahu · Independent researcher
+
+Public research contact [sar2tech@gmail.com](mailto:sar2tech@gmail.com).
+
 **How large are the weights in an invisible-decay search?**
 
 Sarthak Sahu · Independent researcher · Independent scientific review remains pending.

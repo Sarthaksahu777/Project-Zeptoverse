@@ -1,4 +1,4 @@
-# Phase I review edition
+# Reproducing the review editions
 
 Use the environment setup below. For the current three manuscripts run the following from the repository root. This requires XeLaTeX with Latin Modern text and Computer Modern mathematics. The shared layout resolves figures from each study. Each references.tex uses numbered LaTeX bibliography entries. The builder runs three passes to resolve cross-references and any contents links in scratch space and retains the distributed PDFs.
 
@@ -67,7 +67,7 @@ foreach ($folder in Get-ChildItem studies/*/manuscript -Directory) {
 
 PDF metadata can vary between builds. The [snapshot manifest](../SHA256SUMS.txt) covers the distributed bytes, excluding itself. Keep the checkout's original line endings when checking hashes.
 
-## Phase II and integrated manuscript drafts
+## Phase II numerical studies and historical manuscript drafts
 
 Run from the repository root. Use a fresh destination.
 

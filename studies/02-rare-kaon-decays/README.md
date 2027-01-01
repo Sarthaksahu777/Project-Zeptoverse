@@ -1,5 +1,9 @@
 # Rare kaon decays
 
+Sarthak Sahu · Independent researcher
+
+Public research contact [sar2tech@gmail.com](mailto:sar2tech@gmail.com).
+
 **Can a neutral measurement rule out both charged-rate solutions?**
 
 Sarthak Sahu · Independent researcher · Independent scientific review remains pending.
@@ -16,7 +20,7 @@ A separate simulation of **250,000 trials** asks how often both solutions fail. 
 
 ## Review materials
 
-[Reviewer ZIP](../../review-packages/02-kaons-review.zip) · [Numerical audit](supplementary/audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Separate Phase II extension](../../phase-ii/K/Report.md)
+[Reviewer ZIP](../../review-packages/02-kaons-review.zip) · [Numerical audit](supplementary/audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Full Phase II methods](../../phase-ii/K/Report.md)
 
 ## Method, evidence and limits
 

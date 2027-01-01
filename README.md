@@ -2,6 +2,8 @@
 
 **Sarthak Sahu** · Independent researcher
 
+Public research contact [sar2tech@gmail.com](mailto:sar2tech@gmail.com).
+
 How much can a measurement tell us when several physical models predict the same observable? These three independent studies examine what survives detector averaging, how rare decays can distinguish amplitude solutions, and when molecular measurements can isolate an electron electric dipole moment.
 
 **Independent scientific review remains pending.** These are computational studies of published measurements, model assumptions and prospective experiments. The papers report no new experimental data.
@@ -16,7 +18,7 @@ How much can a measurement tell us when several physical models predict the same
 | Rare kaon decays | [PDF](studies/02-rare-kaon-decays/manuscript/preprint/main.pdf) · [LaTeX](studies/02-rare-kaon-decays/manuscript/preprint/main.tex) | [Study guide](studies/02-rare-kaon-decays/README.md) · [Code](studies/02-rare-kaon-decays/src/) | [Kaon ZIP](review-packages/02-kaons-review.zip) |
 | Molecular EDMs | [PDF](studies/03-molecular-edm/manuscript/preprint/main.pdf) · [LaTeX](studies/03-molecular-edm/manuscript/preprint/main.tex) | [Study guide](studies/03-molecular-edm/README.md) · [Code](studies/03-molecular-edm/src/) | [EDM ZIP](review-packages/03-edm-review.zip) |
 
-Each paper is the Phase I review edition. The [Phase II reports](phase-ii/README.md) extend the analyses separately. The [version guide](project-docs/overview.md) identifies earlier drafts and technical supplements.
+The Belle II review edition presents the Phase I investigation. The kaon and molecular EDM review editions integrate selected Phase II results. The [Phase II reports](phase-ii/README.md) provide the full methods, scenarios and supporting calculations. The [version guide](project-docs/overview.md) identifies earlier drafts and technical supplements.
 
 ### Belle II · Truth weights and simulation uncertainty
 

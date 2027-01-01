@@ -31,12 +31,10 @@
     {\large Sarthak Sahu\par}
     \vspace{9pt}
     {\small\itshape Independent researcher\par}
+    {\small\href{mailto:sar2tech@gmail.com}{sar2tech@gmail.com}\par}
   \end{center}
-  \ifdefined\compactpaper\vspace{3pt}\else\vspace{26pt}\fi
-  \begin{abstract}#3\end{abstract}
-  \ifdefined\compactpaper\else\vspace{30pt}
-  \tableofcontents
-  \clearpage\fi}
+  \vspace{3pt}
+  \begin{abstract}#3\end{abstract}}
 \newcommand{\plot}[2]{%
   \par\addvspace{10pt}\noindent\begin{minipage}{\linewidth}
   \centering\includegraphics[width=\linewidth]{../../figures/#1.pdf}\par
@@ -55,12 +53,8 @@
   \url{https://github.com/Sarthaksahu777/Project-Zeptoverse}. External inputs retain their original licensing and access conditions.
   \par\addvspace{9pt}
   \noindent\textbf{Author contribution and AI assistance.}\quad
-\ifdefined\compactpaper
 The author directed the investigation and takes responsibility for the scientific content, interpretation and verification of the results. AI tools assisted with literature exploration, hypothesis development, mathematical derivations, computational implementation, debugging, simulations, data analysis, figures and manuscript preparation. Independent scientific review remains pending.
-\else
-Sarthak Sahu directed the investigation and is responsible for its interpretation and verification. AI tools assisted with literature searches, hypothesis development, mathematical derivations and alternative models, Python implementation and debugging, simulations, data analysis and the assessment of limitations. They also assisted with research records, figures, supplementary material, drafting, editing and \LaTeX{} preparation. Computational checks are described above. Independent scientific review remains pending.
-\fi
 \par
-\endgroup\phantomsection\addcontentsline{toc}{section}{References}
+\endgroup
 \input{references.tex}}
 \begin{document}

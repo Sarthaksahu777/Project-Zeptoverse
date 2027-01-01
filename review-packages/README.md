@@ -1,12 +1,16 @@
 ﻿# Technical review packages
 
-Each ZIP contains one canonical Phase I manuscript, standalone XeLaTeX source, computational materials and instructions. The PDF matches the corresponding preprint byte for byte. The TeX bundle flattens shared layout and figure paths so it builds outside the repository. These snapshots preserve the original review editions. Independent scientific review remains pending.
+Sarthak Sahu · Independent researcher
+
+Public research contact [sar2tech@gmail.com](mailto:sar2tech@gmail.com).
+
+Each ZIP contains one canonical review manuscript, standalone XeLaTeX source, computational materials and instructions. The PDF matches the corresponding preprint byte for byte. The TeX bundle flattens shared layout and figure paths so it builds outside the repository. The kaon and EDM papers integrate selected Phase II results. Independent scientific review remains pending.
 
 | Download | Start here | Scope and dependencies |
 |---|---|---|
 | [Belle II](01-belle-review.zip) | README.md and technical-note.md | Rounded-mode weights and stored scans run locally. The linked, versioned model is needed for exact folds and synthetic allocations. Original chain production is outside this package. |
-| [Rare kaons](02-kaons-review.zip) | README.md and Audit.md | Includes the 21-row input, trial deviances and the separate two-count Phase II design. The charged likelihood is approximate. |
-| [Molecular EDMs](03-edm-review.zip) | README.md and Audit.md | Includes the response, finite-nucleus and rank checks and a separate Phase II study of nucleon dipoles, bias and allocation. The projected precision is conditional. |
+| [Rare kaons](02-kaons-review.zip) | README.md and Audit.md | Includes the 21-row input, trial deviances and the full two-count Phase II methods. The charged likelihood is approximate. |
+| [Molecular EDMs](03-edm-review.zip) | README.md and Audit.md | Includes the response, finite-nucleus and rank checks and the supporting Phase II study of nucleon dipoles, bias and allocation. The projected precision is conditional. |
 
 On GitHub, open the ZIP and choose **Download raw file**. Extract it into a new directory before following its instructions. For kaons and EDMs, use Reproduce.md and verify.py. Checks for all three packages can also be run from the project root with the [pinned environment](../project-docs/reproduction.md).
 

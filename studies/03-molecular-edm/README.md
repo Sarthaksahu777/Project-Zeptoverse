@@ -1,5 +1,9 @@
 # Molecular EDMs
 
+Sarthak Sahu · Independent researcher
+
+Public research contact [sar2tech@gmail.com](mailto:sar2tech@gmail.com).
+
 **Which molecular responses isolate the electron dipole?**
 
 Sarthak Sahu · Independent researcher · Independent scientific review remains pending.
@@ -16,7 +20,7 @@ Allowing independent scalar couplings removes the two-molecule bound. With nomin
 
 ## Review materials
 
-[Reviewer ZIP](../../review-packages/03-edm-review.zip) · [Numerical audit](supplementary/audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Separate Phase II extension](../../phase-ii/D/Report.md)
+[Reviewer ZIP](../../review-packages/03-edm-review.zip) · [Numerical audit](supplementary/audit.md) · [Assumptions](supplementary/limits.md) · [Specialist questions](supplementary/questions.md) · [Full Phase II methods](../../phase-ii/D/Report.md)
 
 ## Method, evidence and limits
 
